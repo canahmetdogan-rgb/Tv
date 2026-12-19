@@ -51,10 +51,10 @@ AKTARIMLAR = [
         "ek_kod": "⭕",
     },
     {
-        "kaynak_url": "http://79.76.38.21/YouTube.php?ID=@tvfvoleyboltv/streams&type=Dizi ",
+        "kaynak_url": "http://79.76.38.21/YouTube.php?ID=@@%C4%B0kincibahardizi&type=Dizi ",
         "kaynak_grup": "",
         "aranacak": "",
-        "hedef_grup": "🟩◆ VOLEYBOL  ",
+        "hedef_grup": "🔳◆ DİZİ | İKİNCİ BAHAR ",
         "hedef_logo": "",
         "ek_kod": "⭕",
     },
