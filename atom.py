@@ -4,7 +4,7 @@ import re
 import time
 from playwright.sync_api import sync_playwright
 
-OUTPUT_FILE = "mirtitv.m3u"
+OUTPUT_FILE = "68.m3u"
 INDIVIDUAL_DIR = "atom"
 
 GREEN = "\033[92m"
