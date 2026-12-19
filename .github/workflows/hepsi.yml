@@ -63,7 +63,7 @@ jobs:
 
       - name: iptv calistir
         continue-on-error: true
-        run: python iptv.y
+        run: python iptv.py
 
       - name: iptv kaydet
         if: always()
@@ -118,5 +118,17 @@ jobs:
         run: |
           git add -A
           git diff --cached --quiet || git commit -m "aktar guncelle"
+          git pull --rebase
+          git push
+
+      - name: selcuk calistir
+        continue-on-error: true
+        run: python "selcuk.py"
+
+      - name: selcuk kaydet
+        if: always()
+        run: |
+          git add -A
+          git diff --cached --quiet || git commit -m "selcuk guncelle"
           git pull --rebase
           git push
