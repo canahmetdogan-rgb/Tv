@@ -75,7 +75,7 @@ jobs:
 
       - name: ard calistir
         continue-on-error: true
-        run: python ard.py
+        run: python kral.py
 
       - name: ard kaydet
         if: always()
