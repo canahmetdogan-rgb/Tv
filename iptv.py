@@ -4,7 +4,7 @@ import os
 import codecs
 import shutil
 
-OUTPUT_FILE = "mirtitv.m3u"
+OUTPUT_FILE = "68.m3u"
 GROUP = "🟨◆  ULUSAL a"
 
 # ==================================================
