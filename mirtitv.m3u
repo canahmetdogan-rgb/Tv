@@ -384,7 +384,8 @@ https://mirti68.alwaysdata.net/yt/stream.php?c=kuzeyboru
 https://mirti68.alwaysdata.net/yt/stream.php?c=maxipipe
 #EXTINF:-1 tvg-name="beinsports haber.tr" tvg-logo="https://i.imgur.com/t35jTCt.jpeg" group-title="🟩◆ SPOR 🏟️",beIN SPORTS HABER
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:88:CC:0E&stream=988864&extension=ts&play_token=6k77AngOgl
-#EXTINF:-1 tvg-id="beinsports 1.tr" tvg-name="beIN SPORTS 1ᵁᴴᴰ ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 1ᵁᴴᴰ ᵐ⭕
+#EXTINF:-1 tvg-id="beIN SPORTS 1" tvg-name="beIN SPORTS 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-1-tr.png" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS 1-A
+https://ds.s4r1tss2e06500.help//beyins1/tracks-v1a1/mono.m3u8
 #MIRTI68-MAHSUN-ID:androstreamliveexn1
 #EXTVLCOPT:http-referrer=https://mahsunsports21.xyz/
 https://andro.lordy247.click/checklist/androstreamliveexn1.m3u8
@@ -392,11 +393,13 @@ https://andro.lordy247.click/checklist/androstreamliveexn1.m3u8
 #MIRTI68-MAHSUN-ID:androstreamliveexn
 #EXTVLCOPT:http-referrer=https://mahsunsports21.xyz/
 https://andro.lordy247.click/checklist/androstreamliveexn.m3u8
-#EXTINF:-1 tvg-id="beIN SPORTS max 2.tr" tvg-name="beIN SPORTS Max 2 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS Max 2 ᵐ⭕
+#EXTINF:-1 tvg-id="beIN SPORTS MAX 2" tvg-name="beIN SPORTS MAX 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-2-tr.png" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS MAX 2-A
+https://ds.s4r1tss2e06500.help//bm2/tracks-v1a1/mono.m3u8
 #MIRTI68-MAHSUN-ID:androstreamlivebsm2
 #EXTVLCOPT:http-referrer=https://mahsunsports21.xyz/
 https://andro.lordy247.click/checklist/androstreamlivebsm2.m3u8
-#EXTINF:-1 tvg-id="beIN Sports MAX 1.tr" tvg-name="beIN SPORTS Max 1 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS Max 1 ᵐ⭕
+#EXTINF:-1 tvg-id="beIN SPORTS MAX 1" tvg-name="beIN SPORTS MAX 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-1-tr.png" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS MAX 1-A
+https://ds.s4r1tss2e06500.help//bm1/tracks-v1a1/mono.m3u8
 #MIRTI68-MAHSUN-ID:androstreamlivebsm1
 #EXTVLCOPT:http-referrer=https://mahsunsports21.xyz/
 https://andro.lordy247.click/checklist/androstreamlivebsm1.m3u8
@@ -404,15 +407,18 @@ https://andro.lordy247.click/checklist/androstreamlivebsm1.m3u8
 #MIRTI68-MAHSUN-ID:androstreamlivebs5
 #EXTVLCOPT:http-referrer=https://mahsunsports21.xyz/
 https://andro.lordy247.click/checklist/androstreamlivebs5.m3u8
-#EXTINF:-1 tvg-id="beinsports 4.tr" tvg-name="beIN SPORTS 4 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 4 ᵐ⭕
+#EXTINF:-1 tvg-id="beIN SPORTS 4" tvg-name="beIN SPORTS 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-4-tr.png" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS 4-A
+https://ds.s4r1tss2e06500.help//b4/tracks-v1a1/mono.m3u8
 #MIRTI68-MAHSUN-ID:androstreamlivebs4
 #EXTVLCOPT:http-referrer=https://mahsunsports21.xyz/
 https://andro.lordy247.click/checklist/androstreamlivebs4.m3u8
-#EXTINF:-1 tvg-id="beinsports 3.tr" tvg-name="beIN SPORTS 3 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 3 ᵐ⭕
+#EXTINF:-1 tvg-id="beIN SPORTS 3" tvg-name="beIN SPORTS 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-3-tr.png" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS 3-A
+https://ds.s4r1tss2e06500.help//b3/tracks-v1a1/mono.m3u8
 #MIRTI68-MAHSUN-ID:androstreamlivebs3
 #EXTVLCOPT:http-referrer=https://mahsunsports21.xyz/
 https://andro.lordy247.click/checklist/androstreamlivebs3.m3u8
-#EXTINF:-1 tvg-id="beinsports 2.tr" tvg-name="beIN SPORTS 2 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 2 ᵐ⭕
+#EXTINF:-1 tvg-id="beIN SPORTS 2" tvg-name="beIN SPORTS 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-2-tr.png" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS 2-A
+https://ds.s4r1tss2e06500.help//b2/tracks-v1a1/mono.m3u8
 #MIRTI68-MAHSUN-ID:androstreamlivebs2
 #EXTVLCOPT:http-referrer=https://mahsunsports21.xyz/
 https://andro.lordy247.click/checklist/androstreamlivebs2.m3u8
@@ -449,8 +455,8 @@ http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_2/index.m3u8
 http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_3/index.m3u8
 #EXTINF:-1 tvg-id="beinsports4" tvg-name="beinsports4" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mirtispor.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 4ᶠʰᵈ
 http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_4/index.m3u8
-#EXTINF:-1 tvg-id="beinsports5" tvg-name="beinsports5" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mirtispor.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 5ᶠʰᵈ
-http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_5/index.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS 5" tvg-name="beIN SPORTS 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-5-tr.png" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS 5-A
+https://ds.s4r1tss2e06500.help//b5/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="beinsports6" tvg-name="beinsports6" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mirtispor.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 6ᶠʰᵈ
 http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_6/index.m3u8
 #EXTINF:-1 tvg-id="beinsports7" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mirtispor.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 7ᶠʰᵈ
@@ -3532,3 +3538,9 @@ https://oktvru.k33n26.workers.dev/17021309028895.mp4
 https://oktvru.k33n26.workers.dev/17021326395935.mp4
 #EXTINF:-1 tvg-name="Perihan.Abla.73.Bolum.(Moteldeki Sohret-22.06.1988)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQquIA8Vvm1V27fM_AyYw0Dgw1qpI5Ggd3SyUhSvLQYeA&s=10" group-title="🟪◆ DİZİ - PERİHAN ABLA ⭕",Perihan.Abla.73.Bolum.(Moteldeki Sohret-22.06.1988)
 https://oktvru.k33n26.workers.dev/17021348022815.mp4
+#EXTINF:-1 tvg-id="【entity-S Sport¦canonical_name=S Sport】" tvg-name="【entity-S Sport¦canonical_name=S Sport】" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-tr.png" group-title="🟩◆ SPORTS ⭕",【entity-S SPORT¦canonical_name=S Sport】-A
+https://ds.s4r1tss2e06500.help//ss/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="【entity-S Sport¦canonical_name=S Sport】 2" tvg-name="【entity-S Sport¦canonical_name=S Sport】 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-2-tr.png" group-title="🟩◆ SPORTS ⭕",【entity-S SPORT¦canonical_name=S Sport】 2-A
+https://ds.s4r1tss2e06500.help//ss2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="【entity-A Spor¦canonical_name=A Spor】" tvg-name="【entity-A Spor¦canonical_name=A Spor】" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-spor-tr.png" group-title="🟩◆ SPORTS ⭕",【entity-A SPOR¦canonical_name=A Spor】-A
+https://ds.s4r1tss2e06500.help//aspor/tracks-v1a1/mono.m3u8
