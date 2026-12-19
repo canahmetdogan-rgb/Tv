@@ -1,6 +1,6 @@
 # MIRTI68 - TEK AKTARICI - TAM DUZELTILMIS HALI
 import re, os, shutil, urllib.request, urllib.error, socket
-HEDEF_DOSYA = "mirtitv.m3u"
+HEDEF_DOSYA = "68.m3u"
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0 Safari/537.36"
 TIMEOUT = 30
 
