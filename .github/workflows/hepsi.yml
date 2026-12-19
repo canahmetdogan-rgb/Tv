@@ -51,7 +51,7 @@ jobs:
 
       - name: mahsun calistir
         continue-on-error: true
-        run: python mahsun.py
+        run: python mahsun.y
 
       - name: mahsun kaydet
         if: always()
@@ -63,7 +63,7 @@ jobs:
 
       - name: iptv calistir
         continue-on-error: true
-        run: python iptv.py
+        run: python iptv.y
 
       - name: iptv kaydet
         if: always()
@@ -75,7 +75,7 @@ jobs:
 
       - name: ard calistir
         continue-on-error: true
-        run: python ard.py
+        run: python ard.y
 
       - name: ard kaydet
         if: always()
@@ -87,7 +87,7 @@ jobs:
 
       - name: atom calistir
         continue-on-error: true
-        run: python atom.py
+        run: python atom.y
 
       - name: atom kaydet
         if: always()
@@ -99,7 +99,7 @@ jobs:
 
       - name: macizle calistir
         continue-on-error: true
-        run: python macizle.py
+        run: python macizle.y
 
       - name: macizle kaydet
         if: always()
@@ -111,7 +111,7 @@ jobs:
 
       - name: aktar calistir
         continue-on-error: true
-        run: python aktar.py
+        run: python aktar.y
 
       - name: aktar kaydet
         if: always()
