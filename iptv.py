@@ -4,8 +4,8 @@ import os
 import codecs
 import shutil
 
-OUTPUT_FILE = "mirti68.m3u"
-GROUP = "🟨◆  ULUSAL"
+OUTPUT_FILE = "mirtitv.m3u"
+GROUP = "🟨◆  ULUSAL a"
 
 # ==================================================
 # MIRTI68 ULUSAL OTOMATIK GUNCELLEYICI v6
