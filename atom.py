@@ -12,7 +12,7 @@ SOURCE_M3U_URL = os.environ.get(
     "https://raw.githubusercontent.com/smtv62/atomspor/refs/heads/main/atom.m3u"
 )
 
-M3U_FILE = "mirti68.m3u"
+M3U_FILE = "mirtitv.m3u"
 
 FILM_GROUP = "🟩◆  beIN SPORTS 🖥"
 
