@@ -99,7 +99,7 @@ jobs:
 
       - name: macizle calistir
         continue-on-error: true
-        run: python macizle.y
+        run: python goller.py
 
       - name: macizle kaydet
         if: always()
