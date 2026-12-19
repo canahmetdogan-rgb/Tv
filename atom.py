@@ -12,7 +12,7 @@ RESET = "\033[0m"
 
 
 def get_channel_m3u8_with_browser(channel_id):
-    """Tarayıcı üzerinden M3U8 yayın bağlantısını yakalar."""
+    """Playwright kullanarak tarayıcı üzerinden M3U8 bağlantısını yakalar."""
 
     base_domain = "https://www.atomsportv520.top"
     target_url = f"{base_domain}/matches?id={channel_id}"
@@ -22,11 +22,7 @@ def get_channel_m3u8_with_browser(channel_id):
         browser = p.chromium.launch(headless=True)
 
         context = browser.new_context(
-            user_agent=(
-                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                "AppleWebKit/537.36 (KHTML, like Gecko) "
-                "Chrome/122.0.0.0 Safari/537.36"
-            )
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36"
         )
 
         context.set_extra_http_headers({
@@ -39,10 +35,8 @@ def get_channel_m3u8_with_browser(channel_id):
         def handle_request(request):
             nonlocal captured_url
 
-            url = request.url.lower()
-
-            if ".m3u8" in url or "manifest" in url:
-                if captured_url is None:
+            if ".m3u8" in request.url or "manifest" in request.url:
+                if not captured_url:
                     captured_url = request.url
 
         page.on("request", handle_request)
@@ -62,97 +56,45 @@ def get_channel_m3u8_with_browser(channel_id):
                 if match:
                     captured_url = match.group(1).replace("\\", "")
 
-        except Exception as hata:
-            print(f"Tarayıcı hatası: {hata}")
+        except Exception:
+            pass
 
         finally:
             browser.close()
 
-    return captured_url
+        return captured_url
 
 
 def get_all_channels():
     """Kanal ID, isim, EPG, logo ve grup bilgileri."""
 
     return [
-        (
-            "bein-sports-1",
-            "BEIN SPORTS 1-A",
-            "beIN SPORTS 1",
-            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-1-tr.png",
-            "🟩◆ BEIN SPORTS 🖥"
-        ),
-        (
-            "bein-sports-2",
-            "BEIN SPORTS 2-A",
-            "beIN SPORTS 2",
-            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-2-tr.png",
-            "🟩◆ BEIN SPORTS 🖥"
-        ),
-        (
-            "bein-sports-3",
-            "BEIN SPORTS 3-A",
-            "beIN SPORTS 3",
-            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-3-tr.png",
-            "🟩◆ BEIN SPORTS 🖥"
-        ),
-        (
-            "bein-sports-4",
-            "BEIN SPORTS 4-A",
-            "beIN SPORTS 4",
-            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-4-tr.png",
-            "🟩◆ BEIN SPORTS 🖥"
-        ),
-        (
-            "bein-sports-5",
-            "BEIN SPORTS 5-A",
-            "beIN SPORTS 5",
-            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-5-tr.png",
-            "🟩◆ BEIN SPORTS 🖥"
-        ),
-        (
-            "bein-sports-max-1",
-            "BEIN SPORTS MAX 1-A",
-            "beIN SPORTS MAX 1",
-            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-1-tr.png",
-            "🟩◆ BEIN SPORTS 🖥"
-        ),
-        (
-            "bein-sports-max-2",
-            "BEIN SPORTS MAX 2-A",
-            "beIN SPORTS MAX 2",
-            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-2-tr.png",
-            "🟩◆ BEIN SPORTS 🖥"
-        ),
-        (
-            "s-sport",
-            "S SPORT-A",
-            "S Sport",
-            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-tr.png",
-            "🟩◆ S | TABİİ | TİVİBU SPOR ⚽"
-        ),
-        (
-            "s-sport-2",
-            "S SPORT 2-A",
-            "S Sport 2",
-            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-2-tr.png",
-            "🟩◆ S | TABİİ | TİVİBU SPOR ⚽"
-        ),
-        (
-            "a-spor",
-            "A SPOR-A",
-            "A Spor",
-            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-spor-tr.png",
-            "🟩◆ S | TABİİ | TİVİBU SPOR ⚽"
-        ),
+        ("bein-sports-1", "BEIN SPORTS 1-A", "BEIN SPORTS 1", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-1-tr.png", "🟩◆  BEIN SPORTS 🖥"),
+
+        ("bein-sports-2", "BEIN SPORTS 2-A", "BEIN SPORTS 2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-2-tr.png", "🟩◆  BEIN SPORTS 🖥"),
+
+        ("bein-sports-3", "BEIN SPORTS 3-A", "BEIN SPORTS 3", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-3-tr.png", "🟩◆  BEIN SPORTS 🖥"),
+
+        ("bein-sports-4", "BEIN SPORTS 4-A", "BEIN SPORTS 4", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-4-tr.png", "🟩◆  BEIN SPORTS 🖥"),
+
+        ("bein-sports-5", "BEIN SPORTS 5-A", "BEIN SPORTS 5", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-5-tr.png", "🟩◆  BEIN SPORTS 🖥"),
+
+        ("bein-sports-max-1", "BEIN SPORTS MAX 1-A", "BEIN SPORTS MAX 1", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-1-tr.png", "🟩◆  BEIN SPORTS 🖥"),
+
+        ("bein-sports-max-2", "BEIN SPORTS MAX 2-A", "BEIN SPORTS MAX 2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-2-tr.png", "🟩◆  BEIN SPORTS 🖥"),
+
+        ("s-sport", "S SPORT-A", "S Sport", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-tr.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
+
+        ("s-sport-2", "S SPORT 2-A", "S Sport 2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-2-tr.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
+
+        ("a-spor", "A SPOR-A", "A Spor", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-spor-tr.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
     ]
 
 
 def save_individual_m3u8_files(working_channels):
-    """Her kanal için ayrı M3U8 dosyası oluşturur."""
+    """Bulunan her kanal için atom klasörüne ayrı M3U8 dosyası kaydeder."""
 
     os.makedirs(INDIVIDUAL_DIR, exist_ok=True)
-
     saved_count = 0
 
     for ch in working_channels:
@@ -185,26 +127,26 @@ def save_individual_m3u8_files(working_channels):
                 f'{ch["name"]}\n'
             )
 
-            f.write(f'{url}\n')
+            f.write(f"{url}\n")
 
         saved_count += 1
 
     print(
-        f"{GREEN}[✓] {INDIVIDUAL_DIR} klasörüne "
+        f"{GREEN}[✓] '{INDIVIDUAL_DIR}' klasörüne "
         f"{saved_count} kanal dosyası kaydedildi.{RESET}"
     )
 
 
 def update_m3u(working_channels):
-    """Mevcut kanalları yerinde günceller, eksikleri grubuna ekler."""
+    """Tam isim eşleşen kanalları yerinde günceller, yenileri grubuna ekler."""
 
-    print(f"\nM3U dosyası taranıyor: {OUTPUT_FILE}")
+    print(f"\nM3U dosyası taranıyor ve güncelleniyor: {OUTPUT_FILE}...")
 
     if (
         not os.path.exists(OUTPUT_FILE)
         or os.path.getsize(OUTPUT_FILE) < 5000
     ):
-        print("❌ M3U dosyası bulunamadı veya dosya çok küçük. Güncelleme yapılmadı.")
+        print("❌ Dosya yok veya çok küçük. Dokunulmadı.")
         return
 
     new_channels_dict = {
@@ -215,7 +157,7 @@ def update_m3u(working_channels):
     with open(
         OUTPUT_FILE,
         "r",
-        encoding="utf-8-sig",
+        encoding="utf-8",
         errors="ignore"
     ) as f:
         lines = f.readlines()
@@ -223,7 +165,6 @@ def update_m3u(working_channels):
     updated_lines = []
     updated_count = 0
     processed_channels = set()
-
     i = 0
 
     while i < len(lines):
@@ -292,7 +233,7 @@ def update_m3u(working_channels):
             f'group-title="{ch["group"]}",'
             f'{ch["name"]}\n',
 
-            ch["url"] + "\n"
+            ch["url"] + "\n",
         ]
 
         son = -1
@@ -332,8 +273,8 @@ def update_m3u(working_channels):
 
     print(
         f"{GREEN}[✓] M3U güncellendi!\n"
-        f"Yenilenen kanal: {updated_count}\n"
-        f"Eklenen kanal: {added_new_count}{RESET}"
+        f"{updated_count} kanal aynı yerde yenilendi.\n"
+        f"{added_new_count} yeni kanal eklendi.{RESET}"
     )
 
 
@@ -378,7 +319,7 @@ def main():
     if not working_channels:
 
         print(
-            "\n❌ Hiçbir kanalın yayın bağlantısı bulunamadı. "
+            "\n❌ Hiçbir kanal bağlantısı yakalanamadı. "
             "M3U dosyasına dokunulmadı."
         )
 
