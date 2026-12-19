@@ -1420,6 +1420,12 @@ https://css.d6e3ess6e065r5.help//trt1/tracks-v1a1/mono.m3u8
 #EXTVLCOPT:http-referrer=https://selcuksports180.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://css.d6e3ess6e065r5.help//aspor/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="S Sport" tvg-name="S Sport" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-tr.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT-A
+https://ds.s4r1tss2e06500.help//ss/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-2-tr.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT 2-A
+https://ds.s4r1tss2e06500.help//ss2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-spor-tr.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",A SPOR-A
+https://ds.s4r1tss2e06500.help//aspor/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="⬛◆  SİNEMA  🎬",Filmbox
 http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/66460
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/rexQsjRsc5VyhC7DivsOGxuFpbC1lHp6PRvgIYlLC6KYAIxOvTpgO1ZRILx9PDQfY23qvZYMEQ" group-title="⬛◆  SİNEMA  🎬",ERSOY FiLM
@@ -3580,3 +3586,17 @@ https://oktvru.k33n26.workers.dev/17021309028895.mp4
 https://oktvru.k33n26.workers.dev/17021326395935.mp4
 #EXTINF:-1 tvg-name="Perihan.Abla.73.Bolum.(Moteldeki Sohret-22.06.1988)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQquIA8Vvm1V27fM_AyYw0Dgw1qpI5Ggd3SyUhSvLQYeA&s=10" group-title="🟪◆ DİZİ - PERİHAN ABLA ⭕",Perihan.Abla.73.Bolum.(Moteldeki Sohret-22.06.1988)
 https://oktvru.k33n26.workers.dev/17021348022815.mp4
+#EXTINF:-1 tvg-id="BEIN SPORTS 1" tvg-name="BEIN SPORTS 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-1-tr.png" group-title="🟩◆  BEIN SPORTS 🖥",BEIN SPORTS 1-A
+https://ds.s4r1tss2e06500.help//beyins1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 2" tvg-name="BEIN SPORTS 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-2-tr.png" group-title="🟩◆  BEIN SPORTS 🖥",BEIN SPORTS 2-A
+https://ds.s4r1tss2e06500.help//b2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 3" tvg-name="BEIN SPORTS 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-3-tr.png" group-title="🟩◆  BEIN SPORTS 🖥",BEIN SPORTS 3-A
+https://ds.s4r1tss2e06500.help//b3/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 4" tvg-name="BEIN SPORTS 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-4-tr.png" group-title="🟩◆  BEIN SPORTS 🖥",BEIN SPORTS 4-A
+https://ds.s4r1tss2e06500.help//b4/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 5" tvg-name="BEIN SPORTS 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-5-tr.png" group-title="🟩◆  BEIN SPORTS 🖥",BEIN SPORTS 5-A
+https://ds.s4r1tss2e06500.help//b5/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS MAX 1" tvg-name="BEIN SPORTS MAX 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-1-tr.png" group-title="🟩◆  BEIN SPORTS 🖥",BEIN SPORTS MAX 1-A
+https://ds.s4r1tss2e06500.help//bm1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS MAX 2" tvg-name="BEIN SPORTS MAX 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-2-tr.png" group-title="🟩◆  BEIN SPORTS 🖥",BEIN SPORTS MAX 2-A
+https://ds.s4r1tss2e06500.help//bm2/tracks-v1a1/mono.m3u8
