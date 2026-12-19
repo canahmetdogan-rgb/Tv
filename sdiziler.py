@@ -9,7 +9,7 @@ try:
 except ImportError:
     HAS_YAML = False
 
-M3U_FILE = "mirtitv.m3u"
+M3U_FILE = "68.m3u"
 YAML_FILE = "sdiziler.yaml"
 TIMEOUT = 30
 HEADERS = {"User-Agent": "Mozilla/5.0", "Accept": "*/*"}
