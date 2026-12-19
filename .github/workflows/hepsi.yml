@@ -111,7 +111,7 @@ jobs:
 
       - name: aktar calistir
         continue-on-error: true
-        run: python aktar.y
+        run: python aktar.py
 
       - name: aktar kaydet
         if: always()
