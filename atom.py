@@ -12,23 +12,21 @@ RESET = "\033[0m"
 GRUP_BEIN = "🟩◆  beIN SPORTS 🖥"
 GRUP_SPOR = "🟩◆  S | TABii |TİVİBU SPOR ⚽"
 
-# id, isim, tvg-id (EPG), logo, grup
 KANALLAR = [
-    ("bein-sports-1", "BEIN SPORTS 1-A", "beIN SPORTS 1", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-1-tr.png", GRUP_BEIN),
-    ("bein-sports-2", "BEIN SPORTS 2-A", "beIN SPORTS 2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-2-tr.png", GRUP_BEIN),
-    ("bein-sports-3", "BEIN SPORTS 3-A", "beIN SPORTS 3", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-3-tr.png", GRUP_BEIN),
-    ("bein-sports-4", "BEIN SPORTS 4-A", "beIN SPORTS 4", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-4-tr.png", GRUP_BEIN),
-    ("bein-sports-5", "BEIN SPORTS 5-A", "beIN SPORTS 5", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-5-tr.png", GRUP_BEIN),
-    ("bein-sports-max-1", "BEIN SPORTS MAX 1-A", "beIN SPORTS MAX 1", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-1-tr.png", GRUP_BEIN),
-    ("bein-sports-max-2", "BEIN SPORTS MAX 2-A", "beIN SPORTS MAX 2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-2-tr.png", GRUP_BEIN),
-    ("s-sport", "【entity-S SPORT¦canonical_name=S Sport】-A", "【entity-S Sport¦canonical_name=S Sport】", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-tr.png", GRUP_SPOR),
-    ("s-sport-2", "【entity-S SPORT¦canonical_name=S Sport】 2-A", "【entity-S Sport¦canonical_name=S Sport】 2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-2-tr.png", GRUP_SPOR),
+    ("bein-sports-1", "【entity-BEIN SPORTS¦canonical_name=BEIN SPORTS】 1-A", "【entity-beIN SPORTS¦canonical_name=BEIN SPORTS】 1", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-1-tr.png", GRUP_BEIN),
+    ("bein-sports-2", "【entity-BEIN SPORTS¦canonical_name=BEIN SPORTS】 2-A", "【entity-beIN SPORTS¦canonical_name=BEIN SPORTS】 2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-2-tr.png", GRUP_BEIN),
+    ("bein-sports-3", "【entity-BEIN SPORTS¦canonical_name=BEIN SPORTS】 3-A", "【entity-beIN SPORTS¦canonical_name=BEIN SPORTS】 3", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-3-tr.png", GRUP_BEIN),
+    ("bein-sports-4", "【entity-BEIN SPORTS¦canonical_name=BEIN SPORTS】 4-A", "【entity-beIN SPORTS¦canonical_name=BEIN SPORTS】 4", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-4-tr.png", GRUP_BEIN),
+    ("bein-sports-5", "【entity-BEIN SPORTS¦canonical_name=BEIN SPORTS】 5-A", "【entity-beIN SPORTS¦canonical_name=BEIN SPORTS】 5", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-5-tr.png", GRUP_BEIN),
+    ("bein-sports-max-1", "【entity-BEIN SPORTS¦canonical_name=BEIN SPORTS】 MAX 1-A", "【entity-beIN SPORTS¦canonical_name=BEIN SPORTS】 MAX 1", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-1-tr.png", GRUP_BEIN),
+    ("bein-sports-max-2", "【entity-BEIN SPORTS MAX 2¦canonical_name=BEIN SPORTS】-A", "【entity-beIN SPORTS MAX 2¦canonical_name=BEIN SPORTS】", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-2-tr.png", GRUP_BEIN),
+    ("s-sport", "【entity-S SPORT¦canonical_name=S SPORT】-A", "【entity-S Sport¦canonical_name=S SPORT】", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-tr.png", GRUP_SPOR),
+    ("s-sport-2", "【entity-S SPORT 2¦canonical_name=S SPORT】-A", "【entity-S Sport 2¦canonical_name=S SPORT】", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-2-tr.png", GRUP_SPOR),
     ("a-spor", "【entity-A SPOR¦canonical_name=A Spor】-A", "【entity-A Spor¦canonical_name=A Spor】", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-spor-tr.png", GRUP_SPOR),
 ]
 
 def get_channel_m3u8_with_browser(channel_id):
     base_domain = "https://www.atomsportv520.top"
-    target_url = f"{base_domain}/matches?id={channel_id}"
     captured_url = None
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -40,13 +38,12 @@ def get_channel_m3u8_with_browser(channel_id):
 
         def handle_request(request):
             nonlocal captured_url
-            if ".m3u8" in request.url or "manifest" in request.url:
-                if not captured_url:
-                    captured_url = request.url
+            if (".m3u8" in request.url or "manifest" in request.url) and not captured_url:
+                captured_url = request.url
 
         page.on("request", handle_request)
         try:
-            page.goto(target_url, timeout=15000)
+            page.goto(f"{base_domain}/matches?id={channel_id}", timeout=15000)
             page.wait_for_timeout(4000)
             if not captured_url:
                 m = re.search(r'(https?://[^\s\'"]+?\.m3u8[^\s\'"]*)', page.content())
@@ -71,19 +68,14 @@ def save_individual(working):
         with open(os.path.join(INDIVIDUAL_DIR, f"{safe}.m3u8"), "w", encoding="utf-8") as f:
             f.write("#EXTM3U\n" + extinf(ch) + ch["url"] + "\n")
 
-def norm(s):
-    return re.sub(r"[^a-z0-9]", "", s.lower().replace("ı", "i"))
-
 def update_m3u(working):
     if not os.path.exists(OUTPUT_FILE) or os.path.getsize(OUTPUT_FILE) < 5000:
-        print(f"❌ {OUTPUT_FILE} yok / çok küçük. Dosyaya dokunulmadı.")
+        print(f"❌ {OUTPUT_FILE} yok / çok küçük. Dokunulmadı.")
         return
 
-    yeni = {}
-    for ch in working:
-        yeni[norm(ch["name"])] = ch
-        yeni[norm(ch["epg"])] = ch
-        yeni[norm(ch["epg"] + "-A")] = ch
+    # SADECE tam isim: 【entity-BEIN SPORTS¦canonical_name=BEIN SPORTS】 1-A
+    # EPG adiyla eslestirme YOK, baska kaynaklar silinmez
+    yeni = {ch["name"].strip().upper(): ch for ch in working}
 
     with open(OUTPUT_FILE, encoding="utf-8", errors="ignore") as f:
         lines = f.readlines()
@@ -92,31 +84,37 @@ def update_m3u(working):
     while i < len(lines):
         line = lines[i]
         if line.strip().startswith("#EXTINF") and "," in line:
-            ad = line.rsplit(",", 1)[1].strip()
-            ch = yeni.get(norm(ad))
-            # sadece kendi grubundaysa aynı yerde güncelle, başka gruptaki aynı isimli kanala dokunma
-            if ch and ch["id"] not in islenen and f'group-title="{ch["group"]}"' in line:
-                islenen.add(ch["id"])
+            ad = line.rsplit(",", 1)[1].strip().upper()
+            ch = yeni.get(ad)
+            if ch and ch["name"] not in islenen and f'group-title="{ch["group"]}"' in line:
+                islenen.add(ch["name"])
                 out.append(extinf(ch))
                 i += 1
+                # sadece bu kanalin EXTVLCOPT + url satirini atla
                 while i < len(lines) and lines[i].strip().startswith("#EXTVLCOPT"):
                     i += 1
                 if i < len(lines) and lines[i].strip().startswith("http"):
                     i += 1
                 out.append(ch["url"] + "\n")
                 guncel += 1
+                print(f"[~] Ayni yerde: {ch['name']}")
                 continue
         out.append(line)
         i += 1
 
     eklenen = 0
-    for ch in [c for c in working if c["id"] not in islenen]:
+    for ch in working:
+        if ch["name"] in islenen:
+            continue
         blok = [extinf(ch), ch["url"] + "\n"]
+        # grubun SON kanalinin url'sinin hemen alti
         son = -1
         for idx, l in enumerate(out):
             if l.strip().startswith("#EXTINF") and f'group-title="{ch["group"]}"' in l:
                 j = idx + 1
-                while j < len(out) and not out[j].strip().startswith("#EXTINF"):
+                while j < len(out) and out[j].strip().startswith("#EXTVLCOPT"):
+                    j += 1
+                if j < len(out) and out[j].strip().startswith("http"):
                     j += 1
                 son = j
         if son == -1:
@@ -124,10 +122,11 @@ def update_m3u(working):
         else:
             out[son:son] = blok
         eklenen += 1
+        print(f"[+] Grubuna eklendi: {ch['name']}")
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         f.writelines(out)
-    print(f"{GREEN}[✓] {OUTPUT_FILE}: {guncel} aynı yerde güncellendi, {eklenen} grubuna eklendi.{RESET}")
+    print(f"{GREEN}[✓] {guncel} guncellendi, {eklenen} eklendi, digerlerine dokunulmadi.{RESET}")
 
 def main():
     print(f"{GREEN}Atom -> {OUTPUT_FILE}{RESET}\n" + "=" * 60)
@@ -142,7 +141,7 @@ def main():
             print("✗")
         time.sleep(0.3)
     if not working:
-        print("❌ Hiçbiri yakalanamadı, dosyaya dokunulmadı.")
+        print("❌ Hicbiri yakalanamadi, dokunulmadi.")
         return
     save_individual(working)
     update_m3u(working)
