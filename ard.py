@@ -41,9 +41,9 @@ def generate_playlist():
 
         # GRUP AYRIMI
         if name.lower().startswith("bein sports"):
-            group = "🟪◆ BEIN SPORTS 📺⭕"
+            group = "🟩◆  beIN SPORTS 🖥"
         else:
-            group = "🟨◆ DİĞER SPOR 📺⭕"
+            group = "🟩◆  S | TABii |TİVİBU SPOR ⚽"
 
         extinf = (
             f'#EXTINF:-1 tvg-name="{name}" '
