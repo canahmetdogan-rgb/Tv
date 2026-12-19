@@ -17,11 +17,11 @@ M3U_FILE = "68.m3u"
 STREAM_REFERER = HOME_URL
 EPG_URL = "https://raw.githubusercontent.com/ipmirti68/epg/main/epg.xml"
 
-GRUP_BEIN = "🟩◆ beIN SPORTS 🖥"
-GRUP_S = "🟩◆ S SPORT | TABii | TİVİBU SPOR ⚽"
+GRUP_BEIN = "🟩◆  beIN SPORTS 🖥"
+GRUP_S = "🟩◆  S | TABii |TİVİBU SPOR ⚽"
 GRUP_SPOR = "🟩◆ SPOR 🏟️"
 
-ESKI_GRUP = "KralBozguncu"
+ESKI_GRUP = "Kral"
 HEDEF_GRUPLAR = [GRUP_BEIN, GRUP_S, GRUP_SPOR, ESKI_GRUP]
 
 FALLBACK_BASE_URLS = [
