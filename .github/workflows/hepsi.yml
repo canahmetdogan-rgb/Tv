@@ -51,7 +51,7 @@ jobs:
 
       - name: mahsun calistir
         continue-on-error: true
-        run: python mahsun.y
+        run: python mahsun.py
 
       - name: mahsun kaydet
         if: always()
