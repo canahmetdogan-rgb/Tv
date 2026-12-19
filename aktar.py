@@ -51,7 +51,7 @@ AKTARIMLAR = [
         "ek_kod": "⭕",
     },
     {
-        "kaynak_url": "http://79.76.38.21/YouTube.php?ID=@@%C4%B0kincibahardizi&type=Dizi ",
+        "kaynak_url": "http://79.76.38.21/YouTube.php?ID=@ikincibahardizi&type=Dizi ",
         "kaynak_grup": "",
         "aranacak": "",
         "hedef_grup": "🔳◆ DİZİ | İKİNCİ BAHAR ",
@@ -73,7 +73,7 @@ AKTARIMLAR = [
         "aranacak": "",
         "hedef_grup": "🟩◆  beIN SPORTS 🇸🇦⚽",
         "hedef_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10",
-        "ek_kod": "⭕",
+        "ek_kod": "1⭕",
         "grup_onek": True,
     },
     {
@@ -82,7 +82,7 @@ AKTARIMLAR = [
         "aranacak": "",
         "hedef_grup": "🟩◆  beIN SPORTS 🇸🇦⚽",
         "hedef_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10",
-        "ek_kod": "⭕",
+        "ek_kod": "2⭕",
         "grup_onek": True,
     },
     {
@@ -91,7 +91,7 @@ AKTARIMLAR = [
         "aranacak": "",
         "hedef_grup": "🟩◆  beIN SPORTS 🇸🇦⚽",
         "hedef_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10",
-        "ek_kod": "⭕",
+        "ek_kod": "3⭕",
         "grup_onek": True,
     },
     {
