@@ -1,6 +1,6 @@
 
 TARGET_URL = "https://selcuksports180.top"
-OUTPUT_FILE = "mirti68.m3u"
+OUTPUT_FILE = "mirtitv.m3u"
 
 # Kanal adı, URL kodu/yolu, tip ve logosu
 channels = [
