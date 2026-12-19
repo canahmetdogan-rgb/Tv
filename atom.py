@@ -10,7 +10,7 @@ GREEN = "\033[92m"
 RESET = "\033[0m"
 
 GRUP_BEIN = "🟩◆  beIN SPORTS 🖥"
-GRUP_SPOR = "🟩◆ SPORTS ⭕"
+GRUP_SPOR = "🟩◆  S | TABii |TİVİBU SPOR ⚽"
 
 # id, isim, tvg-id (EPG), logo, grup
 KANALLAR = [
