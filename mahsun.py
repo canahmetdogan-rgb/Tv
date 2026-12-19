@@ -21,7 +21,7 @@ HEADERS = {
     "Accept-Language": "tr-TR,tr;q=0.9,en-US;q=0.8,en;q=0.7",
 }
 
-OUTPUT_FILENAME = "mirtitv.m3u"
+OUTPUT_FILENAME = "68.m3u"
 DEFAULT_LOGO = "https://i.imgur.com/OqdfQmw.png"
 
 # ==================================================
