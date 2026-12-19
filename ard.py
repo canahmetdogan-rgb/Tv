@@ -1,72 +1,100 @@
+import os
+import re
 
 TARGET_URL = "https://selcuksports180.top"
 OUTPUT_FILE = "mirtitv.m3u"
-
-# Kanal adı, URL kodu/yolu, tip ve logosu
-channels = [
-    ("Bein Sports 1", "b1", "tracks", "https://resmim.net/cdn/2026/07/22/ETtrXH.png"),
-    ("Bein Sports 2", "b2", "tracks", "https://resmim.net/cdn/2026/07/22/ETtrXH.png"),
-    ("Bein Sports 3", "b3", "tracks", "https://resmim.net/cdn/2026/07/22/ETtrXH.png"),
-    ("Bein Sports 4", "b4", "tracks", "https://resmim.net/cdn/2026/07/22/ETtrXH.png"),
-    ("Bein Sports 5", "b5", "tracks", "https://resmim.net/cdn/2026/07/22/ETtrXH.png"),
-    ("Bein Sports Max 1", "bm1", "tracks", "https://resmim.net/cdn/2026/07/22/ETtrXH.png"),
-    ("Bein Sports Max 2", "bm2", "tracks", "https://resmim.net/cdn/2026/07/22/ETtrXH.png"),
-    ("S Sport", "ss", "tracks", "https://yt3.googleusercontent.com/vJ6tfodHaOIAQbgPIN6Oa0cPUk5gdFAuXbLEPxMlnthgOQ2tBr8FU2UweMk-ksmyKiW3bIiFyRU=s900-c-k-c0x00ffffff-no-rj"),
-    ("S Sport 2", "ss2", "tracks", "https://yt3.googleusercontent.com/vJ6tfodHaOIAQbgPIN6Oa0cPUk5gdFAuXbLEPxMlnthgOQ2tBr8FU2UweMk-ksmyKiW3bIiFyRU=s900-c-k-c0x00ffffff-no-rj"),
-    ("TRT Spor", "trtspor", "tracks", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjuGO-ReknxTi5qGL5Y2gaAfXj3HfGoRcgBzcnGFLow29NQxwFk_gUGls&s=10"),
-    ("TRT 1", "trt1", "tracks", "https://www.trt.net.tr/_nuxt/img/trt-1-televizyon-kanali.4c9c3dd.png"),
-    ("A Spor", "aspor", "tracks", "https://cdn.aptoide.com/imgs/5/0/d/50d4bfd3c109b25b96c8e95c4d9d7df9_icon.png")
-]
-
 BASE_DOMAIN = "https://css.d6e3ess6e065r5.help/"
 
+GRUP_BEIN = "🟩◆  beIN SPORTS 🖥"
+GRUP_SPOR = "🟩◆  S | TABii |TİVİBU SPOR ⚽"
+
+# isim, kod, tvg-id (EPG), logo
+channels = [
+    ("BEIN SPORTS 1-S", "beyin1", "beIN SPORTS 1", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-1-tr.png"),
+    ("BEIN SPORTS 2-S", "b2", "beIN SPORTS 2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-2-tr.png"),
+    ("BEIN SPORTS 3-S", "b3", "beIN SPORTS 3", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-3-tr.png"),
+    ("BEIN SPORTS 4-S", "b4", "beIN SPORTS 4", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-4-tr.png"),
+    ("BEIN SPORTS 5-S", "b5", "beIN SPORTS 5", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-5-tr.png"),
+    ("BEIN SPORTS MAX 1-S", "bm1", "beIN SPORTS MAX 1", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-1-tr.png"),
+    ("BEIN SPORTS MAX 2-S", "bm2", "beIN SPORTS MAX 2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-2-tr.png"),
+    ("S SPORT-S", "ss", "S Sport", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-tr.png"),
+    ("S SPORT 2-S", "ss2", "S Sport 2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-2-tr.png"),
+    ("TRT SPOR-S", "trtspor", "TRT Spor", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-spor-tr.png"),
+    ("TRT 1-S", "trt1", "trt1", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-1-tr.png"),
+    ("A SPOR-S", "aspor", "A Spor", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-spor-tr.png"),
+]
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]", "", s.lower().replace("ı", "i"))
+
+def blok(ch):
+    name, code, epg, logo = ch
+    group = GRUP_BEIN if name.startswith("BEIN") else GRUP_SPOR
+    url = f"{BASE_DOMAIN}/{code}/tracks-v1a1/mono.m3u8"
+    return [
+        f'#EXTINF:-1 tvg-id="{epg}" tvg-name="{epg}" tvg-logo="{logo}" group-title="{group}",{name}\n',
+        f"#EXTVLCOPT:http-referrer={TARGET_URL}/\n",
+        "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\n",
+        url + "\n",
+    ], group
+
 def generate_playlist():
-    m3u_lines = [
-        "#EXTM3U",
-        "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        f"#EXTVLCOPT:http-referrer={TARGET_URL}",
-        ""
-    ]
+    if not os.path.exists(OUTPUT_FILE) or os.path.getsize(OUTPUT_FILE) < 5000:
+        print(f"❌ {OUTPUT_FILE} yok / çok küçük, dokunulmadı.")
+        return
 
-    valid_count = 0
+    with open(OUTPUT_FILE, encoding="utf-8", errors="ignore") as f:
+        lines = f.readlines()
 
-    for idx, (name, code_or_path, path_type, logo) in enumerate(channels):
+    yeni = {norm(c[0]): c for c in channels}
+    out, islenen, guncel, i = [], set(), 0, 0
 
-        if path_type == "hls":
-            stream_url = f"{BASE_DOMAIN}/{code_or_path}"
-        elif idx == 0:
-            stream_url = f"{BASE_DOMAIN}//beyin1/tracks-v1a1/mono.m3u8"
+    while i < len(lines):
+        line = lines[i]
+        if line.strip().startswith("#EXTINF") and "," in line:
+            ad = line.rsplit(",", 1)[1].strip()
+            ch = yeni.get(norm(ad))
+            if ch and ch[0] not in islenen:
+                b, group = blok(ch)
+                # sadece kendi grubundaysa aynı yerde güncelle
+                if f'group-title="{group}"' in line:
+                    islenen.add(ch[0])
+                    out.extend(b)
+                    i += 1
+                    while i < len(lines) and lines[i].strip().startswith("#EXTVLCOPT"):
+                        i += 1
+                    if i < len(lines) and lines[i].strip().startswith("http"):
+                        i += 1
+                    guncel += 1
+                    print(f"[~] Güncellendi: {ch[0]} | EPG: {ch[2]}")
+                    continue
+        out.append(line)
+        i += 1
+
+    eklenen = 0
+    for ch in channels:
+        if ch[0] in islenen:
+            continue
+        b, group = blok(ch)
+        son = -1
+        for idx, l in enumerate(out):
+            if l.strip().startswith("#EXTINF") and f'group-title="{group}"' in l:
+                j = idx + 1
+                while j < len(out) and not out[j].strip().startswith("#EXTINF"):
+                    j += 1
+                son = j
+        if son == -1:
+            out.extend(b)
         else:
-            stream_url = f"{BASE_DOMAIN}//{code_or_path}/tracks-v1a1/mono.m3u8"
-
-        # GRUP AYRIMI
-        if name.lower().startswith("bein sports"):
-            group = "🟩◆  beIN SPORTS 🖥"
-        else:
-            group = "🟩◆  S | TABii |TİVİBU SPOR ⚽"
-
-        extinf = (
-            f'#EXTINF:-1 tvg-name="{name}" '
-            f'tvg-logo="{logo}" '
-            f'group-title="{group}",{name}'
-        )
-
-        m3u_lines.append(extinf)
-        m3u_lines.append(stream_url)
-
-        valid_count += 1
-        print(f"[+] Eklendi: {name} | Grup: {group}")
+            out[son:son] = b
+        eklenen += 1
+        print(f"[+] Eklendi: {ch[0]} | Grup: {group} | EPG: {ch[2]}")
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        f.write("\n".join(m3u_lines) + "\n")
+        f.writelines(out)
 
     print("--------------------------------")
-    print(f"[✓] Toplam kanal: {valid_count}")
-    print("[✓] BEIN SPORTS grubu oluşturuldu.")
-    print("[✓] DİĞER SPOR grubu oluşturuldu.")
-    print(f"[✓] Dosya: {OUTPUT_FILE}")
-    print("--------------------------------")
-
+    print(f"[✓] {guncel} güncellendi, {eklenen} eklendi -> {OUTPUT_FILE}")
 
 if __name__ == "__main__":
     generate_playlist()
