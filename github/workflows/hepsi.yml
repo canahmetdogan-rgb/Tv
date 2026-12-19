@@ -1,0 +1,122 @@
+name: MIRTI68 HEPSI BIR ARADA
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/30 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirti68-hepsi
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Paketleri kur
+        run: |
+          pip install requests pyyaml yt-dlp playwright
+          playwright install --with-deps chromium
+
+      - name: Git ayari
+        run: |
+          git config user.name "MIRTI68 Bot"
+          git config user.email "bot@mirti68.local"
+          git pull --rebase
+
+      - name: sdiziler calistir
+        continue-on-error: true
+        run: python sdiziler.py
+
+      - name: sdiziler kaydet
+        if: always()
+        run: |
+          git add -A
+          git diff --cached --quiet || git commit -m "sdiziler guncelle"
+          git pull --rebase
+          git push
+
+      - name: mahsun calistir
+        continue-on-error: true
+        run: python mahsun.py
+
+      - name: mahsun kaydet
+        if: always()
+        run: |
+          git add -A
+          git diff --cached --quiet || git commit -m "mahsun guncelle"
+          git pull --rebase
+          git push
+
+      - name: iptv calistir
+        continue-on-error: true
+        run: python iptv.py
+
+      - name: iptv kaydet
+        if: always()
+        run: |
+          git add -A
+          git diff --cached --quiet || git commit -m "iptv guncelle"
+          git pull --rebase
+          git push
+
+      - name: ard calistir
+        continue-on-error: true
+        run: python ard.py
+
+      - name: ard kaydet
+        if: always()
+        run: |
+          git add -A
+          git diff --cached --quiet || git commit -m "ard guncelle"
+          git pull --rebase
+          git push
+
+      - name: atom calistir
+        continue-on-error: true
+        run: python atom.py
+
+      - name: atom kaydet
+        if: always()
+        run: |
+          git add -A
+          git diff --cached --quiet || git commit -m "atom guncelle"
+          git pull --rebase
+          git push
+
+      - name: macizle calistir
+        continue-on-error: true
+        run: python macizle.py
+
+      - name: macizle kaydet
+        if: always()
+        run: |
+          git add -A
+          git diff --cached --quiet || git commit -m "macizle guncelle"
+          git pull --rebase
+          git push
+
+      - name: aktar calistir
+        continue-on-error: true
+        run: python aktar.py
+
+      - name: aktar kaydet
+        if: always()
+        run: |
+          git add -A
+          git diff --cached --quiet || git commit -m "aktar guncelle"
+          git pull --rebase
+          git push
