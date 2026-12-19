@@ -4,7 +4,7 @@ import requests
 import concurrent.futures
 from datetime import datetime
 
-M3U_FILE = "mirtitv.m3u"
+M3U_FILE = "68.m3u"
 GRUP = "🟩◆ GOLLER ⭕"
 
 # Sade bu sezon
