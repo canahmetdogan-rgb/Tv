@@ -87,7 +87,7 @@ jobs:
 
       - name: atom calistir
         continue-on-error: true
-        run: python atom.y
+        run: python atom.py
 
       - name: atom kaydet
         if: always()
