@@ -29,7 +29,7 @@ DEFAULT_LOGO = "https://i.imgur.com/OqdfQmw.png"
 # ==================================================
 
 channels = [
-    ("androstreamlivebiraz1", "beIN SPORTS 1ᴴᴰ ᵐ⭕", "beinsports 1.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
+    ("androstreamlivebiraz1", "beIN SPORTS 1ᴴᴰ Ⓜ⭕", "beinsports 1.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
     ("androstreamlivebs1", "beIN SPORTS 1 ᵐ⭕", "beinsports 1.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
     ("androstreamlivebs2", "beIN SPORTS 2 ᵐ⭕", "beinsports 2.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
     ("androstreamlivebs3", "beIN SPORTS 3 ᵐ⭕", "beinsports 3.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
