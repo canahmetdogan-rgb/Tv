@@ -35,39 +35,38 @@ jobs:
         run: |
           git config user.name "MIRTI68 Bot"
           git config user.email "bot@mirti68.local"
-          git pull --rebase
+          git pull --rebase --autostash
 
       - name: Kim nereden okuyor
         run: |
-          echo "===== 68.m3u / uzaktan liste okuyan satirlar ====="
-          grep -n -E "68\.m3u|mirtitv|mirti68\.m3u|raw\.githubusercontent|requests\.get\(.*m3u|HEDEF|KAYNAK|OUTPUT" *.py || true
+          grep -n -E "68\.m3u|mirtitv|mirti68\.m3u|raw\.githubusercontent|HEDEF|KAYNAK|OUTPUT" *.py || true
 
       - name: Hepsini sirayla calistir ve izle
         run: |
           izle() {
             echo "===== $1 ====="
             echo "satir=$(wc -l < 68.m3u) kanal=$(grep -c '^#EXTINF' 68.m3u) hash=$(sha256sum 68.m3u | cut -c1-12)"
-            grep -i -A2 'BEIN SPORTS 1' 68.m3u | head -6 || echo "BEIN 1 YOK"
+            grep -i -A1 'BEIN SPORTS 1' 68.m3u | head -4 || echo "BEIN 1 YOK"
           }
 
           kaydet() {
-            git add -- 68.m3u
+            git add -A -- ':!__pycache__' ':!*.pyc'
             if git diff --cached --quiet; then
-              echo "⚠️ $1: 68.m3u DEGISMEDI"
+              echo "⚠️ $1: DEGISIKLIK YOK"
             else
               git diff --cached --stat
               git commit -m "$1 guncelle"
-              git pull --rebase
-              git push
+              git pull --rebase --autostash || true
+              git push || echo "❌ $1 push olmadi"
               echo "✅ $1 push: $(git rev-parse --short HEAD)"
             fi
           }
 
           calistir() {
             izle "$1 ONCE"
-            python "$2" || echo "❌ $1 HATA VERDI"
+            python "$2" || echo "❌ $1 HATA VERDI, devam"
             izle "$1 SONRA"
-            kaydet "$1"
+            kaydet "$1" || echo "❌ $1 kaydet hata, devam"
           }
 
           calistir sdiziler sdiziler.py
