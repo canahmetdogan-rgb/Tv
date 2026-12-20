@@ -539,6 +539,30 @@ https://ds.sms23tsg2e06105.help//b5/tracks-v1a1/mono.m3u8
 https://ds.sms23tsg2e06105.help//bm1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS MAX 2" tvg-name="BEIN SPORTS MAX 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-2-tr.png" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS MAX 2Ⓐ
 https://ds.sms23tsg2e06105.help//bm2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS 1" tvg-name="beIN SPORTS 1" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS 1 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukbeinsports1/playlist.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS 2" tvg-name="beIN SPORTS 2" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS 2 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukbeinsports2/playlist.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS 3" tvg-name="beIN SPORTS 3" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS 3 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukbeinsports3/playlist.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS 4" tvg-name="beIN SPORTS 4" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS 4 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukbeinsports4/playlist.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS 5" tvg-name="beIN SPORTS 5" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS 5 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukbeinsports5/playlist.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS MAX 1" tvg-name="beIN SPORTS MAX 1" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS MAX 1 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukbeinsportsmax1/playlist.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS MAX 2" tvg-name="beIN SPORTS MAX 2" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS MAX 2 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukbeinsportsmax2/playlist.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS HABER" tvg-name="beIN SPORTS HABER" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS HABER ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukbeinsportshaber/playlist.m3u8
 #EXTINF:-1 tvg-name="beinsports" tvg-logo="https://i.imgur.com/TgW5452.png" group-title="🟩◆  beIN SPORTS 📡",beIN SPORTS 1  3840x2160
 http://ekmek82.shop/live/adnan678/uBjabktvQP/1505748.m3u
 #EXTINF:-1 tvg-name="beinsports" tvg-logo="https://i.imgur.com/TgW5452.png" group-title="🟩◆  beIN SPORTS 📡",beİN SPORTS 1 1280x720
@@ -1779,6 +1803,51 @@ https://ds.sms23tsg2e06105.help//ss/tracks-v1a1/mono.m3u8
 https://ds.sms23tsg2e06105.help//ss2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-spor-tr.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",A SPORⒶ
 https://ds.sms23tsg2e06105.help//aspor/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT 1 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukssport/playlist.m3u8
+#EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT 2 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukssport2/playlist.m3u8
+#EXTINF:-1 tvg-id="S Sport Plus 1" tvg-name="S Sport Plus 1" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT PLUS 1 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukssplus1/playlist.m3u8
+#EXTINF:-1 tvg-id="S Sport Plus 4" tvg-name="S Sport Plus 4" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT PLUS 4 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukssplus4/playlist.m3u8
+#EXTINF:-1 tvg-id="S Sport Plus 6" tvg-name="S Sport Plus 6" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT PLUS 6 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukssplus6/playlist.m3u8
+#EXTINF:-1 tvg-id="S Sport Plus 7" tvg-name="S Sport Plus 7" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT PLUS 7 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukssplus7/playlist.m3u8
+#EXTINF:-1 tvg-id="S Sport Plus 8" tvg-name="S Sport Plus 8" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT PLUS 8 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukssplus8/playlist.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor" tvg-name="Tivibu Spor" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",TİVİBU SPOR ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcuktivibuspor/playlist.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",TİVİBU SPOR 1 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcuktivibuspor1/playlist.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor 2" tvg-name="Tivibu Spor 2" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",TİVİBU SPOR 2 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcuktivibuspor2/playlist.m3u8
+#EXTINF:-1 tvg-id="Tabii Spor" tvg-name="Tabii Spor" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",TABII SPOR ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcuktabiispor/playlist.m3u8
+#EXTINF:-1 tvg-id="Tabii Spor 2" tvg-name="Tabii Spor 2" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",TABII SPOR 2 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcuktabiispor2/playlist.m3u8
+#EXTINF:-1 tvg-id="Tabii Spor 3" tvg-name="Tabii Spor 3" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",TABII SPOR 3 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcuktabiispor3/playlist.m3u8
+#EXTINF:-1 tvg-id="Tabii Spor 5" tvg-name="Tabii Spor 5" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",TABII SPOR 5 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcuktabiispor5/playlist.m3u8
+#EXTINF:-1 tvg-id="Tabii Spor 6" tvg-name="Tabii Spor 6" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",TABII SPOR 6 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcuktabiispor6/playlist.m3u8
 #EXTINF:-1 group-title="⬛◆  SİNEMA  🎬",Filmbox
 http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/66460
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/rexQsjRsc5VyhC7DivsOGxuFpbC1lHp6PRvgIYlLC6KYAIxOvTpgO1ZRILx9PDQfY23qvZYMEQ" group-title="⬛◆  SİNEMA  🎬",ERSOY FiLM
