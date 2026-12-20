@@ -109,7 +109,7 @@ def pretty(name):
 
 def norm(name):
     name = name.lower()
-    name = name.replace("⭕", "").replace("▶", "")
+    name = name.replace("Ⓚ⭕", "").replace("▶", "")
     name = name.replace("ı", "i")
     name = name.replace("İ", "i")
     return re.sub(r"[^a-z0-9çğöşü]+", " ", name).strip()
