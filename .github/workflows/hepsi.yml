@@ -73,11 +73,11 @@ jobs:
           git pull --rebase
           git push
 
-      - name: ard calistir
+      - name: kral calistir
         continue-on-error: true
         run: python kral.py
 
-      - name: ard kaydet
+      - name: kral kaydet
         if: always()
         run: |
           git add -A
@@ -97,11 +97,11 @@ jobs:
           git pull --rebase
           git push
 
-      - name: macizle calistir
+      - name: goller calistir
         continue-on-error: true
         run: python goller.py
 
-      - name: macizle kaydet
+      - name: goller kaydet
         if: always()
         run: |
           git add -A
