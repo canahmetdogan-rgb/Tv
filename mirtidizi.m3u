@@ -3337,6 +3337,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53732&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/b45cb1af4080be19dd908408.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BENİ AFFET (2011)",S01E688
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53733&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/21fe3244404ca838e0c910fa.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BENİ AFFET (2011)",S01E689
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53765&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/cb675c374bdca688ff365210.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BENİ AFFET (2011)",S01E690
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53804&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/c90cbcb949fbac6ea2a6dd4d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BENİ AFFET (2011)",S01E691
@@ -13941,38 +13943,48 @@ https://pixeldrain.com/api/file/chZXM9id
 https://pixeldrain.com/api/file/oXWZYPja
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S02E10
 https://pixeldrain.com/api/file/DNJB8qu7
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S02E11
+https://pixeldrain.com/api/file/ywHZHwWb
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S02E12
+https://pixeldrain.com/api/file/58dAfSdt
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S02E13
+https://pixeldrain.com/api/file/AJz6XMEC
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S02E14
+https://pixeldrain.com/api/file/dAT3EVGC
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S02E17
+https://pixeldrain.com/api/file/qT6pbgaD
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S02E18
+https://pixeldrain.com/api/file/vxDaQ5Dk
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S02E19
+https://pixeldrain.com/api/file/E8RjyYji
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S02E20
 https://pixeldrain.com/api/file/ZgngJhMj
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S02E21
 https://pixeldrain.com/api/file/VxDzSp81
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S02E22
 https://pixeldrain.com/api/file/9AvYBfpa
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S03E01
-https://pixeldrain.com/api/file/DJMwDsMU
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S03E02
-https://pixeldrain.com/api/file/EiZSFBFq
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S03E03
-https://pixeldrain.com/api/file/ir5kmtxa
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S03E04
-https://pixeldrain.com/api/file/yzdUZs2E
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S03E08
-https://pixeldrain.com/api/file/uktqgDFp
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S03E11
-https://pixeldrain.com/api/file/4saYn83L
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S03E05
+https://pixeldrain.com/api/file/EBT53Tde
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S03E09
+https://pixeldrain.com/api/file/bw3mXnii
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S03E12
+https://pixeldrain.com/api/file/cYdrxv51
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S03E13
 https://pixeldrain.com/api/file/9Wo5hD2B
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S03E17
+https://pixeldrain.com/api/file/ugbDiamC
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S03E18
 https://pixeldrain.com/api/file/24xQmapa
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S03E20
-https://pixeldrain.com/api/file/CEzuAUrd
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S03E22
-https://pixeldrain.com/api/file/HePy9aTi
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S04E05
-https://pixeldrain.com/api/file/fwDayqdS
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S04E06
-https://pixeldrain.com/api/file/DZWbGmSb
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S04E09
-https://pixeldrain.com/api/file/DTN2wNHB
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S03E21
+https://pixeldrain.com/api/file/82yY5dut
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S05E06
+https://pixeldrain.com/api/file/GDHstdKr
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S05E07
+https://pixeldrain.com/api/file/Aew2Ztf9
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S05E08
+https://pixeldrain.com/api/file/bB41Paf5
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 FRİNGE (2008) ⭐8.6",S05E11
+https://pixeldrain.com/api/file/9S6t6NJv
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/a3a690264bbaa1ac22c13571.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 MAKBER (1995)",S01E02
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30228&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/dc0799574cf5bf4c54ddcd33.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 MAKBER (1995)",S01E03
@@ -18379,8 +18391,6 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_85
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_85922&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/0725c5a342b59b03ee26d3dd.jpg" group-title="🔳◆ DİZİ ❓ | ❓ DEMET VE ALİŞAN İLE SABAH SABAH",S01E165
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_85951&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/0725c5a342b59b03ee26d3dd.jpg" group-title="🔳◆ DİZİ ❓ | ❓ DEMET VE ALİŞAN İLE SABAH SABAH",S01E166
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_85968&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/0725c5a342b59b03ee26d3dd.jpg" group-title="🔳◆ DİZİ ❓ | ❓ DEMET VE ALİŞAN İLE SABAH SABAH",S01E167
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_85973&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/0725c5a342b59b03ee26d3dd.jpg" group-title="🔳◆ DİZİ ❓ | ❓ DEMET VE ALİŞAN İLE SABAH SABAH",S01E168
@@ -19993,8 +20003,6 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_77
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_77485&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/10aa241b4d43abc595612aca.jpg" group-title="🔳◆ DİZİ ❓ | ❓ EN GÜZEL",S01E167
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_77503&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/8c41a0d54e3181d283095299.jpg" group-title="🔳◆ DİZİ ❓ | ❓ EN GÜZEL",S01E168
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_77608&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/328054524a81b2953bf0c3a9.jpg" group-title="🔳◆ DİZİ ❓ | ❓ EN GÜZEL",S01E169
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_78173&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/ddb6251f4296b8c710172324.jpg" group-title="🔳◆ DİZİ ❓ | ❓ EN GÜZEL",S01E170
@@ -20713,8 +20721,6 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50511&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/62c5e184454a847447c049a8.jpg" group-title="🔳◆ DİZİ ❓ | ❓ EN GÜZEL",S01E527
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50558&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/255c1c8142dbb83e0b5e022a.jpg" group-title="🔳◆ DİZİ ❓ | ❓ EN GÜZEL",S01E528
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50559&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/7f538446485f8818d053ad17.jpg" group-title="🔳◆ DİZİ ❓ | ❓ EN GÜZEL",S01E529
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50586&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/e85b1e684d8bb1b167d86114.jpg" group-title="🔳◆ DİZİ ❓ | ❓ EN GÜZEL",S01E530
@@ -27155,6 +27161,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_38
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_38798_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/489f237c431180013eb5070c.jpg" group-title="🔳◆ DİZİ ❓ | ❓ SOFRAMIZ",S01E357
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_38822_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/489f237c431180013eb5070c.jpg" group-title="🔳◆ DİZİ ❓ | ❓ SOFRAMIZ",S01E358
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_38839_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/489f237c431180013eb5070c.jpg" group-title="🔳◆ DİZİ ❓ | ❓ SOFRAMIZ",S01E359
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_38880_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/489f237c431180013eb5070c.jpg" group-title="🔳◆ DİZİ ❓ | ❓ SOFRAMIZ",S01E360
@@ -28895,6 +28903,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_32
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_32932&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/36eadbad4446a9b9940de2bb.jpg" group-title="🔳◆ DİZİ ❓ | ❓ SÜPER STARLİFE",S01E392
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_32933&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/36eadbad4446a9b9940de2bb.jpg" group-title="🔳◆ DİZİ ❓ | ❓ SÜPER STARLİFE",S01E393
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_32934&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/36eadbad4446a9b9940de2bb.jpg" group-title="🔳◆ DİZİ ❓ | ❓ SÜPER STARLİFE",S01E394
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_32935&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/36eadbad4446a9b9940de2bb.jpg" group-title="🔳◆ DİZİ ❓ | ❓ SÜPER STARLİFE",S01E395
