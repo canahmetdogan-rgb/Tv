@@ -85,6 +85,7 @@ jobs:
           calistir atom     atom.py
           calistir goller   goller.py
           calistir aktar    aktar.py
+          calistir tube     tube.py
           calistir selcuk   selcuk.py
 
           python /tmp/izle.py "EN SON"
