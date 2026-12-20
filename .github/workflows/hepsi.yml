@@ -37,98 +37,47 @@ jobs:
           git config user.email "bot@mirti68.local"
           git pull --rebase
 
-      - name: sdiziler calistir
-        continue-on-error: true
-        run: python sdiziler.py
-
-      - name: sdiziler kaydet
-        if: always()
+      - name: Kim nereden okuyor
         run: |
-          git add -A
-          git diff --cached --quiet || git commit -m "sdiziler guncelle"
-          git pull --rebase
-          git push
+          echo "===== 68.m3u / uzaktan liste okuyan satirlar ====="
+          grep -n -E "68\.m3u|mirtitv|mirti68\.m3u|raw\.githubusercontent|requests\.get\(.*m3u|HEDEF|KAYNAK|OUTPUT" *.py || true
 
-      - name: mahsun calistir
-        continue-on-error: true
-        run: python mahsun.py
-
-      - name: mahsun kaydet
-        if: always()
+      - name: Hepsini sirayla calistir ve izle
         run: |
-          git add -A
-          git diff --cached --quiet || git commit -m "mahsun guncelle"
-          git pull --rebase
-          git push
+          izle() {
+            echo "===== $1 ====="
+            echo "satir=$(wc -l < 68.m3u) kanal=$(grep -c '^#EXTINF' 68.m3u) hash=$(sha256sum 68.m3u | cut -c1-12)"
+            grep -i -A2 'BEIN SPORTS 1' 68.m3u | head -6 || echo "BEIN 1 YOK"
+          }
 
-      - name: iptv calistir
-        continue-on-error: true
-        run: python iptv.py
+          kaydet() {
+            git add -- 68.m3u
+            if git diff --cached --quiet; then
+              echo "⚠️ $1: 68.m3u DEGISMEDI"
+            else
+              git diff --cached --stat
+              git commit -m "$1 guncelle"
+              git pull --rebase
+              git push
+              echo "✅ $1 push: $(git rev-parse --short HEAD)"
+            fi
+          }
 
-      - name: iptv kaydet
-        if: always()
-        run: |
-          git add -A
-          git diff --cached --quiet || git commit -m "iptv guncelle"
-          git pull --rebase
-          git push
+          calistir() {
+            izle "$1 ONCE"
+            python "$2" || echo "❌ $1 HATA VERDI"
+            izle "$1 SONRA"
+            kaydet "$1"
+          }
 
-      - name: kral calistir
-        continue-on-error: true
-        run: python kral.py
+          calistir sdiziler sdiziler.py
+          calistir mahsun   mahsun.py
+          calistir iptv     iptv.py
+          calistir kral     kral.py
+          calistir atom     atom.py
+          calistir goller   goller.py
+          calistir aktar    aktar.py
+          calistir selcuk   selcuk.py
 
-      - name: kral kaydet
-        if: always()
-        run: |
-          git add -A
-          git diff --cached --quiet || git commit -m "ard guncelle"
-          git pull --rebase
-          git push
-
-      - name: atom calistir
-        continue-on-error: true
-        run: python atom.py
-
-      - name: atom kaydet
-        if: always()
-        run: |
-          git add -A
-          git diff --cached --quiet || git commit -m "atom guncelle"
-          git pull --rebase
-          git push
-
-      - name: goller calistir
-        continue-on-error: true
-        run: python goller.py
-
-      - name: goller kaydet
-        if: always()
-        run: |
-          git add -A
-          git diff --cached --quiet || git commit -m "macizle guncelle"
-          git pull --rebase
-          git push
-
-      - name: aktar calistir
-        continue-on-error: true
-        run: python aktar.py
-
-      - name: aktar kaydet
-        if: always()
-        run: |
-          git add -A
-          git diff --cached --quiet || git commit -m "aktar guncelle"
-          git pull --rebase
-          git push
-
-      - name: selcuk calistir
-        continue-on-error: true
-        run: python "selcuk.py"
-
-      - name: selcuk kaydet
-        if: always()
-        run: |
-          git add -A
-          git diff --cached --quiet || git commit -m "selcuk guncelle"
-          git pull --rebase
-          git push
+          izle "EN SON"
+          git log --oneline -10
