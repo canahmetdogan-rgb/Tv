@@ -69,25 +69,25 @@ def get_all_channels():
     """Kanal ID, isim, EPG, logo ve grup bilgileri."""
 
     return [
-        ("bein-sports-1", "BEIN SPORTS 1-A", "BEIN SPORTS 1", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-1-tr.png", "🟩◆  beIN SPORTS 🖥"),
+        ("bein-sports-1", "BEIN SPORTS 1Ⓐ", "BEIN SPORTS 1", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-1-tr.png", "🟩◆  beIN SPORTS 🖥"),
 
-        ("bein-sports-2", "BEIN SPORTS 2-A", "BEIN SPORTS 2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-2-tr.png", "🟩◆  beIN SPORTS 🖥"),
+        ("bein-sports-2", "BEIN SPORTS 2Ⓐ", "BEIN SPORTS 2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-2-tr.png", "🟩◆  beIN SPORTS 🖥"),
 
-        ("bein-sports-3", "BEIN SPORTS 3-A", "BEIN SPORTS 3", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-3-tr.png", "🟩◆  beIN SPORTS 🖥"),
+        ("bein-sports-3", "BEIN SPORTS 3Ⓐ", "BEIN SPORTS 3", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-3-tr.png", "🟩◆  beIN SPORTS 🖥"),
 
-        ("bein-sports-4", "BEIN SPORTS 4-A", "BEIN SPORTS 4", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-4-tr.png", "🟩◆  beIN SPORTS 🖥"),
+        ("bein-sports-4", "BEIN SPORTS 4Ⓐ", "BEIN SPORTS 4", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-4-tr.png", "🟩◆  beIN SPORTS 🖥"),
 
-        ("bein-sports-5", "BEIN SPORTS 5-A", "BEIN SPORTS 5", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-5-tr.png", "🟩◆  beIN SPORTS 🖥"),
+        ("bein-sports-5", "BEIN SPORTS 5Ⓐ", "BEIN SPORTS 5", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-5-tr.png", "🟩◆  beIN SPORTS 🖥"),
 
-        ("bein-sports-max-1", "BEIN SPORTS MAX 1-A", "BEIN SPORTS MAX 1", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-1-tr.png", "🟩◆  beIN SPORTS 🖥"),
+        ("bein-sports-max-1", "BEIN SPORTS MAX 1Ⓐ", "BEIN SPORTS MAX 1", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-1-tr.png", "🟩◆  beIN SPORTS 🖥"),
 
-        ("bein-sports-max-2", "BEIN SPORTS MAX 2-A", "BEIN SPORTS MAX 2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-2-tr.png", "🟩◆  beIN SPORTS 🖥"),
+        ("bein-sports-max-2", "BEIN SPORTS MAX 2Ⓐ", "BEIN SPORTS MAX 2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-2-tr.png", "🟩◆  beIN SPORTS 🖥"),
 
-        ("s-sport", "S SPORT-A", "S Sport", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-tr.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
+        ("s-sport", "S SPORT Ⓐ", "S Sport", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-tr.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
 
-        ("s-sport-2", "S SPORT 2-A", "S Sport 2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-2-tr.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
+        ("s-sport-2", "S SPORT 2Ⓐ", "S Sport 2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-2-tr.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
 
-        ("a-spor", "A SPOR-A", "A Spor", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-spor-tr.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
+        ("a-spor", "A SPORⒶ", "A Spor", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-spor-tr.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
     ]
 
 
