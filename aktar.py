@@ -51,7 +51,7 @@ AKTARIMLAR = [
         "ek_kod": "⭕",
     },
     {
-        "kaynak_url": "http://79.76.38.21/YouTube.php?ID=@İkincibahardizi&type=Dizi ",
+        "kaynak_url": "http://79.76.38.21/YouTube.php?ID=@%C4%B0kincibahardizi&type=Dizi ",
         "kaynak_grup": "",
         "aranacak": "",
         "hedef_grup": "🔳◆ DİZİ | İKİNCİ BAHAR ",
