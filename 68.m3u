@@ -1276,6 +1276,12 @@ https://hammer.94ea5ec4d9701a.click/live/selcukssplus7/playlist.m3u8
 #EXTINF:-1 tvg-id="Tabii Spor 2" tvg-name="Tabii Spor 2" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",TABII SPOR 2 ⭕▶
 #EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
 https://hammer.94ea5ec4d9701a.click/live/selcuktabiispor2/playlist.m3u8
+#EXTINF:-1 tvg-id="S Sport Plus 6" tvg-name="S Sport Plus 6" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT PLUS 6 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukssplus6/playlist.m3u8
+#EXTINF:-1 tvg-id="S Sport Plus 8" tvg-name="S Sport Plus 8" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT PLUS 8 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukssplus8/playlist.m3u8
 #EXTINF:-1 tvg-id="1515881" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515881.jpg" group-title="🟩◆ GOLLER ⭕",19.12.2026 | Galatasaray 1-1 Corendon Alanyaspor | 16. Hafta
 https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_gs_ala_19ara_ip&secure=1
 #EXTINF:-1 tvg-id="1515883" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515883.jpg" group-title="🟩◆ GOLLER ⭕",19.12.2026 | İstanbul Başakşehir 1-1 Erzurumspor FK | 16. Hafta
