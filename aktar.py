@@ -300,8 +300,7 @@ def epg_ismi_temizle(ad):
     a = re.sub(r"\b(480p|720p|1080p|2160p|4k|hd|fhd|uhd|web-dl|webrip|bluray|brrip|cam|ts|tr|dub|altyazi|dublaj|turkce)\b", "", a, flags=re.I)
     a = re.sub(r"[-_.]+", " ", a)
     a = re.sub(r"\s+", " ", a).strip()
-    return a.title() if a.isupper() or a.islower() else a
-    def hedefe_uyarla(rec, cfg):
+    return a.title() if a.isupper() or a.islower() else a  def hedefe_uyarla(rec, cfg):
     yeni_rec = list(rec)
     idx = next((i for i, x in enumerate(yeni_rec) if x.startswith("#EXTINF:")), None)
     if idx is None: return yeni_rec
