@@ -71,24 +71,32 @@ https://cdn.codenet.lol/streamgo/stremgo123/4906.m3u8
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=196683&extension=ts&play_token=YUIm1DgYqE
 #EXTINF:-1 tvg-id="TRT1" tvg-name="TRT1" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/trt1.png" group-title="🟨◆  ULUSAL" tvg-rec="3",TRT1²ᴷ
 https://trt.daioncdn.net/trt-1/master_1440p.m3u8?&sid=8aa3uppo48h8&app=ed3904e8-737b-4a5e-856a-1b0d7a0a94e2&ce=2
+# MIRTI68_SHOWTV_AUTO
 #EXTINF:-1 tvg-id="showtv" tvg-name="showtv" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/show.png" group-title="🟨◆  ULUSAL a" catchup="flussonic" catchup-days="1" catchup-source="https://ciner.daioncdn.net/showtv/showtv.m3u8?from={utc}&to={lutc}" tvg-rec="3",SHOW ⭕
-https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558&st=RBzhSuGauna0OGld-DJUVA&e=1664766175&tv=1&ppid=fbab0439f555023a618a99f1a41b8f02&dfp_paln=AQzzBGQE_K0gOZEiy02HKInYq3ZevNy8zcudIlDgGK8HTj1J-L2vPa_jsa3cujwil1JAU2e42HRSvRLwkW53_Cyb6ATKhhtQGLWMLSdhoSuEhfED7ELFiW2o6j3QiDh41TXRah_TMwNHNrDNlr9RE03TifbchIZTMfBMtJkHYVGVOl1WxF9BIOmZMjcr-5ambWK3X0dFuV0p2UIcKcTSBLlWQgTdremBPyXBqRkgvHSCaPmUznIdpblA6wxmCQ9TV8OoygIXj7Arq-Hijq2lS5OaDkUFhmoRlMpdsZHpnlX5T-EFQN57p6BxOJTV0NsEM29NPSuVM90ZXKfxIb1GkEDPIYgAZ2feYW5odEn-r8yO7vdOkZsOwgBUYT7uCKiJxCEDc49pgNvIfEyS61qzFEA32g5y6Z-QBF1pAohgrH8eWf5asBJWi_X_K5aOm2B9v0c1qEF-Bhl34hZU8zAiy-bAAAmP6aWxbSc0XCyHk9WyDXAxrI4RAieIkekCzO4L5DqJ0_DA4nKlWBG3S_4ixTumXdAMSxEyFRUYW_1B1ktxzJGrl9_YiZiHi4wIr1jws8Ld-EwYfcSURhdtfCTF-yJVWhQVkZ2w18wAcBA9Vbz7XNq7IwBe4QBXCP-3JMFPAiu03hftzcUHDzlYBJMjHIvbUv-6aBLVKej0SAYFb29VwrOw0GFSVZ74QlGCoW5MAMr8hiDKIpW5KxzJKNad8ozR-KzOm0nW_-DDc4JF0OqLuzC4dHjvXXja7ohLq8SDtRHJDQv8L6_1FWYIuU043EQBfYsX8P39yoRav7FkBp91srO8p3mIMFr9xB6D1t8s_yan3JsfNkpaKxaxLt8S4NYJm0NdMRChS_y9oXt2iR6fCCCGjnGVfoHFaUFSjtbl8nDvG-REj3yr4wSgQRNPNKxcvJF4s_gSIlMRvpiW3e7nbD7hOxiuVBRi-jFpnvegNcFMgMsZ1TTHVQaALvfKH9wA6t0ReZhkivIEtdm78pa0D6qxTkO772Nbv_3APzama-bE5L31ElY-pCKJDcCwvqEzQPfaqjwIl5QvC39lI6ju9sstwITs40soA-Nd_eiH164.
+https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558&st=RBzhSuGauna0OGld-DJUVA&e=1664766175&tv=1&ppid=ab29aed5d8823e21b45450540bd2f9d9&dfp_paln=AQzzBGQE98YQVzsYeh1wysZ7XoUWTHNSkz6ETev_7sd23TdFmm5eenm8Q217i1dHwyU8e5UIk-jDFtRk0xTtcGrJPiLe_tY9R5tcoWi8AomuEiP00ijWS6Rh1znPVk2dq01qErbdWH_Ce7rKjIqjFgt7c50gkNfHq4jQ3ceQAiYEK6AzRSewhpubuHwVXjDTDtcM_QqBK1qKy42dxkbHAKP_v1bF7Qlcpw6574wfNKb-n1gB1KNXGgaS2NcTsftArw5e2pjWjlIx8erPhpg-isEABc_UDlCPmVy1Qrd5us8tMt_ZIlmrRqZ70YggF_LPDgE2qNI2wBeXM9i66MKGoHi70MQMv2lwDepk3sL3XsO_dIN8z5RFDDZ5R5GVvC_Xim1FwQdmIf4fbkx5P0SYdG5-UZsdAosMBYogFvVAs-QH4Cs1acDGVvqocIX9klgZR_qaBAQBNEe_xMBOky7sm6wD-zClA5swfaL9CS6KaaK5XjTZUG7Sn78YghTVZdGz5dnL6VL6hLs3_lofht19SjBfHYnw6uBswF2HLJW3j5SrFr9Vu7FT2A7wEDqANLghMPfcTuy70D8qs4d1hOr5nktPYbHte1-NDqoDsYCkYmEIwp14I01RzkKvaB8lQ9CLbO5U2TOj2y5ohwCpriS53DzAXs_ci8HSfZDDy-ae1Se1ftxTdK5206hV36oQhrIaFwHogZ1e7OzIrRs4JEgjv2LMeUTJhoBMQFpS9GwxCyEdnYggML-bU_Lt0vlYIL7q94FOORJidx1svLtKPDZC3JOSf-0IqJAnC2awaAxv_P6I0ONm9IIStj-TmqN1B7UDnuwxPxQNnkxnxzTvMUQGW10jkb0UkXHMTK3KfO8MmgoMej9PRFXyY-Gi__d5coIoiyLS426_9LJpeJmjGIzBCIo39piLCUKqdf6LDt3NiAE8WwaXvscXX0Rq0cran6LaB4p_U6AX3pXFIh3mnz3WuwojiiZLM6TletnsIeRIB9LGiwnoCTrDnoxJ9qyMw-iBFLs7KY2j
+# MIRTI68_KANALD_AUTO
 #EXTINF:-1 tvg-id="kanald" tvg-name="kanald" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/kanald.png" group-title="🟨◆  ULUSAL a" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/155.0.0.0 Safari/537.36" http-referrer="https://www.kanald.com.tr/" referrer="https://www.kanald.com.tr/" catchup="flussonic" catchup-days="1" catchup-source="https://demiroren.daioncdn.net/kanald/kanald.m3u8?from={utc}&to={lutc}" tvg-rec="3",KANAL D ⭕
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/155.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer=https://www.kanald.com.tr/
-https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3&ppid=a11a218370899eaac78b48bb2b57d406&dfp_paln=AQzzBGQEZaW8Jaqwt2tyfNZK2F7lqQJI87HtYN0uxQQK78Gw33-0Df3-FpVkWTVwFFjKEUUQ-FV5ZsDsSC_4-9_11qqZzVNbTdqMez6W9-cqgv2jH1hiOZSo-4C6EXpt1Z7uddYO99QmCO-Rea8nqZ3oqRxfGxA6RwnehdjDe0wlTMy3x4gMeyAMR-xPTR381z8uMHARlZg5FD8-dfWKVt5U7VygDDEoPKxXb-nIZwSVBY7vckkYKWegi_nwQPrOnScJmS69KtlTazWzRcDd1t6xnso2fltZxspNdi4vntUpMy5l6Aa1NjS85K_rYXIKFt-c_bvDNFDId9vsE4_KuQdQLfNNcrKXRWcE97IO4HrHXhcALuZOzVXW5sIzjVdURNOgBdHjeIHG1Fe9KPTS7zI3GEDFl0p6IGSHLcYE14c80pl6E2l-xAirSAvJjAvEJkNSHLTUAm2FBdbKWvf9QFF06fM-vhBVR1OYndvWYKf98ZpkVbYajH28WNPUagUtGka4m2jPwdeYIgf9tx8VX7BwzBAQK2BIzGDoh2bGO-5BY3nEBYKb_qCNP4vhxAULywdZ6-9FpnsLCKGTILiFlcROT1i6uIDULJ-GVDB9V5Ct0TrrOyjj3IMhH4-nrntofB_PKPEBLquWW3QOdfUau3W4S8S_ZxLLy4KtV-cycby3XSqrVZikClyctbcbdOvGoNHnXul-4h7uErABllTmZvWx3QvPhqR06fJhnvgYbieo5vIrEt0_78F_mXyVYfI4-t9w4WX-kxGVR1gLH1VedGMWYFFp9zDnu8dkELfgdi_FM6cqWu_ftEsWBpyI0VIQv6493ADAhZv0MdC3QcCub5fZ9KjVi1NWcbCGxtouYI9y52kHrYJXzbjb_es03j_69nxXoYROL9jWmAOTxCB8YTIEtda_fE30hL_EUrn-MAj7RBhtkXciHotdORajhIwczG-OZ4jWl_vtcxBgDh5o83CIsEvlJdn9HQUBVO6AWTdmyv2tTabt8dVjRSzdBiE0xQQf4mR5yRMGTTlzt3c8wJhhFFz8BpfTO6lrnFxudHJhCGTDTs0GYO4BV4T9IQ1gsBOkfiUnPkCWuZ-i4TFWnr-11-c02ZMZWs4CcZy3XBgnwXHyOOYqyCii98sk6Waebmt7ToxkHeaj_X-kMMy0QV4AHFU0Ln8mw-MwtTNr0PFyT7vQkrO36dtgpSc7q-jlN3UINtzlrjVE0pSTLrhC0AeW92hkG9RTjevsXdYULapyo-8RZIuVEqVVXajc2QeHDEwL1z9i71K64E46DUNJEI9vehK8y-cC_6SYiOe9E6NPpydasKCd4IV5cQ2fJag6AR5rLT5oIqbJ8krqFi3KjBZFrFdZUJh8NvLu8yAaHxnBznwymyHiOCeUUJnQc185nGOi4jX3HYl8fiBYzGRkIvJ9JRNwb4dMCaRClIpXSmVgBgIHLyT9qYm5mQJjjsWt6cs7g0FbTE5yaWuYXhhDtb0F
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3&ppid=9e2ef324b7eaa359295d4115fa422252&dfp_paln=AQzzBGQECaFooAqAdDOldb0R48RIio8srsww1P1nbYI29E4_zXEFjOW4c6d7N9c7bMEROozhbF01n5TUH9hxn-75EnDpB4pFEcAnEYWkn5TkUMLmpXn5q19AkH0hGu7HqNtKZcKOqOaEJ4kkuEXxCm-7_YedjVq40kmoQv-BNedvrcShUOXgPP-LwzGh50WWLbMAKtuHOCl0ZUNrMbfqiSJwBRHbw7prXpDNtP5DYqzM877Q9jqC_EkAoJnp3Xq0Djd3Oym58v5Q4Ij9KmBNkI4f1qqnM1hh2_h6molXu8ccFD92ySd5cI6Fh05wMl2ZsVYj6gBFLNWBLdkatDxEwYNc8zoFzS0IiJkfKs9KzAwZzLOGrhYNLBlsd1R5HSy2SuEPPc3799q9a6wru4vdyE1C-rNmxpqBWVRX2mT9o73woantLxrB6B2cPTmps9z9hLL_pnm-WQiun0awIVxC7TIceuKlsKeSBW2ghRQ2KQFa6JAljCfkm1-q_iHOsaofq2mPol7PTiUZJALRjx5Kbvq6H8RVZZP2PFzgZ1n4zdYlD3PYRJILmK2JTJf4EI1fLZ2KRc5HOaqo_0jUtXq_9sw-F5rFGa3MX3r0CxOeRfurzPMShlAEqSxADWADV9tv8-aRY-SKC8NUeHBVqvXdthatSoZW8koQeR-tj4NKV07dw-RMwuWJQgqqrkvUNRtHAVRkrDZpk-ToxA30AF0OlJGQZ1LaC0DrVhVV_T91qW0Tp53NwyakZ3B9s6evD8aSEFJm2pPAygLMRFkn5-dEh3-poiEwsEqwIXa1smGrpY3EB-uyjZRywmWkVAd2GBDmWPhGozINT_ixlDiE6DrS9beD_aNj0VMf_3cyJn6r4sG2yyUPyfVn6uXtfL9rIHsSiEBwi7oLWhXkSQx3X_xXKypkPAdv5UzgcjQDnxwacjwU9EFoxt3jIR4PW8oJL8bxTxJmipB-psAhDHCWPw70HAefBDM02GL0RERKaVeE7Xq7lRZPRheOLZimxrKh7A5a7hO3oZyyooAVjH9y-68E261uK0oLHGmiHseq8DreNrUAVQKFIhbvRMZV--HP3dhDaBcLDBFaFy8KCEUNoQdrxMqXhiaSXEaaW6cQzL7rHJU07bre-XvXKlHK_FuCOp_FzfEqDcrKHNAO0HLRV-zgd8qGcjAcsP6b5lXTsG-HVNQ2OhG0tCtt1R8T3opDBUEn_B0W0AiebpqLnJrEBmlGjxRfEQ2L_DWT1cn6HVAlVpH5uOo4JiN6S6rzFcNqrKSUT1ldInHV_VMGycUGwommOcwxWFnp4fScUBCZAJlHva-EoRrpi9V13gH_RSbB1-C9kLEo-RFlNPp7L9KGi-W1kxOqblPHaTthmIp_NsYi2p-M-R0qSflcw6HCauxwEtWuWcV_9sw4J8BQkZwkcOH6_FQPEKuV6Qkx0Wkv-1OrsAiMmVH8XGD9e6vnJX6w
+# MIRTI68_STARTV_AUTO
 #EXTINF:-1 tvg-id="star" tvg-name="star" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/star.png" group-title="🟨◆  ULUSAL a" catchup="flussonic" catchup-days="1" catchup-source="https://dogus.daioncdn.net/startv/startv.m3u8?from={utc}&to={lutc}" tvg-rec="3",STAR ⭕
-https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ppid=d5ece1dfb77731f277d87cbf370eab46&dfp_paln=AQzzBGQEg04v20aEO5X5D9DJ3490ZnkmM8190xeHsqRJ7c2tANLKk1g0kOvjfUxOsPI-iYb5tuPHHWeD32CD8mxtz8cL1Pp357AP64XYCyAkfcIC8_Pxb75QfsRVI06K8LchIMvNlE9ArxRZdq3Ex3_aoWMpEviM6cJLvhl6PQFcKfAXhkDlIdCHwOgU0DeyJNWmovkr7UUo9Awm9QIwyDlwjzOIFVJwe8j8H7Xd7maZ3lfFnOlKdA91zL_bobhtVlusvtfu4bSTUcZbjEWgbtLq64zTjpAp6hhFw082x7chx72TWtKHIlHHPKNx6JCn2U_885F6WVWynjz2hzIEpC6l_OhK6mzQAD615Lir37kXtw0aprI-mb8ctXeFramt-d_MBQOd6W4J9yA1Ns598dUBiB3WeBKFGqWPu_xqAdoF-FFfqxG52udNrgrOHrk0rwwof4GT-Q73xK1rG2dAEfEyu9xTh9T6fQf2uVJyriC2Y0Q_A6pgJDoKq8ggrTPQca_qrzIY1CYQmgqzDdW8arAdihrmSDM2Syb7rj2Ji6WtykMy6VG_S3tGvdsQIIKCTFk3FCA8ujgfpA0-o2WHMmTMw2m89aiSLAfaIZTUdrM3iwSsOBjpIoZqchgRrZJgS7z7NlXb_ttKtGdKHZCyPWS3Qpk-vUukOr6KSWcdNN3wKPVS7PyXmB9nG1aWTyHpM4qqt3ydbm63QNr1dDrYg4om_6idFWVNAn9JOmIvm2mtHOIlIT-8Qld0EuH66nBPETuhU63IWvP9YGnsiQutQr31dW3EyEwMYm9LFCxI2IpAwF8Xa7RVmJc9fbxPAGVmGA5rf3tA9muNXjfoHP-8LaHnRCXwbZA8etut2BfQe-7tHhEjv8eFpFuVSq5pUkRMNh4Dmjf__hlbJpR9BJPnv5Sek1gPGyrdi8xulK-KyEwMLo9kBqLCTkx7jVNKcCkw2g2SgLtRSq3JaD7Dcwc0CgKUlZ1Qa_z5W0Xaea4y_2LbsH3fvUNEgpfiQmsfk3ZimC5li02VyCf5R_DYyfMflqB098Eo5CLqn2iPMvd9yFxYQDFW6A6MIVbsOm2dtErNQUGStdpryp4Sj6bOwFNe11b964Mth9Pb91_w9d7G_8pKH9SKXbGf9ibSED4SFBpxfmrxFGeIuc3E3kIglsnPadSObMum7c6rut42vMT65J12HLNFVzTS6XpeN9HnX_EW_FnhJsHv-DHady_NCd0TRwUypvj54DJ8-orvUi6MlEtF6wg2kYbba30py-ZV-uZ7S-2TvzLS2_Eoo7VgZ_CxKiXwbfKGgHNm1wi7MBeW3LIHKYQakcnk6kMAucywuzGp9R2K5dLhBhEPu3xzEcJstuj_g7lSxeW6n-u64n9vDO8W32bN2nM0GGG525Nnrz4lTU5OWCeW0sTwHfK8I_jN_WOd36tTwCuS-r5VwiD-noAKEPK-ObAPMn9SxowoITc3D3JF7zU.
+https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ppid=66cab29f5129dbb2d94299c34d5953f3&dfp_paln=AQzzBGQEA3rpa4zC6bl069fsKiGWFSaC2_w7iCbt42doKoZN9T82UXsc8QyBvwzjENlLL2O4CD_PObvYhMFVUFGxaoUYk6hCQ2l75bPLx-nFEpK3mZbQlimZUUsXXGyBAMXhsccGnoEjoa02ikajSUK9yqEs12SqSNB8Gmd2VlTW6Gm8E06iG-3lliIyxjkZdsG6QWDjRsmruMbr2OG6meeV2rZzz0xd8ZFz9Xwvwr9eQ8Pzzq9MAgNlQKFvaP-bj_14PD_ybEfYhM60-14D7wWTLosqvgMaJawn-v5jllmir3N-kBINqcOZWQOHSADtAzL-xlweMhrZsz2YNRZ1-VmycJS9Y__UYpa9dzsInRWu7cdWIVKqeLw7TQqJatbu0lla5Mczw3jPRyjT0HGghC8YLhG42WllPUwMEepAiW_PtHM3Nsm_RHyftK1xfJEKigTqDnxMi4oZLAE9hx8U713a7pUYYuTWcJUVr4WLxY5_N9rQsH3iRzh87wpFH8RM03Vcx71v24Yrs4n1QVyMmkqJeTaaNiK8A761lGFPx6itjA3bJK7E4Dsu5pYXfsYuOL9u5W7hQUwVpDdomS4n4yOaM4fgDfPngVNA_mYHiqyHW0Gu5GNLOQcaqPCPBJJqscu8J5H1QS7DSvnZgkglWSWwUoIoey4I4aGPL5vjpmEz3p-l_vWyOkzToNqYQIL3QgEmQMAGOMlRNF3Dx7vLegAzRZWjv7xYqNmWwnGPf2Rn_LchALNXXBM4wr-yeTNHpfv2YSaQJGJMqy2O8fOfqDA-lqPMdHp4ZAZ-yAWizPSAVJxm1z-5mY344DCkNJLwGk1KOBpgKSqnvEY2UN8OTrdUnNbVrbDkSrdaPaIx8hHedlFQuRqItTQFSjujaO_ejHI2znsudO-wIDZr6KwkEwaB6wBC4wHjYcJEkQO20HV3ZcTHbL5vmVWsUnSy-c-NRwksuZUytx3WKur6ixY7ZCiSNn-Fzh2_9bjx4z0mXVCGbl1LQ7za0Q1YIWv66SZ9-iXUyTcnFpRIBiFUO6xr5l3WkSb7NFw0nB_YX5xNpFkCam4tZPRDYT7hdHc2LJE-QqRVt-F0jIel2QvhRgFk2NYgVi8YFlgUpo6RFSOPGd5zC655g4kovMFsCGq3fZd0g9A-mXswrLjKKmkZQKke4JRaQ5MkYJswtO_nvKyzyHL3_v7TEbvg7Suat60Tetkcq4le36cY3pztpjklj3sgKjod0yT9_7MMjsh5zWsmoAz48DJl9ogzL2QlbSSQ5u1M3CsPdS7xCO7e6tPkFeI9Y08pfdOCDbBBYoUwp28B1_7OrjVV3lqMWyLqGUZQtIIL1YRZX6oG-SROlRcPVn8szq4CtLrsNcTftzgBONGrHCfbujnCuinXjOTB6jVNGgqKbxJTY5RhJAzYpsKLcppqJ-DBG2eJwQMHkmb4lWlHEkqFgCW2lc9FGiVWnwDPCW2PaUKCKVjAOMVzeYPFOIs.
+# MIRTI68_KANAL7_AUTO
 #EXTINF:-1 tvg-id="kanal7" tvg-name="kanal7" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/kanal7.png" group-title="🟨◆  ULUSAL a" catchup="flussonic" catchup-days="1" catchup-source="https://kanal7.daioncdn.net/kanal7/kanal7.m3u8?from={utc}&to={lutc}" tvg-rec="3",KANAL 7 ⭕
-https://kanal7.daioncdn.net/kanal7/kanal7.m3u8?app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3&ppid=2054e22cdca37fd22bf7b2e21adb6b58&dfp_paln=AQzzBGQE8f3tuo7J0Itj4vf7HBDrsqt_MegZy-4DZsupaCyHg01dOzHe55LWQ9ObMEIJZpYBAOwMuwOZJUH2IkI8z30uFk3aoawqpcX1Kz3y7nt_qwNv1tR1SYTzGXTWmKOhfogYYPINURfczJy1NW3peGn99DAmaefWjf2C5-WVRhxm4E2QTnf_P6lLMLzt3U-34dZ1WyThXm-PLs9csg_zGwfnP4FdZV-wpi2OOB5rZeS6Lv1KjOaRuE41gGBaeJbMfpoDj1JQmv4kPi1Yx7An86crpEKkvQsJ8p7qYNsVuHZm_skMWoVpHHdfEEFAjTl7rU5zwwfmnLdXc9eby5d3ZBV_OpJHhu-fprbd8vAmeBPjZMbRNrzHxNEMvJdV9L7VTZYPpnfMlY5hKp1f4qV8TnnuE4NvZr0tnBLp7DRwaf6NRDhM0MsdGGypUB81V04pxGUt4x00vfxp-4-lefYAZBKfvegQyc7Sf-14_JSgkS7LiNKlduURgimRVjvpbCPHtbq6sKrNkDxnZQBt3DG7Ayi7HjGZbQUA-RlbK-V2xadhrl-OtmrWToKvX4ptdcKNlRecvEzykNY5Py8DldU0wO-K1ls-_A0lZ110EGfk8d4shNJU0YSaAXfhhx7PpiZwnJUBWFZgrVmp3PrmdukFdHTHLdPjZ3IZznIwyXHBDNyQlFGhT3hO5V1CgwIFG9EsKXI7aX17-idZK3YdVrDfMsQ1UrayE1jUdUQhBVmDWwOZN8qmsdGUtFk8TpAXKeET_0NdOya-L4WrsSykwZkEpJETbTBnPYTlfD5pxMyOtR2Nl1ikdp3mImDhGimJQeV_tZtkYyAJIW_hRkWWbH0FX6N-l5SXlgnK-VLZ_ExzHssNNP1fqBJua8u_Vr3cWEgK0VGTh0sPPOo62dZIx0MCwt61bvsxA8S8dXJhGdIS7hbo7PRNETBaq4GDzlIBJMlpNKutRVHLJxKiGhiK6lOH137Qf5jBHJ1tEAOB3eZSwj0W17hyChIuhF47WgAl68620tP1v8qiyTqRf_pxAm4L_qQuji8mm2MWhG04c_cb2We_kzCjZ96JLrx8Dxtlh19WqqycYIn4Fu6HpPoLDuv72IPdi9vPNguLGL6fJtJFkwmRqitA-ttS0LsoL1lPaqaMAebcqYcK0vgG4eBjjJr-gc8CFI3G8FLenBIVjoodcENX2Lc-4BJBre3RPNMxDynatL4uwFHUJk2bKi_ldwB4arbdyNSaQ3m7LDUDRGkFQlnSuOLAQsOTYxuIK5jTRy0nqfy1lYkiF8TRn5BUW-WJ3sKk5L9BmqkqTinDXH6SpLZh5x8SXVDfGGJFdD3_AlKVysZsqTPVvBGzw3HuDUtnaeYyG201oTjarWBgbnxrJknUdydWWBvJfi-nJNB7sI-nSGdjmGSr1ILIMR_gcv1E3hnzcVGF-ZCqtYBGyuQG8x9DulV85ERUAe5xER79yYyviTSQpDHiqmZBQfUQQMvpxILWnEHmwtoLS3KfYfqrKeGBkbaXxCKf8X0.
+https://kanal7.daioncdn.net/kanal7/kanal7.m3u8?app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3&ppid=0f18557951c8ae8439aa3589e020573c&dfp_paln=AQzzBGQErkUcMUMWZfqdW9nI39mm8zndoFTh3MpaxSI-tlgUetIqwX85Yc8kgy3CCH4Mq9lBDohPtaDxI-oKxZ9eGhKwKFpWAq62kz45V8rOBKPQdK9bi-_cZ2TgdRH4D809aI_r8g7wSFFXmAd611nbiDkHe5zjPdRzNjrn3Ml-iFS3AdvcQemltSXWcgZ4KFRHoL1ze7Jb9Kv6Hzfi2FJ2jocKqMQbp_Oc-acAblvDjoo_nXaG3Os3ReLw8H2pqqN73Lw0uuKRjP02brqFclVD1HKf-hT0c3d8qRRg9peL-_6HV5APVus0dFRfk1fFdo8aJ1J0BkK5ARBO6nHTwTV7zqHUQZpDcGyvZFWzr8jxg6m77hpn22mk3cSvgDKFOY6SuiawHgOPXx9yoW8D9lp3zEwpG_wfINhMNxHLSDf_oD_0xASh98w63kOvCEs1YDTHNuJoBBxctlts8dY0LI0Y9RkSn2Z8qtHQ3Zp9oibZWeXi59gktSEY1fKmvckwgu_wDp8JfgDg_IU9zz4OTVYO95I1Feml_-8nqh1_CaWJpuW6uZl-Po45u1saSYvwYJpxHlqBIkAb6uOsWTYpnU0gvV0CMZp8bc68by87NIDvC4HuFk4-n6mVzWAdbroiRsRcFjTzJPmZVN6YDux0NPQVg8SaNx-xhIL4rBA1dt_k1qrZpD4_B2z_-tYphL8k5nMjeKsx38qwNdUEjlrppKZyUgAnSoVKgTrDcRsvoIEia0s_PB2b5IQ3cJUWzb8V1aMQCwS_0gnBgsEZuosLFDlyapxNXQxETmJfSzTWUYIdrOAVjqaui8LYOfgx0kvhPLBiPNxnACuGCNSQPHk5hEjY1xvhMLzhm8IopiNpEKgYFkV15aiZYEpp1sZk_yRA0aiPHhvjxnK5_9e6fAR_FgLbINqzUV_wHIy94Ig0phEVrxpQ53mF740_0zNWIkOaQerZidL23Knf0qhbC91Tn8x7zKpSyupP9AQJYzhgwl3_JXnL-y_MKw07chYlQdPxEWAkI9eNrO0HQGs1jyjQKE8aBFKMuJP7tL-jmaZHoWtYLrbXNvSEcG9WgPVhzbtErHKPYeriE3dLxObdEd1NWAKlSI1BHyJmNtdtTG_o1NCaXhVtDC_YUfomdHg2czuIIcHY0DsHfrmMUrmpUOq-e7foBNVXu77ml5jm7ZbCmBfJudCDOTs193saAYv5uIt9cBmckzVy0qfY8YFUR1usm6NULPaGJHYHndbwSynGbZZ9YeUrolRtqUl0eh92xjh_pfLQinIKli-ywr8gQpYyZytIQtWGMy3FzKfL8rWVt8gt3lMGIPAeeP5fJhJcZ8jBY2cVLgUhX0rsl15-BMlPWj4knG1UuimPe86DwfxGvyVWcbgbZurcvjLHZ4GQkJuy5K9xUJPjfih8crdfJrcNr5lCmM5JvvVUJr_Tl5kxrHoWcTg5ycKe9FQ0sWiYZ68Is3NJpfS__jS6AfAZ0YKC8Jr2Qz3kKAUbhK9cEN3s4aav50Wqms59gkci3CMw_RVH67nYd7yyL9erLE0.
+# MIRTI68_NOWTV_AUTO
 #EXTINF:-1 tvg-id="now" tvg-name="now" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/nowtv.png" group-title="🟨◆  ULUSAL a" tvg-type="3" catchup="flussonic" catchup-days="1" catchup-source="https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?from={utc}&to={lutc}" tvg-rec="3",NOW ⭕
-https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=8ZwdN6jOmLaBaoAz1qhmQQ&e=1797733501
+https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=Jf8NGRuizTl7oAY3X1iOWg&e=1797743674
+# MIRTI68_360_AUTO
 #EXTINF:-1 tvg-id="360" tvg-name="360" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/360.png" group-title="🟨◆  ULUSAL a" catchup="flussonic" catchup-days="1" catchup-source="https://turkmedya-live.ercdn.net/tv360/tv360.m3u8?from={utc}&to={lutc}" tvg-rec="3",360 ⭕
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+# MIRTI68_TV8_AUTO
 #EXTINF:-1 tvg-name="tv8" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/tv8.png" group-title="🟨◆  ULUSAL a" catchup="flussonic" catchup-days="1" catchup-source="https://tv8.daioncdn.net/tv8/tv8.m3u8?from={utc}&to={lutc}" tvg-rec="3",TV8 ⭕
-https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3&ppid=f2a8e85374fc46f041479544c780209e&dfp_paln=AQzzBGQEfpAd6ZwXjKRZLjgzU8fgenPszcWf9E3pn3gG6jrsvWzNlPaFYe0r4Fp2Bz1uWa4WpwVCUlZ-v6qUsO7QMXaoTwrB07oW42EIhiy2v-b9dqJvl18IPFgfbuMheL-BcCu4KWULGtfWiwVvTADp5x6cCabNYo5niq9Yi70OXQRe2SdkDuO-ClGdTHagDXHsU0bFCcFzx0xK55K3cJ4oK0Ih0KwLCXg6AXjq3Akrsz6ccJZ0LgpevnY0_KmblcrD8wzwsR49VsErqc4YM-6DSXwG-Hw6KEczoAhPpvNuiOOhu_OUhtDa0u3u2nwddW77DGlDifN9UesV73slO1YSGd-nEfvQbQnZw3NDaaRGwihFww_hpDoBv83-IAD3d4RFISYXuz_3jNZmQzo8whPjbAdlnl6175DdND1hCc-D4-YKanO1lrWJarSaY3VHKKlxSg9unMYLtyKvvrLzxbu188UCSz5f0RGrCXsticIJS-NlLlVW6gqJkrsJUmF3kZtCe1ZBqRPSvfqAX_Fav_XzHhbdWrjRIT0sd8NolmMez3eHFvHMXZv9mvpXSulFm2XWTUWAh74QQcmHkyThrRU3r_ONiisAlIsZMiAd_LXDBJXpniFU2JXEOm1130xp4AoGTuoL595YwRDHaRFn0sMoDlfBw-M8wX5xWidby_fzQS5WPzMx6KIhauj9YyRsH21dzBn7QrRGF15cD_Ce-u1l5-25NYzEPul-mLAu-i1X4c2LiC8Q0Ky99UV9eaOOhAvJqAJ77iMANOBI4skak5yO6iPlDz7P8SC52kqvOYI8pvYygYOX5MWq2jRyXwZ4c7IibKLGo32C5CgHyd3J2vBff2oAEzyYpllWWu_XSs3aaziN8sv7WUbg2CWza0pV6vMY7H-L2NaFCeZIEY0KCPgBX4Pc80milajzsbVBHg3joWG_UF2O8UUcLedeK_1MoK9ZhI02eHnPEXH6XRErsGbJODviaIjXqBzGfhbbbV_Kod-YAPHkBX6-aocG3v8qzRQM4gvgx3qDCCooo1dA9nd-h-5ZPlz8VXFw8REINmfl2JHdKy-uSFFeyDTTCFy2BQdNwynHN7teIsuZJhEMQQpcLVVDSTpSIjFNJfl_48uzihYbJVvBRoWXbBntGJuM9lUz07G4YYaUuiIpp55pz8kObxc1k5n-iRtjwCmxd97z395ukLZFyTnNqW0xfGHNeP4wDC9XEItntbx8xbEYMbEtjYq46EgIMMSYLyivv0g6OZwjoW8zHxtWTlzz_ptkRoHx5RgRplQSLPPGMYSoHmajPvP6iHkWnRY0WKXy7g3VwPSS0WDT0eY50fwMiY4n4HwWQrxsye8zWznykhPBK6kWzUiFd1UR4nC-jxKmAtO_jB-6v3vqbZPl5BMQFA2NDEOTynj5YuPdrLR62vDa3AgOssr4BJNurIJ2bcIHEj1BTBcnoC98BA7VCCbDvZA.
+https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3&ppid=2af18d4b4f80c9c2664d71a81f7b2ddc&dfp_paln=AQzzBGQEUYX4a1FXIhV2Sfq54CbiLfT9mgL2yIbNnCwa35wntUK6adklkQGKCzyMbv9MHpaHo1YuZ86Am3pF9FpPtOB3jNjHBBxNe3XHRC3uvrMl_S8nVTBB6nGHU2bzD47WO7xuNgw-fOMnbmJcX9RhEMDS9fY45IkijHfox8xe1BAwusgd3_5IMMIBaB-_wBCNW2RSk26Y27H26CGXZmQ4q5FK0pUm4Rs2tPWpeFRXymqXo-Ce_knKQDddXyI6_cY0bh6etGjsX_M8ka1jbWSWcbU5SMbs4mcaNLBFlfAx_oztDP9wOqkbVdKlLe4nANm4zpGcJNM5ShqeBEqq9pNSV9uCFReFPQ-Yv1jtJUg3mc4vEZVSh7nBBkShHUN6Se73RjOPn1KtqwSwaepv3GajAFl0mk6qGYDWOCK9jYVB43kpoFg0a_CEM8vxh7lqB8j1Ws7iWmuydvbbrrITP0qaVsIzifAE5-gQSGfVDv5j9vIxypOVPeP16XycEULba_iz06zJcVWcozjycSdW2VD_wrxvxVUnE4gwAVza0S1hv_VsYhmMzk3IXOZE-kHR1jwf3UgBue45jZXlF1S5ms3U9mgZXdPkOlcJO2zi0RACmwO6pTy-sgA4eWnJJA_cM-JmNCZ6TKy9L29_K8EkPuH9xcjwZZrAH3cu4Yst-zD9cr6sY-KlX3UiNNyJFoATXnlJgWoI4EeaWi8cu9K3iXip_26eDfnRJRxhSF5cGCChUNbERReQaxLwm8pOA2CLLziVAnvXLEu90BFWG3fk1fZjMVZUUiaZrhoguKs_WJ8KX5T-orKJK2ZVg9lV4eqzM_XOLk9hvVrKjANmeQLsChgSqZvvQ2BcdTa2TDsy_APmz1yqYBOkxh4K9ywHZxMvASlSIQlGxNpYL269tBcWap4XRkcYmjCwk5-A1F8d1cmLpROgKVJnDlW2h7-ugx-0Zt7ystNRIopYTyuc0RbX4t69gnuPLpRtLJyhP_4Yx1sysLCtxTBrqhmd3xIMSbYwNI2qahPV9mwC2_CheeiSyBH82W4KGVDxDHlI4dqpmOhxufx8dk9voZ2uOT68JVI1JREcTtoy18TMM0Xve1eytmqAl7_RotmoeqmJUHC72Rqhb3u1DIM9uZLo9t_5PX6v-EVixcwXA4nbQ3q38xUVcsCnjlQrjrqFvuikWazz5eGPfkP42sZc6owasbxwkg59vz0ZoF7tsPCVguArK5nS85hVDlM4WbC9bcnRsLASgGtARFAcE3pilV1K42FFnA6wFmwzyUFMp3L6s2g9YDM8wK1CiJPuh5I.
+# MIRTI68_TV2_AUTO
 #EXTINF:-1 tvg-name="TV 2 ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/tv2.png" group-title="🟨◆  ULUSAL a" catchup="flussonic" catchup-days="1" catchup-source="https://demiroren.daioncdn.net/teve2/teve2.m3u8?from={utc}&to={lutc}" tvg-rec="3",TV 2 ⭕
-https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd&ppid=96ff29a4afdd8d615ae1bb05e7dd6fc0&dfp_paln=AQzzBGQEkpvuLPPSYDA_noaj2ZcCTLyX39vQe2niHB07UYOdGzQqKZkBt7dySqUiO6sjcWeVv0Jjx-RJs7lWJsHMs6kjp2E8iIi2L2qPpUGkzgg231wp3wnev0_wRSiqOx5ipCyKsvNv-DLnADmSRcrBOp4Db3j5LApeWuGdbxpSoOay_xRXjgeA-VXP00Y2LFsCWo1zd-e4-W1C3q-G9DShzyvjuXo2ynDaGv3z1KaIa29T1wpAwNjSOgqEJNyyRqsD2V5uBfA4pXyGwtYuWNHdqu6NsvExXH6QCvtDdD2Pw6P0wT8SvgfGL6mU-P4VN0_NSFLDH89-nrQe0eS_hCmO6J21kuLaIsBytAbEJSbWEdj6oVKyDl4xO7ivoRhO4XFifKg7UKN78R6cFPFcc_q3xz65QicV6dXTnirQ72KNEAWjxMaof4hSwhW0Rc0ez4-t1pSyD9hfxhC5VjpHyGtIcbIDJ98V4PMZGeFcWw3C4A6w8h0xzeS8SZYCW_KN2UPft-zQM8qAhxeYbr_kClCpSuShI81nId9mge_80MkSGuLkKZkhmJVIA7bUK7laJDpdd1jn7MdLkJTurxvQ5IsNLc-kDCqkrAFLn4-jJ_48Um0EJ7LfQLXzAvtTVl-tBXSXrE6jkF4TcXpaOOJmXzN8pf-Gh3eTreKdU7eBGYwFWoSHezMf4vb0wNGsh0JPt_QF1JVKGAqLsCFastPpXip2jvwBSLwM1GFnCXIL8xnb0M9js8hoesU8I6Xw9-eKGCIqKjMfLpUDgBEmT6vFbncbqsFn7bvRj-N3-OilCQL4G08wAgHOib4NOxliIefgRNdll0YmOOouNqk89m85u0fG9Fv40b8zFbZEoRu8Wa5_8NKdLYzJN8pUiuJUYAYQXZ0t9B6TQ27lbO4JNBbU-G8XdOLs-boRKON54BTT0e0mhOT_Tg1DIYm1uACyiDCU9_Y__Tua-hHexrD2nu57sSOsRPp7kr2PS7X9ZG5Wen9giIpTskluCkvG76lRCAq4uJiGHwClKFOSpPFjMoxcBCAXb_yNfhwSr7C0_YrEKlQu5Ogj3KvLMl5Dbq0uKNmp7YIG4PO0EtXBpsvFdts_of6IxL54HeHx6KMgteo4GUDInLbYWeWb3yDnr8zFAdDuh3KGs_eCEHtIPZBptr_HA3-Nnb0__kVX9-pejHo0zm8lfdWelgVRyr-RbP_iE6T8XHN6fm-5AN5a6QrxloVKGmiVwx-fbHpYPvJ7yy214-mjmHuIXsdhSMKXG4PQwY-0lxyo00XPuR0pjgOmzdCvVnDUYCt_6alXCORRboKyWmyyOCSnLawUONtUiCM4QfSXLM3FK-Tir9CZUh4yH6C6toaTUsBUH6OJ0J6Ds-Nh52MK0LYu7XVgNYuUkgfVyNUNIDF6NWXPI2sSIhd7aR7cdlrKVJ8H7YdZquiAvAPVJLu6UwV_3o17drYyY5MC7yx-PWEQa_JNrtxSsv8.
+https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd&ppid=fd07b5516dc7f54fe5deabd6a0c52649&dfp_paln=AQzzBGQEXy_cYvjx5Oz_1yt0HUsPeP1ugRrf5tiGlyjqO_B8beFQ7kE_42YHi8RsLn5gaILAxMMWZSU3f9au2SbYhecNa0ndJ-a1kl2wEpZkpbwNXX5Q46_n079J0_Y2cRiXz21omFBnNvyqyzgcVjhripaew7FhpGEPzK3hZoLf5BSU1ilJNCb_Dpj9C0XvIBn4gcMrnQ10iA6CxvquYml4Ql3JeU2QkOtJWhoARP7TNvssZ8j2WOy9ETqIQxvw5y7ptLGB-uINsCv2bl--GHX0RZzHiYUR24nvJm-wBq66FmxATrLUcSuHtnRDsFD8CUtXSh0DR6aBUmJzHEkRqjkzxVE_xqPzSvXc19rOS9TDbecEzITzXbuPzKIlmAXqRLy-6wIq_GRv0tBowSb0ceD_0gp4bINiiUwQgj_EltD1TfaUVQhpbeq56VDuk8A6luai37Sszf5CIou7L9zZ_Pn0rlKazd4rkdhoawky50N_A9fOgUMWuVLn74g5Vg91jW2FAiJVR2XKqrX8wLXpyn3l_E637LMeLXsCdGsyZvfLXpBfBMFTXvVjXomMP4bq8Adua7WEVTvbttJ4PU62yPIVQcqP2QOo8PYQPrE3EHg-na1F8mMphwTQhQ2zkDxPu1oE9Qk7C4xLFTuq_DvctOIRjYBvi8Vui5SMycerMvlspxzorRV62WHs7iJoHsTnqr9OxrHiqJbc8y7meGtENGNm_SZphZT8hyUkRbZXv7W-YN9Zfk9NAs7nFg4yvzOwYybyI343Ng-Qn4xsd8emskr2gMeZYzMohaNKQWIbvisWBI2OlZ7IfxSwO6Bmmr7mQXueoIdSh9bGacvkaaDzU44dNLq6TG0YwuBPtvVTfWN9BCrO60XDGbL_NzWcf_XRgjTXn4wgb3r5Ew2avdAzMwUbOwwEmkN8DkAA3gSp1B8Z2IFYvmX3GeVXf2CxCsV7ltJGjkoZ-odU8cXsdQhdv7QdMkOwiDAKG1K3U4GAkE3P21L4fTx8c3_cVEn-MqnQfgPNVKcL676A6AUGVVstxmMupK2fRGdDhh6TfXmroo_lmiKpfyyx-lpnMsasvsj6Naxc237fbufad9s9I260OXyQ7hYH3kGmVFwT_XrUCVF82oL3ubVJOUM_BKU02PH-gN0FES7gm0VYXzWJMCZJlP0Gd-ivW_xppAtwGy_xlV2_rSUNATqN4JTTyURY9gP4S8RVfMmd-eHHqaD-p87jRJwkDbftIRKu1jP_9cJ0hwGVsWT0TNdqz77ofgDcq2rgNWWZJ2p5poGU6Il5yzIFp0CEx9G8khI.
 #EXTINF:-1 tvg-id="trt1" tvg-name="trt1" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/trt1.png" group-title="🟨◆  ULUSAL ʰᵈ",TRT 1
 http://xbyte.lxi.be/vavo.php?ID=115261333
 #EXTINF:-1 tvg-id="atv" tvg-name="atv" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/atv.png" group-title="🟨◆  ULUSAL ʰᵈ",ATV
@@ -231,20 +239,6 @@ https://b.xaomi.workers.dev/atv
 https://b.xaomi.workers.dev/atvyedek1
 #EXTINF:-1 tvg-id="ATV HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/atv.png" group-title="🟨◆ ULUSALᵁᴴᴰ⭕",ATV (Yedek 2) ⭕
 https://b.xaomi.workers.dev/atvyedek2
-#EXTINF:-1 tvg-id="KANAL D HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/kanald.png" group-title="🟨◆ ULUSALᵁᴴᴰ⭕",KANAL D ⭕
-https://b.xaomi.workers.dev/kanald
-#EXTINF:-1 tvg-id="KANAL 7 HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/kanal7.png" group-title="🟨◆ ULUSALᵁᴴᴰ⭕",KANAL 7 ⭕
-https://b.xaomi.workers.dev/kanal7
-#EXTINF:-1 tvg-id="SHOW TV HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/showtv.png" group-title="🟨◆ ULUSALᵁᴴᴰ⭕",SHOW TV ⭕
-https://b.xaomi.workers.dev/showtv
-#EXTINF:-1 tvg-id="STAR TV HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/startv.png" group-title="🟨◆ ULUSALᵁᴴᴰ⭕",STAR TV ⭕
-https://b.xaomi.workers.dev/startv
-#EXTINF:-1 tvg-id="NOW.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/now.png" group-title="🟨◆ ULUSALᵁᴴᴰ⭕",NOW ⭕
-https://b.xaomi.workers.dev/now
-#EXTINF:-1 tvg-id="TV8 HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/tv8.png" group-title="🟨◆ ULUSALᵁᴴᴰ⭕",TV8 ⭕
-https://b.xaomi.workers.dev/tv8
-#EXTINF:-1 tvg-id="360 HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/360tv.png" group-title="🟨◆ ULUSALᵁᴴᴰ⭕",360 TV ⭕
-https://b.xaomi.workers.dev/360tv
 #EXTINF:0 group-title="🟨◆ ULUSALᴴᴰ⭕" tvg-id="2598" tvg-logo="http://epg.one/img2/2598.png" tvg-rec="3",TRT 1 FHD ⭕
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6883/index.m3u8
 #EXTINF:0 group-title="🟨◆ ULUSALᴴᴰ⭕" tvg-id="2598" tvg-logo="http://epg.one/img2/2598.png" tvg-rec="3",TRT 1 HD ⭕
@@ -287,16 +281,6 @@ http://89.187.191.41/ATV-HD-TR/video.m3u8
 https://tv8.daioncdn.net/tv8/tv8_1080p.m3u8?app=tv8_web
 #EXTINF:-1 tvg-id="TV8" tvg-name="TV8" group-title="🟨◆ ULUSALᴴᴰ⭕" tvg-logo="https://tvlogolar.xyz/europa/turkey/tv8-tr.png",TV 8 ⭕
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8.m3u8
-#EXTINF:-1 group-title="🟨◆ ULUSALᴴᴰ⭕",KANAL D ⭕
-http://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TR:Show TV HD" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/04fb743d-4a72-4907-8c54-f53b72c3600a.png" group-title="🟨◆ ULUSALᴴᴰ⭕",SHOW TV ⭕
-https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
-#EXTINF:-1 tvg-id="StarTV" tvg-name="Star TV" group-title="🟨◆ ULUSALᴴᴰ⭕" tvg-logo="https://tvlogolar.xyz/europa/turkey/star-tv-tr.png",Star TV ⭕
-https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8b7lgxw5regk&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
-#EXTINF:-1 tvg-id="" tvg-name="TR:Now HD" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/25c7c620-dfe4-4c78-9d9b-185d8a91885f.png" group-title="🟨◆ ULUSALᴴᴰ⭕",NOW TV ⭕
-http://tv.dsmart-go.workers.dev/?ID=https://www.nowtv.com.tr/canli-yayin
-#EXTINF:-1 group-title="🟨◆ ULUSALᴴᴰ⭕",KANAL 7 ⭕
-https://yurhnwtpys.turknet.ercdn.net/cvmbjbpmdx/kanal7/kanal7.m3u8
 #EXTINF:-1 tvg-id="KDrama.kr" group-title="🟨◆ YABANCI 🇰🇷⭕" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/09/Flag_of_South_Korea.svg",K-DRAMA+ ⭕
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=425
 #EXTINF:-1 tvg-id="KMovies.kr" group-title="🟨◆ YABANCI 🇰🇷⭕" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/09/Flag_of_South_Korea.svg",NEW KMOVIES ⭕
@@ -319,14 +303,14 @@ https://andro.lordy265.click/checklist/androstreamliveexn7.m3u8
 #MIRTI68-MAHSUN-ID:androstreamliveexn2
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.lordy265.click/checklist/androstreamliveexn2.m3u8
-#EXTINF:-1 tvg-id="Eurosport 2 HD" tvg-name="Euro Sport 2 ᵐ⭕" tvg-logo="https://i.imgur.com/OqdfQmw.png" group-title="🟩◆ SPOR 🏟️" tvg-rec="3",Euro Sport 2 ᵐ⭕
+#EXTINF:-1 tvg-id="Eurosport 2 HD" tvg-logo="https://i.imgur.com/OqdfQmw.png" group-title="🟩◆ SPOR 🏟️",Euro Sport 2 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivees2
-#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
-https://andro.lordy265.click/checklist/androstreamlivees2.m3u8
-#EXTINF:-1 tvg-id="Eurosport 1 HD" tvg-name="Euro Sport 1 ᵐ⭕" tvg-logo="https://i.imgur.com/OqdfQmw.png" group-title="🟩◆ SPOR 🏟️" tvg-rec="3",Euro Sport 1 ᵐ⭕
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivees2.m3u8
+#EXTINF:-1 tvg-id="Eurosport 1 HD" tvg-logo="https://i.imgur.com/OqdfQmw.png" group-title="🟩◆ SPOR 🏟️",Euro Sport 1 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivees1
-#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
-https://andro.lordy265.click/checklist/androstreamlivees1.m3u8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivees1.m3u8
 #EXTINF:-1 tvg-id="Smart Spor 2 HD" tvg-name="Smart Sport 2 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunsmart.jpg" group-title="🟩◆ SPOR 🏟️" tvg-rec="3",Smart Sport 2 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivesm2
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
@@ -422,38 +406,38 @@ https://andro.fatherhasarrived.site/checklist/androstreamliveexn7.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 8
 #EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
 https://andro.fatherhasarrived.site/checklist/androstreamliveexn8.m3u8
-#EXTINF:-1 tvg-id="beinsports 1.tr" tvg-name="beIN SPORTS 1ᵁᴴᴰ ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 1ᵁᴴᴰ ᵐ⭕
+#EXTINF:-1 tvg-id="beinsports 1.tr" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 1ᵁᴴᴰ ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamliveexn1
-#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
-https://andro.lordy265.click/checklist/androstreamliveexn1.m3u8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebs1.m3u8
 #EXTINF:-1 tvg-id="beinsports 1.tr" tvg-name="beIN SPORTS 1ˢᴰᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 1ˢᴰᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamliveexn
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.lordy265.click/checklist/androstreamliveexn.m3u8
-#EXTINF:-1 tvg-id="beIN SPORTS max 2.tr" tvg-name="beIN SPORTS Max 2 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS Max 2 ᵐ⭕
+#EXTINF:-1 tvg-id="beIN SPORTS max 2.tr" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS Max 2 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivebsm2
-#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
-https://andro.lordy265.click/checklist/androstreamlivebsm2.m3u8
-#EXTINF:-1 tvg-id="beIN Sports MAX 1.tr" tvg-name="beIN SPORTS Max 1 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS Max 1 ᵐ⭕
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebsm2.m3u8
+#EXTINF:-1 tvg-id="beIN Sports MAX 1.tr" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS Max 1 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivebsm1
-#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
-https://andro.lordy265.click/checklist/androstreamlivebsm1.m3u8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebsm1.m3u8
 #EXTINF:-1 tvg-id="beinsports 5.tr" tvg-name="beIN SPORTS 5 v⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 5 v⭕
 #MIRTI68-MAHSUN-ID:androstreamlivebs5
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.lordy265.click/checklist/androstreamlivebs5.m3u8
-#EXTINF:-1 tvg-id="beinsports 4.tr" tvg-name="beIN SPORTS 4 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 4 ᵐ⭕
+#EXTINF:-1 tvg-id="beinsports 4.tr" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 4 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivebs4
-#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
-https://andro.lordy265.click/checklist/androstreamlivebs4.m3u8
-#EXTINF:-1 tvg-id="beinsports 3.tr" tvg-name="beIN SPORTS 3 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 3 ᵐ⭕
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebs4.m3u8
+#EXTINF:-1 tvg-id="beinsports 3.tr" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 3 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivebs3
-#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
-https://andro.lordy265.click/checklist/androstreamlivebs3.m3u8
-#EXTINF:-1 tvg-id="beinsports 2.tr" tvg-name="beIN SPORTS 2 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 2 ᵐ⭕
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebs3.m3u8
+#EXTINF:-1 tvg-id="beinsports 2.tr" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 2 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivebs2
-#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
-https://andro.lordy265.click/checklist/androstreamlivebs2.m3u8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebs2.m3u8
 #EXTINF:-1 tvg-id="beinsports 1.tr" tvg-name="beIN SPORTS 1 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 1 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivebs1
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
@@ -908,14 +892,14 @@ https://aktif-q65v.onrender.com/play/beinsportsfeedozelfeedyayin
 https://aktif-q65v.onrender.com/play/beinsports4kfeedkutu
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/bein.png" group-title="🟩◆  beIN SPORTS 📡",BEIN SPORTS 4K FEED(UYDU) 4⃣⭕
 https://aktif-q65v.onrender.com/play/beinsports4kfeeduydu
-#EXTINF:-1 tvg-id="ssport" tvg-name="S SPORT ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",S SPORT ᵐ⭕
+#EXTINF:-1 tvg-id="ssport" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamliveexn8
-#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
-https://andro.lordy265.click/checklist/androstreamliveexn8.m3u8
-#EXTINF:-1 tvg-id="S Sport" tvg-name="S SPORT 2 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",S SPORT 2 ᵐ⭕
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivess1.m3u8
+#EXTINF:-1 tvg-id="S Sport" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT 2 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamliveexn6
-#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
-https://andro.lordy265.click/checklist/androstreamliveexn6.m3u8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivess2.m3u8
 #EXTINF:-1 tvg-id="S Sport Plus HD" tvg-name="S SPORT + ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",S SPORT + ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamliveexn5
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
@@ -976,14 +960,14 @@ https://andro.lordy265.click/checklist/androstreamlivets3.m3u8
 #MIRTI68-MAHSUN-ID:androstreamlivets2
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.lordy265.click/checklist/androstreamlivets2.m3u8
-#EXTINF:-1 tvg-id="Tivibu Spor 1 HD" tvg-name="Tivibu SPOR 1 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntivibu.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",Tivibu SPOR 1 ᵐ⭕
+#EXTINF:-1 tvg-id="Tivibu Spor 1 HD" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntivibu.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tivibu SPOR 1 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivets1
-#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
-https://andro.lordy265.click/checklist/androstreamlivets1.m3u8
-#EXTINF:-1 tvg-id="Tivibu Spor HD" tvg-name="Tivibu SPOR ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntivibu.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",Tivibu SPOR ᵐ⭕
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivets1.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor HD" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntivibu.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tivibu SPOR ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivets
-#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
-https://andro.lordy265.click/checklist/androstreamlivets.m3u8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivets.m3u8
 #EXTINF:-1 tvg-id="S Sport 2 HD" tvg-name="S SPORTS 2 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",S SPORTS 2 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivess2
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
