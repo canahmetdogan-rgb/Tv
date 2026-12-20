@@ -37,36 +37,45 @@ jobs:
           git config user.email "bot@mirti68.local"
           git pull --rebase --autostash
 
-      - name: Kim nereden okuyor
+      - name: Hepsini sirayla calistir
         run: |
-          grep -n -E "68\.m3u|mirtitv|mirti68\.m3u|raw\.githubusercontent|HEDEF|KAYNAK|OUTPUT" *.py || true
-
-      - name: Hepsini sirayla calistir ve izle
-        run: |
-          izle() {
-            echo "===== $1 ====="
-            echo "satir=$(wc -l < 68.m3u) kanal=$(grep -c '^#EXTINF' 68.m3u) hash=$(sha256sum 68.m3u | cut -c1-12)"
-            grep -i -A1 'BEIN SPORTS 1' 68.m3u | head -4 || echo "BEIN 1 YOK"
-          }
+          cat > /tmp/izle.py << 'PY'
+          import re, sys, os
+          from collections import Counter
+          ad = sys.argv[1]
+          gruplar = Counter(); toplam = 0
+          with open("68.m3u", encoding="utf-8", errors="ignore") as f:
+              for satir in f:
+                  if satir.startswith("#EXTINF"):
+                      toplam += 1
+                      m = re.search(r'group-title="([^"]*)"', satir)
+                      gruplar[m.group(1) if m else "(GRUPSUZ)"] += 1
+          satirlar = [f"### {ad} ONCESI | grup={len(gruplar)} kanal={toplam}", ""]
+          for grup, sayi in sorted(gruplar.items()):
+              satirlar.append(f"- {sayi:5d}  {grup}")
+          metin = "\n".join(satirlar)
+          print(metin)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+              f.write(metin + "\n\n")
+          PY
 
           kaydet() {
-            git add -A -- ':!__pycache__' ':!*.pyc'
+            git add -A
             if git diff --cached --quiet; then
               echo "⚠️ $1: DEGISIKLIK YOK"
             else
               git diff --cached --stat
               git commit -m "$1 guncelle"
-              git pull --rebase --autostash || true
-              git push || echo "❌ $1 push olmadi"
-              echo "✅ $1 push: $(git rev-parse --short HEAD)"
+              git pull --rebase --autostash || echo "❌ $1 PULL HATA"
+              git push || echo "❌ $1 PUSH OLAMADI"
             fi
           }
 
           calistir() {
-            izle "$1 ONCE"
+            python /tmp/izle.py "$1"
+            echo ">>>>> $1 CALISIYOR <<<<<"
             python "$2" || echo "❌ $1 HATA VERDI, devam"
-            izle "$1 SONRA"
-            kaydet "$1" || echo "❌ $1 kaydet hata, devam"
+            kaydet "$1"
           }
 
           calistir sdiziler sdiziler.py
@@ -78,5 +87,5 @@ jobs:
           calistir aktar    aktar.py
           calistir selcuk   selcuk.py
 
-          izle "EN SON"
+          python /tmp/izle.py "EN SON"
           git log --oneline -10
