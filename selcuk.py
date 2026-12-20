@@ -4,7 +4,7 @@ import sys
 import os
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 import requests
 import urllib3
@@ -23,13 +23,11 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
     "Referer": HOME_URL,
 }
-
 STREAM_DOMAINS = [
     "https://hammer.94ea5ec4d9701a.click",
     "https://dga1op10s1u3lea.9e694e1c2ce7ac.click",
     "https://dga1op10s1u3leo.77b6de8e471484.click",
 ]
-
 STREAM_REFERER = "https://main.uxsyplayer6859599e6c.click/"
 STREAM_HEADERS = {"User-Agent": HEADERS["User-Agent"], "Referer": STREAM_REFERER}
 
@@ -74,13 +72,19 @@ KANALLAR = {
 def sadelestir(s):
     s = (s or "").upper().translate(str.maketrans("ÇĞİŞÖÜ", "CGISOU"))
     s = s.replace("⭕", " ").replace("▶", " ")
-    s = re.sub(r"[^A-Z0-9]+", " ", s)
-    return re.sub(r"\s+", " ", s).strip()
+    return re.sub(r"\s+", " ", re.sub(r"[^A-Z0-9]+", " ", s)).strip()
 
 def grup_anahtar(s):
-    # SADECE bosluk farkini yok say. Emoji KORUNUR:
-    # "🟩◆  beIN SPORTS 🖥" != "🟩◆  beIN SPORTS 📡"
     return re.sub(r"\s+", " ", (s or "").strip()).upper()
+
+def selcuk_url_mi(url):
+    """URL baslangici selcuk domaini mi? Domain degisse de yakalar."""
+    url = (url or "").strip()
+    if any(url.startswith(d) for d in STREAM_DOMAINS):
+        return True
+    p = urlparse(url)
+    # ...click/live/selcuk... kalibi
+    return p.netloc.endswith(".click") and "/live/selcuk" in p.path
 
 def fetch_home():
     r = requests.get(HOME_URL, headers=HEADERS, timeout=25)
@@ -99,25 +103,22 @@ def parse_channel_ids(html):
 
 def probe_media(playlist_url):
     r = requests.get(playlist_url, headers=STREAM_HEADERS, timeout=12)
-    if r.status_code != 200:
+    if r.status_code != 200 or not r.text.lstrip().startswith("#EXTM3U"):
         return None
-    text = r.text.lstrip()
-    if not text.startswith("#EXTM3U"):
-        return None
-    base = playlist_url
+    base, text = playlist_url, r.text.lstrip()
     for _ in range(3):
-        variant, has_segment = None, False
+        variant, segment = None, False
         for line in text.splitlines():
             line = line.strip()
             if not line or line.startswith("#"):
                 continue
             url = urljoin(base, line)
-            if url.endswith(".m3u8") or ".m3u8?" in url:
+            if ".m3u8" in url:
                 variant = url
             else:
-                has_segment = True
+                segment = True
             break
-        if has_segment:
+        if segment:
             return playlist_url
         if not variant:
             return None
@@ -144,47 +145,40 @@ def attr_al(extinf, ad):
     m = re.search(rf'{ad}="([^"]*)"', extinf, re.I)
     return m.group(1).strip() if m else ""
 
-def yerinde_guncelle(entries):
+def blok_url(blok):
+    for s in blok["govde"]:
+        if s.strip().startswith(("http://", "https://")):
+            return s.strip()
+    return ""
+
+def guncelle_veya_ekle(entries):
     if not os.path.exists(HEDEF_DOSYA):
         print(f"❌ {HEDEF_DOSYA} yok"); sys.exit(1)
-
     satirlar = open(HEDEF_DOSYA, encoding="utf-8", errors="ignore").read().splitlines()
     if len(satirlar) < 50:
         print("❌ Liste kucuk, dokunulmadi"); sys.exit(1)
 
-    # Bloklar: marker satirlari sonraki bloga ait, hicbir satir atilmaz
     header, bloklar, i = [], [], 0
     while i < len(satirlar) and not satirlar[i].lstrip().startswith("#EXTINF"):
         header.append(satirlar[i]); i += 1
-
-    bekleyen = []  # EXTINF oncesi marker/yorum satirlari
+    bekleyen = []
     while i < len(satirlar):
         satir = satirlar[i]; i += 1
-        if satir.lstrip().startswith("#EXTINF"):
-            blok = {"on": bekleyen, "extinf": satir, "ara": [], "url": "", "sonra": []}
-            bekleyen = []
-            while i < len(satirlar) and not satirlar[i].lstrip().startswith("#EXTINF"):
-                s = satirlar[i].strip()
-                if s.startswith("# MIRTI68_") and blok["url"]:
-                    break  # sonraki blogun markeri
-                i += 1
-                if not s:
-                    continue
-                if not blok["url"] and s.startswith("#"):
-                    blok["ara"].append(s)
-                elif not blok["url"]:
-                    blok["url"] = s
-                else:
-                    blok["sonra"].append(s)  # ikinci URL / EXTVLCOPT korunur
-            blok["ad"] = blok["extinf"].rsplit(",", 1)[-1].strip()
-            blok["grup"] = attr_al(blok["extinf"], "group-title")
-            blok["logo"] = attr_al(blok["extinf"], "tvg-logo")
-            bloklar.append(blok)
-        else:
-            bekleyen.append(satir)
+        if not satir.lstrip().startswith("#EXTINF"):
+            bekleyen.append(satir); continue
+        blok = {"on": bekleyen, "extinf": satir, "govde": []}
+        bekleyen = []
+        while i < len(satirlar) and not satirlar[i].lstrip().startswith("#EXTINF"):
+            if satirlar[i].strip().startswith("# MIRTI68_") and blok["govde"]:
+                break
+            blok["govde"].append(satirlar[i]); i += 1
+        blok["ad"] = satir.rsplit(",", 1)[-1].strip()
+        blok["grup"] = attr_al(satir, "group-title")
+        blok["logo"] = attr_al(satir, "tvg-logo")
+        bloklar.append(blok)
     kuyruk = bekleyen
-
     eski_sayi = len(bloklar)
+
     mevcut_grup = {}
     for b in bloklar:
         mevcut_grup.setdefault(grup_anahtar(b["grup"]), b["grup"])
@@ -193,33 +187,48 @@ def yerinde_guncelle(entries):
     for ad, grup, tvg_id, url in entries:
         gk = grup_anahtar(grup)
         gercek_grup = mevcut_grup.get(gk, grup)
-        bulundu = next((b for b in bloklar
-                        if grup_anahtar(b["grup"]) == gk
-                        and sadelestir(b["ad"]) == sadelestir(ad)), None)
-        if bulundu:
-            logo = f' tvg-logo="{bulundu["logo"]}"' if bulundu["logo"] else ""
-            bulundu["extinf"] = f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{tvg_id}"{logo} group-title="{gercek_grup}",{ad}'
-            bulundu["ara"] = [f"#EXTVLCOPT:http-referrer={STREAM_REFERER}"]
-            bulundu["url"] = url
-            bulundu["ad"], bulundu["grup"] = ad, gercek_grup
-            guncellenen += 1
-        else:
-            yeni = {"on": [], "ara": [f"#EXTVLCOPT:http-referrer={STREAM_REFERER}"],
-                    "url": url, "sonra": [], "ad": ad, "grup": gercek_grup, "logo": "",
-                    "extinf": f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{tvg_id}" group-title="{gercek_grup}",{ad}'}
-            son = max((idx for idx, b in enumerate(bloklar) if grup_anahtar(b["grup"]) == gk), default=-1)
-            if son >= 0:
-                bloklar.insert(son + 1, yeni)
-                print(f"  + {ad} -> {gercek_grup}")
-            else:
-                bloklar.append(yeni)
-                mevcut_grup[gk] = gercek_grup
-                print(f"  ! {ad} -> grup yok, sona: {gercek_grup}")
-            eklenen += 1
+        ayni_ad = [b for b in bloklar
+                   if grup_anahtar(b["grup"]) == gk
+                   and sadelestir(b["ad"]) == sadelestir(ad)]
 
-    if len(bloklar) < eski_sayi:
-        print(f"❌ Kanal azaldi {eski_sayi} -> {len(bloklar)}, DOSYAYA DOKUNULMADI")
-        sys.exit(1)
+        # URL baslangici selcuk olan kayit varsa SADECE onu guncelle
+        kendi = next((b for b in ayni_ad if selcuk_url_mi(blok_url(b))), None)
+
+        if kendi:
+            if blok_url(kendi) == url:
+                print(f"  = {ad} URL ayni, dokunulmadi")
+                continue
+            logo = f' tvg-logo="{kendi["logo"]}"' if kendi["logo"] else ""
+            kendi["extinf"] = f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{tvg_id}"{logo} group-title="{gercek_grup}",{ad}'
+            kendi["govde"] = [f"#EXTVLCOPT:http-referrer={STREAM_REFERER}", url]
+            print(f"  ~ {ad} URL guncellendi (selcuk kaydi)")
+            guncellenen += 1
+            continue
+
+        # Selcuk kaydi yok: ayni ad baska kaynaktansa ona dokunma, yeni ekle
+        if ayni_ad:
+            print(f"  + {ad} baska kaynakta var ({blok_url(ayni_ad[0])[:45]}...), yedek olarak eklendi")
+        yeni = {
+            "on": [],
+            "extinf": f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{tvg_id}" group-title="{gercek_grup}",{ad}',
+            "govde": [f"#EXTVLCOPT:http-referrer={STREAM_REFERER}", url],
+            "ad": ad, "grup": gercek_grup, "logo": "",
+        }
+        son = max((idx for idx, b in enumerate(bloklar)
+                   if grup_anahtar(b["grup"]) == gk), default=-1)
+        if son >= 0:
+            bloklar.insert(son + 1, yeni)
+        else:
+            bloklar.append(yeni)
+            mevcut_grup[gk] = gercek_grup
+        eklenen += 1
+
+    print(f"Kanal {eski_sayi} -> {len(bloklar)} | Guncellenen: {guncellenen} | Eklenen: {eklenen}")
+    if not guncellenen and not eklenen:
+        print("✅ Degisiklik yok, DOSYA YAZILMADI")
+        return
+    if len(bloklar) != eski_sayi + eklenen:
+        print("❌ Sayi tutmadi, DOSYAYA DOKUNULMADI"); sys.exit(1)
 
     with open(HEDEF_DOSYA, "w", encoding="utf-8") as f:
         for s in header:
@@ -228,24 +237,18 @@ def yerinde_guncelle(entries):
             for s in b["on"]:
                 f.write(s + "\n")
             f.write(b["extinf"] + "\n")
-            for s in b["ara"]:
-                f.write(s + "\n")
-            if b["url"]:
-                f.write(b["url"] + "\n")
-            for s in b["sonra"]:
+            for s in b["govde"]:
                 f.write(s + "\n")
         for s in kuyruk:
             f.write(s + "\n")
-
-    print(f"✅ Kanal {eski_sayi} -> {len(bloklar)} | Guncellenen: {guncellenen} | Eklenen: {eklenen} | Silinen: 0")
+    print("✅ Liste yazildi")
 
 def main():
-    print("--- SLCK taraniyor ---")
+    print("--- SLCK: URL baslangicina gore guncelle/ekle ---")
     try:
         html = fetch_home()
     except Exception as e:
         print(f"❌ Ana sayfa yok: {e}"); sys.exit(1)
-
     ids = parse_channel_ids(html)
     print(f"✅ {len(ids)} kanal bulundu")
     if not ids:
@@ -271,9 +274,7 @@ def main():
 
     if not entries:
         print("❌ CALISAN YAYIN YOK"); sys.exit(1)
-
-    yerinde_guncelle(entries)
-    print(f"✅ BITTI {len(entries)} yayin -> {HEDEF_DOSYA}")
+    guncelle_veya_ekle(entries)
 
 if __name__ == "__main__":
     main()
