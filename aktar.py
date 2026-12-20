@@ -17,8 +17,6 @@ AKTARIMLAR = [
         "grup_onek": False, "sinema_modu": True,
         "kalan_grup": "🔲◆ FILM | SERİ FİLMLER ⭕",
     },
-    
-    },
     {
         "kaynak_url": "",
         "kaynak_gruplar": [""],
