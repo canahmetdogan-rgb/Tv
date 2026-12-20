@@ -44,22 +44,7 @@ AKTARIMLAR = [
         "ek_kod": "⭕",
         "grup_onek": False, "sinema_modu": True,
     },
-    {
-        "kaynak_url": "http://79.76.38.21/YouTube.php?ID=@deliyurek1989&type=Dizi",
-        "kaynak_grup": "",
-        "aranacak": "",
-        "hedef_grup": "🔳◆ DİZİ | DELİ YÜREK",
-        "hedef_logo": "",
-        "ek_kod": "⭕",
-    },
-    {
-        "kaynak_url": "http://79.76.38.21/YouTube.php?ID=@%C4%B0kincibahardizi&type=Dizi ",
-        "kaynak_grup": "",
-        "aranacak": "",
-        "hedef_grup": "🔳◆ DİZİ | İKİNCİ BAHAR ",
-        "hedef_logo": "",
-        "ek_kod": "⭕",
-    },
+    
     {
         "kaynak_url": "https://raw.githubusercontent.com/dusikizim/Chery-/refs/heads/main/Waspor.m3u",
         "kaynak_grup": "Watched",
