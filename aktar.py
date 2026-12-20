@@ -15,6 +15,9 @@ AKTARIMLAR = [
         "hedef_logo": "",
         "ek_kod": "⭕",
         "grup_onek": False, "sinema_modu": True,
+        "kalan_grup": "🔲◆ FILM | SERİ FİLMLER ⭕",
+    },
+    
     },
     {
         "kaynak_url": "",
