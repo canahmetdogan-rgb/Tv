@@ -1,84 +1,107 @@
 # -*- coding: utf-8 -*-
-# tube.py -> noutube1.m3u
-# Sadece diziler + show
+# tube.py -> direk 68.m3u icine aktarir
+# Grup: 🔳◆ DİZİ | YOUTUBE  (dizi + show)
 import re
 import requests
 
-REPO = "panorea744/stawerlo"
-KLASOR = "noutube1"
-HEDEF = "noutube1.m3u"
+HEDEF = "68.m3u"
 GRUP = "🔳◆ DİZİ | YOUTUBE"
 
-API = f"https://api.github.com/repos/{REPO}/contents/{KLASOR}"
-RAW = f"https://raw.githubusercontent.com/{REPO}/refs/heads/main/{KLASOR}/"
+API = "https://api.github.com/repos/panorea744/stawerlo/contents/noutube1"
+RAW = "https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/"
 
-# Dizi olmayanlar - tam dosya adi (kucuk harf, .m3u8 siz)
 YASAK = {
-    # Haber / TV
     "akit", "ahaber", "cnn", "tv100", "hglobal", "krt", "ekoturk",
     "furkistv", "ulustv", "vavtv", "cghb",
-    # Cocuk / cizgi
     "booba", "cartoon", "cartoon-nito", "kukuli", "niloya",
     "rafadan-tayfa", "kral-sakir", "robocar", "ponny",
     "lolo-kids", "transformers", "limon-zeytin",
-    # Film / belgesel
     "kemal-sunal-1", "kemal-sunal-2", "gulsah-film", "trfilmler",
     "gdk-belgesel-1", "gdk-belgesel-2", "gdk-belgesel-3",
 }
-
-# Isminde bunlar gecerse de alma
-YASAK_KELIME = [
-    "haber", "belgesel", "cartoon", "kids", "film",
-]
+YASAK_KELIME = ["haber", "belgesel", "cartoon", "kids", "film"]
 
 def dizi_mi(dosya):
     ad = dosya[:-5].lower() if dosya.lower().endswith(".m3u8") else dosya.lower()
-    if ad in YASAK:
-        return False
-    if any(k in ad for k in YASAK_KELIME):
-        return False
-    return True
+    return ad not in YASAK and not any(k in ad for k in YASAK_KELIME)
 
 def isim_yap(dosya):
     ad = dosya[:-5] if dosya.lower().endswith(".m3u8") else dosya
-    ad = ad.replace("-", " ").replace("_", " ").strip()
-    ad = re.sub(r"\s+", " ", ad)
-    ad = ad.replace("i", "İ").replace("ı", "I").upper()
-    return ad
+    ad = re.sub(r"\s+", " ", ad.replace("-", " ").replace("_", " ")).strip()
+    return ad.replace("i", "İ").replace("ı", "I").upper()
+
+def grup_al(satir):
+    m = re.search(r'group-title="([^"]*)"', satir)
+    return m.group(1) if m else ""
 
 def main():
     r = requests.get(API, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
     r.raise_for_status()
-    data = r.json()
-
-    dosyalar = []
-    atlanan = []
-    for x in data:
-        if x.get("type") != "file":
-            continue
-        ad = x.get("name", "")
-        if not ad.lower().endswith(".m3u8"):
-            continue
-        if dizi_mi(ad):
-            dosyalar.append(ad)
-        else:
-            atlanan.append(ad)
-
-    dosyalar = sorted(set(dosyalar), key=lambda s: s.lower())
-
-    satirlar = ["#EXTM3U"]
+    dosyalar = sorted(
+        {x["name"] for x in r.json()
+         if x.get("type") == "file"
+         and x.get("name", "").lower().endswith(".m3u8")
+         and dizi_mi(x["name"])},
+        key=lambda s: s.lower(),
+    )
+    gelen = []
     for dosya in dosyalar:
-        isim = isim_yap(dosya)
-        tvg = dosya[:-5].lower()
-        url = RAW + requests.utils.quote(dosya)
-        satirlar.append(f'#EXTINF:-1 tvg-id="{tvg}" group-title="{GRUP}",{isim} ⭕▶')
-        satirlar.append(url)
+        gelen.append((
+            isim_yap(dosya) + " ⭕▶",
+            dosya[:-5].lower(),
+            RAW + requests.utils.quote(dosya),
+        ))
+
+    with open(HEDEF, encoding="utf-8", errors="ignore") as f:
+        satirlar = f.read().splitlines()
+
+    mevcut_url = {s.strip() for s in satirlar if s.strip().startswith("http")}
+    mevcut_isim = set()
+    for s in satirlar:
+        if s.startswith("#EXTINF") and grup_al(s) == GRUP:
+            mevcut_isim.add(s.rsplit(",", 1)[-1].strip().upper())
+
+    yeniler = []
+    for isim, tvg, url in gelen:
+        if url in mevcut_url or isim.upper() in mevcut_isim:
+            continue
+        yeniler.append(f'#EXTINF:-1 tvg-id="{tvg}" group-title="{GRUP}",{isim}')
+        yeniler.append(url)
+        mevcut_url.add(url)
+        mevcut_isim.add(isim.upper())
+
+    if not yeniler:
+        print(f"tube: yeni yok, gelen={len(gelen)}")
+        return
+
+    grup_son = None
+    i = 0
+    while i < len(satirlar):
+        if satirlar[i].startswith("#EXTINF") and grup_al(satirlar[i]) == GRUP:
+            j = i + 1
+            while j < len(satirlar) and not satirlar[j].startswith("#EXTINF"):
+                j += 1
+            grup_son = j
+            i = j
+        else:
+            i += 1
+
+    if grup_son is not None:
+        satirlar[grup_son:grup_son] = yeniler
+        yer = "grubun sonuna"
+    else:
+        ekle = len(satirlar)
+        for i, s in enumerate(satirlar):
+            if s.startswith("#EXTINF") and ("FİLM" in grup_al(s).upper() or "FILM" in grup_al(s).upper()):
+                ekle = i
+                break
+        satirlar[ekle:ekle] = yeniler
+        yer = "yeni grup olarak"
 
     with open(HEDEF, "w", encoding="utf-8") as f:
         f.write("\n".join(satirlar) + "\n")
 
-    print(f"OK {HEDEF}: {len(dosyalar)} dizi/show")
-    print(f"Atlanan: {len(atlanan)} -> {', '.join(sorted(atlanan))}")
+    print(f"tube: {len(yeniler)//2} yeni eklendi ({yer}), gelen={len(gelen)}")
 
 if __name__ == "__main__":
     main()
