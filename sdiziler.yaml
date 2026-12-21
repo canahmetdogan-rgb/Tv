@@ -1,8 +1,5 @@
 series:
-    - name: "İZ PEŞİNDE"
-    group: "🔳◆ DİZİ | İZ PEŞİNDE ⭕"
-    logo: ""
-    url: "https://raw.githubusercontent.com/ipmirti68/-p/refs/heads/main/dizi/I/Iz%20Pesinde.m3u"
+
 
     - name: "BİZİMKİLER"
     group: "🔳◆ DİZİ |BİZİMKİLER ⭕"
@@ -20,7 +17,7 @@ series:
     logo: "https://www.cinematerial.com/p/500x/eirheask/ihlamurlar-altinda-turkish-movie-poster.jpg?v=1456262467"
     url: "https://raw.githubusercontent.com/ipmirti68/-p/refs/heads/main/ihlamurlar_altinda.m3u"
 
-    - name: "【entity-ÇUKUR¦canonical_name=ÇUKUR】"
+    - name: "ÇUKUR"
     group: "🔳◆ DİZİ |ÇUKUR ⭕"
     logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFfoXV4zJgA1hy2pUeJHhuG-bG3KA3HHggd5icGoOXg157iLfyyRbQCaQW&s=10"
     url: "https://raw.githubusercontent.com/ramazansancar/UzunMuhalefet_Legal-IPTV/e1720991093a5952656096663500b58d1d8f9d4c/lists/video/sources/puhutv-com/diziler/cukur.m3u"
@@ -55,42 +52,10 @@ series:
     logo: "https://m.media-amazon.com/images/M/MV5BZTM3YzhmOGItNGViOC00YjYxLTg3MTktODVjMmZiZThjNTdiXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
     url: "https://raw.githubusercontent.com/ramazansancar/UzunMuhalefet_Legal-IPTV/refs/heads/main/lists/video/sources/puhutv-com/diziler/kopru.m3u"
 
-    - name: "HAYAT BİLGİSİ"
-    group: "🔳◆ DİZİ |HAYAT BİLGİSİ ⭕"
-    logo: "https://image.tmdb.org/t/p/w780/jKOQ2offOH9dSQ1gRjSC8GUTQXB.jpg"
-    url: "https://raw.githubusercontent.com/ipmirti68/-p/refs/heads/main/hayat_bilgisi.m3u"
-
-    - name: "YILAN HİKAYESİ"
-    group: "🔳◆ DİZİ |YILAN HİKAYESİ ⭕"
-    logo: "https://m.media-amazon.com/images/M/MV5BOTQwMTBiNTMtOTE3ZS00NjIxLWEyYWUtMjUxNzgzYzk4NjBlXkEyXkFqcGc@._V1_.jpg"
-    url: "https://raw.githubusercontent.com/ipmirti68/-p/refs/heads/main/yilan_hikayesi.m3u"
-
-    - name: "KINALI KAR"
-    group: "🔳◆ DİZİ |KINALI KAR ⭕"
-    logo: "https://pro.1plus1tv.com/uploads/posts/2019-08/1565082859_preview.jpg"
-    url: "https://raw.githubusercontent.com/ipmirti68/-p/refs/heads/main/kinali_kar.m3u"
-
-    - name: "İKİNCİ BAHAR"
-    group: "🔳◆ DİZİ |İKİNCİ BAHAR ⭕"
-    logo: "https://storage.evrimagaci.org/old/mi_media/81499c915d0980de9ff6497034229b0c.jpeg"
-    url: "https://raw.githubusercontent.com/ipmirti68/-p/refs/heads/main/ikincibhr.m3u"
-
-    - name: "SÜPER BABA"
-    group: "🔳◆ DİZİ |SÜPER BABA ⭕"
-    logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcqK_2wOLRdf0BX7cAUq7gzANGxD8xkHSIvQPqiIK_9A&s"
-    url: "https://raw.githubusercontent.com/ipmirti68/-p/refs/heads/main/sbaba.m3u"
+  
 
     - name: "PERİHAN ABLA"
     group: "🔳◆ DİZİ | PERİHAN ABLA ⭕"
     logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQquIA8Vvm1V27fM_AyYw0Dgw1qpI5Ggd3SyUhSvLQYeA&s=10"
     url: "https://raw.githubusercontent.com/k33n26/iptv/refs/heads/master/PerihanAbla.m3u"
 
-    - name: "DOKTOR CHA"
-    group: "🔳◆ DİZİ | DOKTOR CHA ⭕"
-    logo: ""
-    url: "https://raw.githubusercontent.com/ipmirti68/-p/refs/heads/main/dizi/D/DoctorCha.m3u"
-
-    - name: "ISLAND"
-    group: "🔳◆ DİZİ |ISLAND ⭕"
-    logo: ""
-    url: "https://raw.githubusercontent.com/ipmirti68/-p/refs/heads/main/dizi/I/Island.m3u"
