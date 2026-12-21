@@ -29,14 +29,17 @@ DEFAULT_LOGO = "https://i.imgur.com/OqdfQmw.png"
 # ==================================================
 
 channels = [
-    ("androstreamlivebiraz1", "beIN SPORTS 1ᴴᴰ Ⓜ⭕", "beinsports 1.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
-    ("androstreamlivebs1", "beIN SPORTS 1 ᵐ⭕", "beinsports 1.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
-    ("androstreamlivebs2", "beIN SPORTS 2 ᵐ⭕", "beinsports 2.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
-    ("androstreamlivebs3", "beIN SPORTS 3 ᵐ⭕", "beinsports 3.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
-    ("androstreamlivebs4", "beIN SPORTS 4 ᵐ⭕", "beinsports 4.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
-    ("androstreamlivebs5", "beIN SPORTS 5 v⭕", "beinsports 5.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
+
     ("androstreamlivebsm1", "beIN SPORTS Max 1 ᵐ⭕", "beIN Sports MAX 1.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
     ("androstreamlivebsm2", "beIN SPORTS Max 2 ᵐ⭕", "beIN SPORTS max 2.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
+    ("androstreamlivebsm1", "beIN SPORTS Max 1 ᵐ⭕", "beIN Sports MAX 1.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
+    ("androstreamlivebs5", "beIN SPORTS 5 v⭕", "beinsports 5.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
+    ("androstreamlivebs4", "beIN SPORTS 4 ᵐ⭕", "beinsports 4.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
+    ("androstreamlivebs3", "beIN SPORTS 3 ᵐ⭕", "beinsports 3.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
+     ("androstreamlivebs2", "beIN SPORTS 2 ᵐ⭕", "beinsports 2.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
+    ("androstreamlivebiraz1", "beIN SPORTS 1ᴴᴰ Ⓜ⭕", "beinsports 1.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
+    ("androstreamlivebs1", "beIN SPORTS 1 ᵐ⭕", "beinsports 1.tr", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
+    
 
     ("androstreamlivess1", "S SPORTS 1 ᵐ⭕", "S Sport 1 HD", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
     ("androstreamlivess2", "S SPORTS 2 ᵐ⭕", "S Sport 2 HD", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
@@ -70,10 +73,9 @@ channels = [
     ("androstreamliveexn4", "S SPORT + ᵐ⭕", "", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
     ("androstreamliveexn5", "S SPORT + ᵐ⭕", "S Sport Plus HD", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
     ("androstreamliveexn6", "S SPORT 2 ᵐ⭕", "S Sport", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
-    ("androstreamliveexn7", "AZ TV ᵐ⭕", "Az TV", DEFAULT_LOGO, "🟩◆ SPOR 🏟️"),
     ("androstreamliveexn8", "S SPORT ᵐ⭕", "ssport", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
+     ("androstreamliveexn7", "AZ TV ᵐ⭕", "Az TV", DEFAULT_LOGO, "🟩◆ SPOR 🏟️"),
     ("androstreamliveatv", "ATV ᵐ⭕", "atv", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/atv.png", "🟨◆  ULUSAL"),
-
     ("androstreamlivetrt1", "TRT 1 ᵐ⭕", "TRT 1", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/trt1.png", "🟨◆  ULUSAL"),
 ]
 
