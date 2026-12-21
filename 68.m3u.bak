@@ -1,4 +1,12 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/canahmetdogan-rgb/-ptv-68/refs/heads/main/epg.xml"
+#EXTINF:-1 tvg-id="TRT 1" tvg-name="TRT 1 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/trt1.png" group-title="🟨◆  ULUSAL" tvg-rec="3",TRT 1 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivetrt1
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivetrt1.m3u8
+#EXTINF:-1 tvg-id="atv" tvg-name="ATV ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/atv.png" group-title="🟨◆  ULUSAL" tvg-rec="3",ATV ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamliveatv
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamliveatv.m3u8
 #EXTINF:-1 tvg-id="trt1" tvg-name="trt1" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/trt1.png" group-title="🟨◆  ULUSAL" tvg-rec="3" catchup-days="1" catchup-source="1" timeshift="24" tvg-shift="1",TRT 1ʰᵈ
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="atv" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/atv.png" group-title="🟨◆  ULUSAL" tvg-rec="3",ATVᶠʰᵈ
@@ -329,18 +337,46 @@ https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="sozcutv" tvg-name="sozcutv" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2371.png?40538" group-title="🟦◆ HABER 📰",SZC TV
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=475740&extension=ts&play_token=B5YhbAYy6D
-#EXTINF:-1 tvg-name="trtspor.tr" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/59f19761cfef0b221f7da860" group-title="🟩◆ SPOR 🏟️",TRT SPOR
-https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="Az TV" tvg-name="AZ TV ᵐ⭕" tvg-logo="https://i.imgur.com/OqdfQmw.png" group-title="🟩◆ SPOR 🏟️" tvg-rec="3",AZ TV ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamliveexn7
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamliveexn7.m3u8
+#EXTINF:-1 tvg-id="DAZN 1 HD" tvg-name="DAZN 1 ᵐ⭕" tvg-logo="https://i.imgur.com/OqdfQmw.png" group-title="🟩◆ SPOR 🏟️" tvg-rec="3",DAZN 1 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamliveexn2
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamliveexn2.m3u8
+#EXTINF:-1 tvg-id="Eurosport 2 HD" tvg-logo="https://i.imgur.com/OqdfQmw.png" group-title="🟩◆ SPOR 🏟️",Euro Sport 2 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivees2
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivees2.m3u8
+#EXTINF:-1 tvg-id="Eurosport 1 HD" tvg-logo="https://i.imgur.com/OqdfQmw.png" group-title="🟩◆ SPOR 🏟️",Euro Sport 1 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivees1
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivees1.m3u8
+#EXTINF:-1 tvg-id="Smart Spor 2 HD" tvg-name="Smart Sport 2 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunsmart.jpg" group-title="🟩◆ SPOR 🏟️" tvg-rec="3",Smart Sport 2 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivesm2
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivesm2.m3u8
+#EXTINF:-1 tvg-id="Smart Spor 1 HD" tvg-name="Smart Sport 1 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunsmart.jpg" group-title="🟩◆ SPOR 🏟️" tvg-rec="3",Smart Sport 1 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivesm1
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivesm1.m3u8
+#EXTINF:-1 tvg-id="trtspor" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/59f19761cfef0b221f7da860" group-title="🟩◆ SPOR 🏟️",TRT SPOR
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetrts.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR YILDIZ" tvg-name="trtspor 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9PC5LDX9wIw6VZ_0z3TbHREYf7AjDiCqhNpaemIBZ3JkaXqbNqUmaaQU&s=10" group-title="🟩◆ SPOR 🏟️",TRT SPOR ⭐
 https://tv-trtspor2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-name="aspor" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/591d9004d6f43975c9cf23bf" group-title="🟩◆ SPOR 🏟️",A SPOR
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1 tvg-name="HT Spor" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLbqhksCyoiAOo5ES6EtYnRvjog_dhDxrEUjb-MTk92g&s=10" group-title="🟩◆ SPOR 🏟️",HT SPOR
-https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 tvg-id="aspor" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/591d9004d6f43975c9cf23bf" group-title="🟩◆ SPOR 🏟️",A SPOR
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveas.m3u8
+#EXTINF:-1 tvg-id="htspor" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLbqhksCyoiAOo5ES6EtYnRvjog_dhDxrEUjb-MTk92g&s=10" group-title="🟩◆ SPOR 🏟️",HT SPOR
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveht.m3u8
 #EXTINF:-1 tvg-id="fbtv" tvg-name="fbtv" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/59f19761cfef0b221f7da880" group-title="🟩◆ SPOR 🏟️",FB
 https://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl9rG2-k-az7z6IzeoTZZR21Fl4fa3FtrN9JhsbVOApw&s=10" group-title="🟩◆ SPOR 🏟️",CBC SPORT
-http://ott.teleport.az/server33/hls/cbc_sport.m3u8?st=AzGSZjk1DpXY1SLc1m4OvA&e=1676581573
+#EXTINF:-1 tvg-id="cbcsport" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl9rG2-k-az7z6IzeoTZZR21Fl4fa3FtrN9JhsbVOApw&s=10" group-title="🟩◆ SPOR 🏟️",CBC SPORT
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivecbcs.m3u8
 #EXTINF:-1 tvg-id="taytv" tvg-name="taytv" tvg-logo="https://i.ibb.co/s9wjrBVj/images-2.jpg" group-title="🟩◆ SPOR 🏟️",TJK TV
 https://tjktv-live.tjk.org/tjktv.m3u8
 #EXTINF:-1 tvg-logo="https://kuzeyboruspor.com/wp-content/uploads/2025/07/cropped-logo.png" group-title="🟩◆ SPOR 🏟️",KUZEYBORUSPOR▶️
@@ -349,6 +385,109 @@ https://mirti68.alwaysdata.net/yt/stream.php?c=kuzeyboru
 https://mirti68.alwaysdata.net/yt/stream.php?c=maxipipe
 #EXTINF:-1 tvg-name="beinsports haber.tr" tvg-logo="https://i.imgur.com/t35jTCt.jpeg" group-title="🟩◆ SPOR 🏟️",beIN SPORTS HABER
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:88:CC:0E&stream=988864&extension=ts&play_token=6k77AngOgl
+#EXTINF:-1 tvg-id="smartspor1" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Smart Spor 1
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivesm1.m3u8
+#EXTINF:-1 tvg-id="smartspor2" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Smart Spor 2
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivesm2.m3u8
+#EXTINF:-1 tvg-id="idmantv" tvg-logo="" group-title="🟩◆ SPOR 🏟️",IDMAN TV
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveidm.m3u8
+#EXTINF:-1 tvg-id="trt1" tvg-logo="" group-title="🟩◆ SPOR 🏟️",TRT 1
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetrt1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",TRT Spor Yıldız
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetrtsy.m3u8
+#EXTINF:-1 tvg-id="atv" tvg-logo="" group-title="🟩◆ SPOR 🏟️",ATV
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveatv.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",A2
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivea2.m3u8
+#EXTINF:-1 tvg-id="nbatv" tvg-logo="" group-title="🟩◆ SPOR 🏟️",NBA TV
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivenba.m3u8
+#EXTINF:-1 tvg-id="tv85" tvg-logo="" group-title="🟩◆ SPOR 🏟️",TV8.5
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetv85.m3u8
+#EXTINF:-1 tvg-id="fbtv" tvg-logo="" group-title="🟩◆ SPOR 🏟️",FB TV
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivefb.m3u8
+#EXTINF:-1 tvg-id="gstv" tvg-logo="" group-title="🟩◆ SPOR 🏟️",GS TV
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivegs.m3u8
+#EXTINF:-1 tvg-id="sportstv" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Sports TV
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivesptstv.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 1
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 2
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn2.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 3
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn3.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 4
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn4.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 5
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn5.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 6
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn6.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 7
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn7.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn8.m3u8
+#EXTINF:-1 tvg-id="beinsports 1.tr" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 1ᵁᴴᴰ ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamliveexn1
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebs1.m3u8
+#EXTINF:-1 tvg-id="beinsports 1.tr" tvg-name="beIN SPORTS 1ˢᴰᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 1ˢᴰᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamliveexn
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamliveexn.m3u8
+#EXTINF:-1 tvg-id="beinsports 1.tr" tvg-name="beIN SPORTS 1 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 1 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivebs1
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivebs1.m3u8
+#EXTINF:-1 tvg-id="beinsports 1.tr" tvg-name="beIN SPORTS 1ᴴᴰ Ⓜ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 1ᴴᴰ Ⓜ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivebiraz1
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivebiraz1.m3u8
+#EXTINF:-1 tvg-id="beinsports 2.tr" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 2 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivebs2
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebs2.m3u8
+#EXTINF:-1 tvg-id="beinsports 3.tr" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 3 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivebs3
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebs3.m3u8
+#EXTINF:-1 tvg-id="beinsports 4.tr" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 4 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivebs4
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebs4.m3u8
+#EXTINF:-1 tvg-id="beinsports 5.tr" tvg-name="beIN SPORTS 5 v⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 5 v⭕
+#MIRTI68-MAHSUN-ID:androstreamlivebs5
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivebs5.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS max 2.tr" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS Max 2 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivebsm2
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebsm2.m3u8
+#EXTINF:-1 tvg-id="beIN Sports MAX 1.tr" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS Max 1 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivebsm1
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebsm1.m3u8
 #EXTINF:-1 tvg-id="beinsports1" tvg-name="beinsports1" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mirtispor1_final.png" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 1ˢᵈ Mırtıspor
 https://mirtispor.onrender.com/cam0/index.m3u8
 #EXTINF:-1 tvg-id="beinsports1" tvg-name="beinsports1" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mirtispor.png" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 1ʰᵈ Mırtıspor
@@ -374,8 +513,9 @@ http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_2/index.m3u8
 http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_3/index.m3u8
 #EXTINF:-1 tvg-id="beinsports4" tvg-name="beinsports4" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mirtispor.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 4ᶠʰᵈ
 http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_4/index.m3u8
-#EXTINF:-1 tvg-id="beinsports5" tvg-name="beinsports5" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mirtispor.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 5ᶠʰᵈ
-http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_5/index.m3u8
+#EXTINF:-1 tvg-id="beinsports5" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mirtispor.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 5ᶠʰᵈ
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebs5.m3u8
 #EXTINF:-1 tvg-id="beinsports6" tvg-name="beinsports6" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mirtispor.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 6ᶠʰᵈ
 http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_6/index.m3u8
 #EXTINF:-1 tvg-id="beinsports7" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mirtispor.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 7ᶠʰᵈ
@@ -384,6 +524,20 @@ http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_8/index.m3u8
 http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_9/index.m3u8
 #EXTINF:-1 tvg-id="beinsports9" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mirtispor.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 9ᶠʰᵈ
 http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_10/index.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 1" tvg-name="BEIN SPORTS 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-1-tr.png" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS 1Ⓐ
+https://ds.sms23tsg2e06105.help//beyins1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 2" tvg-name="BEIN SPORTS 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-2-tr.png" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS 2Ⓐ
+https://ds.sms23tsg2e06105.help//b2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 3" tvg-name="BEIN SPORTS 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-3-tr.png" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS 3Ⓐ
+https://ds.sms23tsg2e06105.help//b3/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 4" tvg-name="BEIN SPORTS 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-4-tr.png" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS 4Ⓐ
+https://ds.sms23tsg2e06105.help//b4/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS 5" tvg-name="BEIN SPORTS 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-5-tr.png" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS 5Ⓐ
+https://ds.sms23tsg2e06105.help//b5/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS MAX 1" tvg-name="BEIN SPORTS MAX 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-1-tr.png" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS MAX 1Ⓐ
+https://ds.sms23tsg2e06105.help//bm1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS MAX 2" tvg-name="BEIN SPORTS MAX 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-2-tr.png" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS MAX 2Ⓐ
+https://ds.sms23tsg2e06105.help//bm2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="beinsports" tvg-logo="https://i.imgur.com/TgW5452.png" group-title="🟩◆  beIN SPORTS 📡",beIN SPORTS 1  3840x2160
 http://ekmek82.shop/live/adnan678/uBjabktvQP/1505748.m3u
 #EXTINF:-1 tvg-name="beinsports" tvg-logo="https://i.imgur.com/TgW5452.png" group-title="🟩◆  beIN SPORTS 📡",beİN SPORTS 1 1280x720
@@ -588,12 +742,97 @@ http://xbyte.lxi.be/vavo.php?ID=4000315601
 http://xbyte.lxi.be/vavo.php?ID=4071474743
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/beinsport2.png" group-title="🟩◆  beIN SPORTS 📡",BEIN SPORTS MAX 2 FHD (1)
 http://xbyte.lxi.be/vavo.php?ID=3407936242
+#EXTINF:-1 tvg-id="ssport" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamliveexn8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivess1.m3u8
+#EXTINF:-1 tvg-id="S Sport" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT 2 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamliveexn6
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivess2.m3u8
+#EXTINF:-1 tvg-id="S Sport Plus HD" tvg-name="S SPORT + ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",S SPORT + ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamliveexn5
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamliveexn5.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT + ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",S SPORT + ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamliveexn4
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamliveexn4.m3u8
+#EXTINF:-1 tvg-id=" " tvg-name="S SPORT+ ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",S SPORT+ ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamliveexn3
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamliveexn3.m3u8
+#EXTINF:-1 tvg-id="TABii 8" tvg-name="TABii 8 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntabi.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",TABii 8 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivetb8
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivetb8.m3u8
+#EXTINF:-1 tvg-id="TABii 7" tvg-name="Tabii 7 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntabi.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",Tabii 7 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivetb7
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivetb7.m3u8
+#EXTINF:-1 tvg-id="Tabii 6" tvg-name="Tabii 6 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntabi.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",Tabii 6 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivetb6
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivetb6.m3u8
+#EXTINF:-1 tvg-id="Tabii 5" tvg-name="Tabii 5 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntabi.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",Tabii 5 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivetb5
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivetb5.m3u8
+#EXTINF:-1 tvg-id="Tabii 4" tvg-name="Tabii 4 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntabi.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",Tabii 4 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivetb4
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivetb4.m3u8
+#EXTINF:-1 tvg-id="Tabii 3" tvg-name="Tabii 3 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntabi.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",Tabii 3 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivetb3
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivetb3.m3u8
+#EXTINF:-1 tvg-id="Tabii 2" tvg-name="Tabii 2 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntabi.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",Tabii 2 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivetb2
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivetb2.m3u8
+#EXTINF:-1 tvg-id="Tabii 1" tvg-name="Tabii 1 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntabi.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",Tabii 1 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivetb1
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivetb1.m3u8
+#EXTINF:-1 tvg-id="Tabii" tvg-name="Tabii ᵐ ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntabi.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",Tabii ᵐ ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivetb
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivetb.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor 4 HD" tvg-name="Tivibu Sport 4 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntivibu.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",Tivibu Sport 4 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivets4
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivets4.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor 3 HD" tvg-name="Tivibu Sport 3 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntivibu.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",Tivibu Sport 3 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivets3
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivets3.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor 2 HD" tvg-name="Tivibu Sport 2 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntivibu.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",Tivibu Sport 2 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivets2
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivets2.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor 1 HD" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntivibu.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tivibu SPOR 1 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivets1
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivets1.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor HD" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntivibu.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tivibu SPOR ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivets
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivets.m3u8
+#EXTINF:-1 tvg-id="S Sport 2 HD" tvg-name="S SPORTS 2 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",S SPORTS 2 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivess2
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivess2.m3u8
+#EXTINF:-1 tvg-id="S Sport 1 HD" tvg-name="S SPORTS 1 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",S SPORTS 1 ᵐ⭕
+#MIRTI68-MAHSUN-ID:androstreamlivess1
+#EXTVLCOPT:http-referrer=https://mahsunsports14.xyz/
+https://andro.lordy267.click/checklist/androstreamlivess1.m3u8
 #EXTINF:0 group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-id="3872" tvg-logo="http://epg.one/img2/3872.png" tvg-rec="3",Tivibu SPORT 1 HD
 http://3765ef67.ottrast.com/iptv/GCWTHP8XPUNUEX/19074/index.m3u8
 #EXTINF:0 group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-id="3872" tvg-logo="http://epg.one/img2/3872.png" tvg-rec="3",Tivibu SPORT 3 HD
 http://3765ef67.ottrast.com/iptv/GCWTHP8XPUNUEX/19076/index.m3u8
-#EXTINF:0 group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-id="3881" tvg-logo="http://epg.one/img2/3881.png" tvg-rec="3",S SPORT PLUS
-http://3765ef67.ottrast.com/iptv/GCWTHP8XPUNUEX/19070/index.m3u8
+#EXTINF:-1 tvg-id="3881" tvg-logo="http://epg.one/img2/3881.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT PLUS
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivessplus1.m3u8
 #EXTINF:0 group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-id="3881" tvg-logo="http://epg.one/img2/3881.png" tvg-rec="3",S SPORT PLUS
 http://3765ef67.ottrast.com/iptv/GCWTHP8XPUNUEX/19071/index.m3u8
 #EXTINF:0 group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-id="3881" tvg-logo="http://epg.one/img2/3881.png" tvg-rec="3",SPOR SMART 2
@@ -631,8 +870,292 @@ https://cdn.codenet.lol/streamgo/stremgo123/4889.m3u8
 https://cdn.codenet.lol/streamgo/stremgo123/4890.m3u8
 #EXTINF:-1 tvg-id="tabii.spor" tvg-logo="https://i.imgur.com/ygoD3OK.jpeg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",TABII SPOR 6
 https://cdn.codenet.lol/streamgo/stremgo123/4891.m3u8
-#EXTINF:-1 tvg-id="bein sports 1.tr" tvg-name="bein sports 1.tr" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mirtispor1_final.png" group-title="🟩◆ GOLLER ⭕",beIN SPORTS 1 Mırtıspor (copy)
-https://mirti-spor-2026.fly.dev/cam0/index.m3u8
+#EXTINF:-1 tvg-id="1515880" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515880.jpg" group-title="🟩◆ GOLLER ⭕",20.12.2026 | Beşiktaş 3-0 Çaykur Rizespor | 16. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_bjk_rize_16h_20ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515886" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515886.jpg" group-title="🟩◆ GOLLER ⭕",20.12.2026 | Samsunspor 1-1 Gaziantep FK | 16. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_sam_gazi_20ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515882" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515882.jpg" group-title="🟩◆ GOLLER ⭕",20.12.2026 | Gençlerbirliği 2-1 Arca Çorum FK | 16. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_genc_cor_20ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515881" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515881.jpg" group-title="🟩◆ GOLLER ⭕",19.12.2026 | Galatasaray 1-1 Corendon Alanyaspor | 16. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_gs_ala_19ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515883" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515883.jpg" group-title="🟩◆ GOLLER ⭕",19.12.2026 | İstanbul Başakşehir 1-1 Erzurumspor FK | 16. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_bas_erz_19ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515885" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515885.jpg" group-title="🟩◆ GOLLER ⭕",19.12.2026 | Tümosan Konyaspor 1-0 Eyüpspor | 16. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_kon_eyup_16h_19ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515879" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515879.jpg" group-title="🟩◆ GOLLER ⭕",18.12.2026 | Amed Sportif Faaliyetler 3-0 Göztepe | 16. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_amed_goz_16h_18ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515884" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515884.jpg" group-title="🟩◆ GOLLER ⭕",18.12.2026 | Kasımpaşa 0-0 Fenerbahçe | 16. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_kas_fb_16h_18ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515875" tvg-logo="https://media03.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",14.12.2026 | Gaziantep FK 1-3 Beşiktaş | 15. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_gazi_bjk_15h_14ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515874" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515874.jpg" group-title="🟩◆ GOLLER ⭕",13.12.2026 | Fenerbahçe 3-1 Trabzonspor | 15. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_fb_ts_15h_v2_13ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515871" tvg-logo="https://media02.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",13.12.2026 | Çaykur Rizespor 2-0 İstanbul Başakşehir | 15. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_rize_bas_15h_13ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515876" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515876.jpg" group-title="🟩◆ GOLLER ⭕",13.12.2026 | Göztepe 3-1 Tümosan Konyaspor | 15. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_goz_kon_15h_13ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515877" tvg-logo="https://media02.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",13.12.2026 | Kocaelispor 2-1 Gençlerbirliği | 15. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_koca_genc_13ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515873" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",12.12.2026 | Eyüpspor 0-4 Galatasaray | 15. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_eyup_gs_15h_v2_12ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515870" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515870.jpg" group-title="🟩◆ GOLLER ⭕",12.12.2026 | Corendon Alanyaspor 1-2 Samsunspor | 15. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_ala_sam_15h_v2_12ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515872" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515872.jpg" group-title="🟩◆ GOLLER ⭕",12.12.2026 | Erzurumspor FK 0-1 Kasımpaşa | 15. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_erz_kas_12ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515878" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515878.jpg" group-title="🟩◆ GOLLER ⭕",11.12.2026 | Arca Çorum FK 0-4 Amed Sportif Faaliyetler | 15. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_cor_amed_11ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515867" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515867.jpg" group-title="🟩◆ GOLLER ⭕",07.12.2026 | Kasımpaşa 1-1 Göztepe | 14. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_kas_goz_7ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515869" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515869.jpg" group-title="🟩◆ GOLLER ⭕",06.12.2026 | Trabzonspor 3-0 Arca Çorum FK | 14. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_ts_cor_14h_6ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515862" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515862.jpg" group-title="🟩◆ GOLLER ⭕",06.12.2026 | Beşiktaş 6-2 Samsunspor | 14. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_bjk_sam_v2_7ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515865" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515865.jpg" group-title="🟩◆ GOLLER ⭕",06.12.2026 | Gençlerbirliği 0-0 Eyüpspor | 14. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_genc_eyup_14h_6ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515863" tvg-logo="https://media03.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",06.12.2026 | Erzurumspor FK 2-2 Kocaelispor | 14. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_erz_koca_6ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515866" tvg-logo="https://media03.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",05.12.2026 | İstanbul Başakşehir 2-2 Fenerbahçe | 14. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_bas_fb_14h_5ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515861" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",05.12.2026 | Amed Sportif Faaliyetler 1-1 Corendon Alanyaspor | 14. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_amed_ala_14h_5ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515868" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515868.jpg" group-title="🟩◆ GOLLER ⭕",05.12.2026 | Tümosan Konyaspor 2-0 Gaziantep FK | 14. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_kon_gazi_5ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515864" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",04.12.2026 | Galatasaray 3-2 Çaykur Rizespor | 14. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_gs_rize_14h_4ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515853" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515853.jpg" group-title="🟩◆ GOLLER ⭕",30.11.2026 | Beşiktaş 1-1 Galatasaray | 13. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_bjk_gs_30kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515858" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515858.jpg" group-title="🟩◆ GOLLER ⭕",30.11.2026 | Göztepe 0-1 Trabzonspor | 13. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_gozz_ts_13h_30kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515856" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515856.jpg" group-title="🟩◆ GOLLER ⭕",29.11.2026 | Fenerbahçe 3-0 Erzurumspor FK | 13. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_fb_erz_13h_29kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515855" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",29.11.2026 | Eyüpspor 1-5 İstanbul Başakşehir | 13. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_eyup_bas_13h_29kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515860" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515860.jpg" group-title="🟩◆ GOLLER ⭕",29.11.2026 | Arca Çorum FK 0-1 Kocaelispor | 13. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_cor_koca_29kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515857" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515857.jpg" group-title="🟩◆ GOLLER ⭕",28.11.2026 | Gaziantep FK 1-2 Amed Sportif Faaliyetler | 13. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_ant_amed_28kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515859" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515859.jpg" group-title="🟩◆ GOLLER ⭕",28.11.2026 | Samsunspor 3-1 Gençlerbirliği | 13. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_sam_genc_28kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515852" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515852.jpg" group-title="🟩◆ GOLLER ⭕",27.11.2026 | Corendon Alanyaspor 1-2 Tümosan Konyaspor | 13. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_ala_kon_13h_27kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515854" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515854.jpg" group-title="🟩◆ GOLLER ⭕",27.11.2026 | Çaykur Rizespor 3-2 Kasımpaşa | 13. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_riza_kas_13h_27kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515847" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515847.jpg" group-title="🟩◆ GOLLER ⭕",23.11.2026 | İstanbul Başakşehir 4-2 Arca Çorum FK | 12. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_bas_cor_23kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515851" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515851.jpg" group-title="🟩◆ GOLLER ⭕",22.11.2026 | Trabzonspor 1-0 Eyüpspor | 12. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_ts_eyup_22kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515848" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515848.jpg" group-title="🟩◆ GOLLER ⭕",22.11.2026 | Kasımpaşa 2-1 Corendon Alanyaspor | 12. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_kas_ala_12h_22kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515850" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515850.jpg" group-title="🟩◆ GOLLER ⭕",22.11.2026 | Tümosan Konyaspor 2-4 Beşiktaş | 12. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_kon_bjk_22kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515844" tvg-logo="https://media02.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",22.11.2026 | Erzurumspor FK 0-1 Göztepe | 12. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_erz_goz_12h_22kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515849" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",21.11.2026 | Kocaelispor 2-2 Fenerbahçe | 12. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_koca_fb_21kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515843" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515843.jpg" group-title="🟩◆ GOLLER ⭕",21.11.2026 | Amed Sportif Faaliyetler 0-2 Çaykur Rizespor | 12. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_amed_rize_21kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515845" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515845.png" group-title="🟩◆ GOLLER ⭕",21.11.2026 | Galatasaray 2-1 Samsunspor | 12. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_gs_sam_21kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515846" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515846.jpg" group-title="🟩◆ GOLLER ⭕",21.11.2026 | Gençlerbirliği 1-0 Gaziantep FK | 12. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_genc_gazi_12h_21kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515835" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515835.jpg" group-title="🟩◆ GOLLER ⭕",08.11.2026 | Beşiktaş 3-0 Gençlerbirliği | 11. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_11_bjk_genc_8kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515834" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515834.png" group-title="🟩◆ GOLLER ⭕",08.11.2026 | Corendon Alanyaspor 0-2 Trabzonspor | 11. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_11_ala_ts_11h_8kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515842" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515842.jpg" group-title="🟩◆ GOLLER ⭕",08.11.2026 | Arca Çorum FK 0-5 Fenerbahçe | 11. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_11_cor_fb_8kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515836" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515836.jpg" group-title="🟩◆ GOLLER ⭕",08.11.2026 | Çaykur Rizespor 2-1 Erzurumspor FK | 11. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_11_rize_erz_8kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515838" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515838.jpg" group-title="🟩◆ GOLLER ⭕",07.11.2026 | Galatasaray 4-3 Amed Sportif Faaliyetler | 11. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_11_gs_amed_11h_7kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515840" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515840.jpg" group-title="🟩◆ GOLLER ⭕",07.11.2026 | Göztepe 1-2 İstanbul Başakşehir | 11. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_11_goz_bas_11h_7kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515841" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515841.jpg" group-title="🟩◆ GOLLER ⭕",07.11.2026 | Samsunspor 1-0 Tümosan Konyaspor | 11. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_11_sam_kon_11h_7kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515837" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515837.jpg" group-title="🟩◆ GOLLER ⭕",07.11.2026 | Eyüpspor 0-2 Kocaelispor | 11. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_11_eyup_koca_7kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515839" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515839.jpg" group-title="🟩◆ GOLLER ⭕",06.11.2026 | Gaziantep FK 0-2 Kasımpaşa | 11. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_11_gazi_kas_6kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515828" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515828.jpg" group-title="🟩◆ GOLLER ⭕",02.11.2026 | Gençlerbirliği 5-0 Corendon Alanyaspor | 10. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_10_genc_ala_2kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515830" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515830.jpg" group-title="🟩◆ GOLLER ⭕",01.11.2026 | Kasımpaşa 2-2 Beşiktaş | 10. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_10_kas_bjk_1kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515829" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515829.jpg" group-title="🟩◆ GOLLER ⭕",01.11.2026 | İstanbul Başakşehir 5-2 Samsunspor | 10. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_10_bas_sam_1kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515833" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515833.jpg" group-title="🟩◆ GOLLER ⭕",01.11.2026 | Trabzonspor 2-0 Gaziantep FK | 10. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_10_ts_gazi_1kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515825" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515825.jpg" group-title="🟩◆ GOLLER ⭕",01.11.2026 | Amed Sportif Faaliyetler 5-1 Eyüpspor | 10. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_10_amed_eyup_1kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515827" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515827.jpg" group-title="🟩◆ GOLLER ⭕",31.10.2026 | Fenerbahçe 1-2 Göztepe | 10. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_10_fb_goz_10h_31ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515831" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515831.jpg" group-title="🟩◆ GOLLER ⭕",31.10.2026 | Kocaelispor 0-0 Çaykur Rizespor | 10. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_10_koca_rize_10h_31ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515826" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515826.jpg" group-title="🟩◆ GOLLER ⭕",31.10.2026 | Erzurumspor FK 1-3 Arca Çorum FK | 10. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_10_erz_cor_31ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515832" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515832.jpg" group-title="🟩◆ GOLLER ⭕",30.10.2026 | Tümosan Konyaspor 0-4 Galatasaray | 10. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_10_kon_gs_30ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515820" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515820.jpg" group-title="🟩◆ GOLLER ⭕",26.10.2026 | Galatasaray 2-1 Fenerbahçe | 9. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_9_gs_fb_27ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515814" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515814.jpg" group-title="🟩◆ GOLLER ⭕",26.10.2026 | Beşiktaş 2-0 İstanbul Başakşehir | 9. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_9_bjk_bas_9h_26ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515816" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",26.10.2026 | Çaykur Rizespor 3-4 Trabzonspor | 9. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_9_rizee_ts_26ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515822" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515822.jpg" group-title="🟩◆ GOLLER ⭕",25.10.2026 | Göztepe 2-0 Arca Çorum FK | 9. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_9_goz_corum_25ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515823" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515823.jpg" group-title="🟩◆ GOLLER ⭕",25.10.2026 | Tümosan Konyaspor 2-0 Gençlerbirliği | 9. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_9_kon_genc_25ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515824" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515824.jpg" group-title="🟩◆ GOLLER ⭕",24.10.2026 | Samsunspor 1-2 Amed Sportif Faaliyetler | 9. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_9_sam_amed_24ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515821" tvg-logo="https://media03.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",24.10.2026 | Gaziantep FK 1-3 Erzurumspor FK | 9. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_9_ant_erz_24ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515818" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515818.jpg" group-title="🟩◆ GOLLER ⭕",24.10.2026 | Eyüpspor 0-1 Kasımpaşa | 9. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_9_eyup_kas_9h_24ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515813" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515813.jpg" group-title="🟩◆ GOLLER ⭕",23.10.2026 | Corendon Alanyaspor 1-2 Kocaelispor | 9. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_9_ala_koca_9h_23ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515811" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515811.jpg" group-title="🟩◆ GOLLER ⭕",19.10.2026 | Trabzonspor 2-0 Beşiktaş | 8. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_8_ts_bjk_19ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515808" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515808.jpg" group-title="🟩◆ GOLLER ⭕",18.10.2026 | İstanbul Başakşehir 2-1 Gaziantep FK | 8. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_8_bas_gazi_8h_18ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515810" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515810.jpg" group-title="🟩◆ GOLLER ⭕",18.10.2026 | Kocaelispor 1-2 Göztepe | 8. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_8_koca_goz_8h_18ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515809" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515809.jpg" group-title="🟩◆ GOLLER ⭕",18.10.2026 | Kasımpaşa 4-1 Samsunspor | 8. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_8_kas_sam_18ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515806" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515806.jpg" group-title="🟩◆ GOLLER ⭕",17.10.2026 | Fenerbahçe 3-0 Corendon Alanyaspor | 8. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_8_fb_ala_17ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515804" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515804.jpg" group-title="🟩◆ GOLLER ⭕",17.10.2026 | Amed Sportif Faaliyetler 1-0 Tümosan Konyaspor | 8. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_8_amed_kon_17ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515807" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515807.jpg" group-title="🟩◆ GOLLER ⭕",17.10.2026 | Gençlerbirliği 0-1 Galatasaray | 8. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_8_genc_gs_17ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515805" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515805.jpg" group-title="🟩◆ GOLLER ⭕",17.10.2026 | Erzurumspor FK 2-0 Eyüpspor | 8. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_8_erz_eyup_17ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515812" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515812.jpg" group-title="🟩◆ GOLLER ⭕",16.10.2026 | Arca Çorum FK 2-1 Çaykur Rizespor | 8. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_8_cor_rize_8h_16ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515797" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515797.jpg" group-title="🟩◆ GOLLER ⭕",12.10.2026 | Eyüpspor 0-4 Göztepe | 7. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_7_eyup_goz_12ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515794" tvg-logo="https://media03.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",11.10.2026 | Beşiktaş 2-1 Kocaelispor | 7. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_7_bjk_koca_11ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515800" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515800.jpg" group-title="🟩◆ GOLLER ⭕",11.10.2026 | Gaziantep FK 0-3 Arca Çorum FK | 7. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_7_gazi_cor_7h_11ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515802" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515802.jpg" group-title="🟩◆ GOLLER ⭕",11.10.2026 | Tümosan Konyaspor 0-0 İstanbul Başakşehir | 7. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_7_kon_bas_7h_11ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515795" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515795.jpg" group-title="🟩◆ GOLLER ⭕",10.10.2026 | Çaykur Rizespor 0-3 Fenerbahçe | 7. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_7_rize_fb_7h_10ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515792" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515792.jpg" group-title="🟩◆ GOLLER ⭕",10.10.2026 | Corendon Alanyaspor 0-0 Erzurumspor FK | 7. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_7_ala_erz_10ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515803" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515803.jpg" group-title="🟩◆ GOLLER ⭕",10.10.2026 | Samsunspor 0-3 Trabzonspor | 7. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_7_sam_ts_10ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515801" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515801.jpg" group-title="🟩◆ GOLLER ⭕",10.10.2026 | Gençlerbirliği 2-2 Amed Sportif Faaliyetler | 7. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_7_genc_amed2_7h_ip&secure=1
+#EXTINF:-1 tvg-id="1515799" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515799.jpg" group-title="🟩◆ GOLLER ⭕",09.10.2026 | Galatasaray 3-1 Kasımpaşa | 7. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_7_gs_kas_7h_9ekim_ip&secure=1
+#EXTINF:-1 tvg-id="1515778" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515778.jpg" group-title="🟩◆ GOLLER ⭕",20.09.2026 | Amed Sportif Faaliyetler 3-2 Beşiktaş | 6. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_6_amed_bjk_20eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515781" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515781.jpg" group-title="🟩◆ GOLLER ⭕",20.09.2026 | Göztepe 2-2 Çaykur Rizespor | 6. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_6_goz_rize_20eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515779" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515779.jpg" group-title="🟩◆ GOLLER ⭕",20.09.2026 | Erzurumspor FK 1-0 Samsunspor | 6. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_6_erz_sam_6h_20eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515780" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515780.jpg" group-title="🟩◆ GOLLER ⭕",20.09.2026 | Fenerbahçe 8-0 Eyüpspor | 6. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_6_fb_eyup_20eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515783" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515783.jpg" group-title="🟩◆ GOLLER ⭕",19.09.2026 | İstanbul Başakşehir 4-0 Gençlerbirliği | 6. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_6_bas_genc_19eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515788" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515788.jpeg" group-title="🟩◆ GOLLER ⭕",19.09.2026 | Trabzonspor 4-0 Galatasaray | 6. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_6_ts_gs_6h_19eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515787" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515787.jpg" group-title="🟩◆ GOLLER ⭕",19.09.2026 | Kocaelispor 2-0 Gaziantep FK | 6. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_6_koca_gazi_6h_19eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515790" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515790.jpg" group-title="🟩◆ GOLLER ⭕",19.09.2026 | Arca Çorum FK 1-2 Corendon Alanyaspor | 6. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_6_cor_ala_6h_19eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515785" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515785.jpg" group-title="🟩◆ GOLLER ⭕",18.09.2026 | Kasımpaşa 0-0 Tümosan Konyaspor | 6. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_6_kas_kon_18eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515774" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515774.jpg" group-title="🟩◆ GOLLER ⭕",14.09.2026 | Gaziantep FK 0-0 Fenerbahçe | 5. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_5_antep_fb_5h_14eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515766" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515766.jpg" group-title="🟩◆ GOLLER ⭕",13.09.2026 | Amed Sportif Faaliyetler 5-0 İstanbul Başakşehir | 5. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_5_amed_bas_5h_13eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515772" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515772.jpg" group-title="🟩◆ GOLLER ⭕",13.09.2026 | Galatasaray 1-0 Kocaelispor | 5. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_5_gs_koca_5h_13eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515775" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515775.jpg" group-title="🟩◆ GOLLER ⭕",13.09.2026 | Gençlerbirliği 1-2 Kasımpaşa | 5. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_5_genc_kas_13eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515764" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515764.jpg" group-title="🟩◆ GOLLER ⭕",12.09.2026 | Corendon Alanyaspor 2-2 Göztepe | 5. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_5_ala_goz_5h_12eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515776" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515776.jpg" group-title="🟩◆ GOLLER ⭕",12.09.2026 | Tümosan Konyaspor 1-0 Trabzonspor | 5. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_5_kon_ts_5h_12eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515770" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515770.jpg" group-title="🟩◆ GOLLER ⭕",12.09.2026 | Eyüpspor 0-2 Çaykur Rizespor | 5. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_5_eyup_rize_5h_12eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515777" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515777.jpg" group-title="🟩◆ GOLLER ⭕",12.09.2026 | Samsunspor 1-5 Arca Çorum FK | 5. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_5_sam_cor_5h_12eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515768" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515768.jpg" group-title="🟩◆ GOLLER ⭕",11.09.2026 | Beşiktaş 3-0 Erzurumspor FK | 5. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_5_bjk_erz_5h_11eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515750" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515750.jpeg" group-title="🟩◆ GOLLER ⭕",07.09.2026 | Çaykur Rizespor 0-1 Corendon Alanyaspor | 4. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_4_rize_ala_7eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515755" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515755.jpg" group-title="🟩◆ GOLLER ⭕",07.09.2026 | Göztepe 2-4 Gaziantep FK | 4. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_4_goz_ant_7eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515758" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515758.jpg" group-title="🟩◆ GOLLER ⭕",06.09.2026 | Kocaelispor 1-0 Samsunspor | 4. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_4_koca_sam_6eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515760" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515760.jpg" group-title="🟩◆ GOLLER ⭕",06.09.2026 | Trabzonspor 5-0 Gençlerbirliği | 4. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_4_ts_genc_6eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515757" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515757.jpg" group-title="🟩◆ GOLLER ⭕",06.09.2026 | Kasımpaşa 2-2 Amed Sportif Faaliyetler | 4. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_4_ppasa_amed_6eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515762" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515762.jpg" group-title="🟩◆ GOLLER ⭕",06.09.2026 | Arca Çorum FK 3-0 Eyüpspor | 4. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_4_cor_eyup_6eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515754" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515754.jpg" group-title="🟩◆ GOLLER ⭕",05.09.2026 | Fenerbahçe 1-2 Beşiktaş | 4. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_4_fb_bjk_4h_5eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515752" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515752.jpg" group-title="🟩◆ GOLLER ⭕",05.09.2026 | Erzurumspor FK 1-0 Tümosan Konyaspor | 4. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_4_erz_kon_4h_5eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515756" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515756.jpg" group-title="🟩◆ GOLLER ⭕",04.09.2026 | İstanbul Başakşehir 2-3 Galatasaray | 4. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_4_bas_gs_4h_4eyl_ip&secure=1
+#EXTINF:-1 tvg-id="1515737" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515737.jpg" group-title="🟩◆ GOLLER ⭕",31.08.2026 | Amed Sportif Faaliyetler 2-1 Trabzonspor | 3. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_3_amed_ts_31agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515738" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515738.jpg" group-title="🟩◆ GOLLER ⭕",31.08.2026 | Beşiktaş 6-2 Arca Çorum FK | 3. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_3_bjk_cor_31agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515745" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515745.jpg" group-title="🟩◆ GOLLER ⭕",30.08.2026 | İstanbul Başakşehir 1-1 Kasımpaşa | 3. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_3_bas_kas_30agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515748" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515748.jpg" group-title="🟩◆ GOLLER ⭕",30.08.2026 | Samsunspor 0-2 Fenerbahçe | 3. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_3_sam_fb_30agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515740" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515740.jpg" group-title="🟩◆ GOLLER ⭕",30.08.2026 | Eyüpspor 2-1 Corendon Alanyaspor | 3. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_3_eyup_ala_30agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515741" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515741.jpg" group-title="🟩◆ GOLLER ⭕",29.08.2026 | Galatasaray 3-2 Göztepe | 3. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_3_gs_goz_3h_29h_ip&secure=1
+#EXTINF:-1 tvg-id="1515742" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515742.jpg" group-title="🟩◆ GOLLER ⭕",29.08.2026 | Gaziantep FK 1-2 Çaykur Rizespor | 3. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_3_antep_rize_4h_29agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515746" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515746.png" group-title="🟩◆ GOLLER ⭕",29.08.2026 | Tümosan Konyaspor 1-2 Kocaelispor | 3. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_3_kon_koca_29agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515743" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515743.jpg" group-title="🟩◆ GOLLER ⭕",28.08.2026 | Gençlerbirliği 1-1 Erzurumspor FK | 3. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_3_genc_erz_28agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515733" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515733.jpg" group-title="🟩◆ GOLLER ⭕",24.08.2026 | Kocaelispor 2-0 Amed Sportif Faaliyetler | 2. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_2_koca_amed_2h_24agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515722" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515722.jpg" group-title="🟩◆ GOLLER ⭕",23.08.2026 | Corendon Alanyaspor 1-0 Beşiktaş | 2. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_2_ala_bjk_23agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515731" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515731.jpg" group-title="🟩◆ GOLLER ⭕",23.08.2026 | Göztepe 0-1 Gençlerbirliği | 2. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_2_goz_genc_2h_23agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515728" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515728.jpg" group-title="🟩◆ GOLLER ⭕",23.08.2026 | Eyüpspor 0-1 Gaziantep FK | 2. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_2_eyup_gazi_2h_23agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515734" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515734.jpg" group-title="🟩◆ GOLLER ⭕",23.08.2026 | Trabzonspor 2-1 İstanbul Başakşehir | 2. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_2_ts_bas_2h_23agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515730" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515730.jpg" group-title="🟩◆ GOLLER ⭕",22.08.2026 | Fenerbahçe 4-2 Tümosan Konyaspor | 2. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_2_fb_kon_22agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515724" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515724.jpg" group-title="🟩◆ GOLLER ⭕",22.08.2026 | Çaykur Rizespor 0-2 Samsunspor | 2. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_2_rizee_sam_22agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515735" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515735.jpg" group-title="🟩◆ GOLLER ⭕",22.08.2026 | Arca Çorum FK 0-1 Kasımpaşa | 2. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_2_corun_kas_22agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515726" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515726.jpg" group-title="🟩◆ GOLLER ⭕",21.08.2026 | Erzurumspor FK 0-4 Galatasaray | 2. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_2_erz_gs_2h_21agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515721" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515721.jpg" group-title="🟩◆ GOLLER ⭕",17.08.2026 | Samsunspor 3-3 Göztepe | 1. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_1_sam_goz_1h_17agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515709" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515709.jpg" group-title="🟩◆ GOLLER ⭕",16.08.2026 | Amed Sportif Faaliyetler 3-0 Erzurumspor FK | 1. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_1_amed_erzurum_1h_15agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515711" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515711.jpg" group-title="🟩◆ GOLLER ⭕",16.08.2026 | Beşiktaş 1-0 Eyüpspor | 1. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_1_bjk_eyup_1h_15agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515718" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515718.jpg" group-title="🟩◆ GOLLER ⭕",16.08.2026 | İstanbul Başakşehir 2-0 Kocaelispor | 1. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_1_bas_koca_1h_16agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515714" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515714.jpg" group-title="🟩◆ GOLLER ⭕",15.08.2026 | Gaziantep FK 1-1 Corendon Alanyaspor | 1. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_1_ant_ala_1h_ip&secure=1
+#EXTINF:-1 tvg-id="1515716" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515716.jpg" group-title="🟩◆ GOLLER ⭕",15.08.2026 | Gençlerbirliği 2-1 Fenerbahçe | 1. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_1_genc_fb_1h_15agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515719" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515719.jpg" group-title="🟩◆ GOLLER ⭕",15.08.2026 | Kasımpaşa 1-1 Trabzonspor | 1. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_1_kas_ts_1h_15agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515720" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515720.jpg" group-title="🟩◆ GOLLER ⭕",15.08.2026 | Tümosan Konyaspor 0-1 Çaykur Rizespor | 1. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_1_kon_rize_1h_15agu_ip&secure=1
+#EXTINF:-1 tvg-id="1515712" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515712.jpg" group-title="🟩◆ GOLLER ⭕",14.08.2026 | Galatasaray 2-2 Arca Çorum FK | 1. Hafta
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_1_gs_cor_15agu_v3_ip&secure=1
 #EXTINF:-1 tvg-name="kontv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfmx0YJL0grB-TZc5hu0LNaF_qszzKZzhscDqVUk7lOw&s" group-title="🟧◆  YEREL 🏘️",▶️ AKSARAY BELEDİYE
 https://mirti68.alwaysdata.net/yt/stream.php?c=aksaraybelediye
 #EXTINF:-1 tvg-id="tv.5" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8u0gXMTyl4nUy6IN601XY1neTzCHPnMButtVFOqQw1Q&s=10" group-title="🟧◆  YEREL 🏘️",▶️ KANAL 68
@@ -1215,6 +1738,48 @@ http://xbyte.lxi.be/vavo.php?ID=2502606333
 http://xbyte.lxi.be/vavo.php?ID=2186389950
 #EXTINF:-1 group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",TIVIBUSPOR SPOR HD (1)
 http://xbyte.lxi.be/vavo.php?ID=3653515858
+#EXTINF:-1 tvg-id="tivibuspor2" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tivibu Spor 2
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivets2.m3u8
+#EXTINF:-1 tvg-id="tivibuspor3" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tivibu Spor 3
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivets3.m3u8
+#EXTINF:-1 tvg-id="tivibuspor4" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tivibu Spor 4
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivets4.m3u8
+#EXTINF:-1 tvg-id="tabiispor" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabii Spor
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabi Spor 1
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabi Spor 2
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb2.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabi Spor 3
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb3.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabi Spor 4
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb4.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabi Spor 5
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb5.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabi Spor 6
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb6.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabi Spor 7
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb7.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabi Spor 8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb8.m3u8
+#EXTINF:-1 tvg-id="S Sport" tvg-name="S Sport" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-tr.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT Ⓐ
+https://ds.sms23tsg2e06105.help//ss/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/s-sport-2-tr.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT 2Ⓐ
+https://ds.sms23tsg2e06105.help//ss2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/a-spor-tr.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",A SPORⒶ
+https://ds.sms23tsg2e06105.help//aspor/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="⬛◆  SİNEMA  🎬",Filmbox
 http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/66460
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/rexQsjRsc5VyhC7DivsOGxuFpbC1lHp6PRvgIYlLC6KYAIxOvTpgO1ZRILx9PDQfY23qvZYMEQ" group-title="⬛◆  SİNEMA  🎬",ERSOY FiLM
