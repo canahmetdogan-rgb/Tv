@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+<channel id="yedinumara.youtube"><display-name>Yedi Numara YouTube</display-name></channel>
+<programme start="20261221140841 +0000" stop="20991231235959 +0000" channel="yedinumara.youtube"><title>Yedi Numara Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="emretkomutanim.youtube"><display-name>Emret Komutanım YouTube</display-name></channel>
+<programme start="20261221140841 +0000" stop="20991231235959 +0000" channel="emretkomutanim.youtube"><title>Emret Komutanım Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="seksenler.youtube"><display-name>Seksenler YouTube</display-name></channel>
+<programme start="20261221140841 +0000" stop="20991231235959 +0000" channel="seksenler.youtube"><title>Seksenler Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="entitygonuldagicanonicalnamegonuldagi.youtube"><display-name>【entity-Gönül Dağı¦canonical_name=Gönül Dağı】 YouTube</display-name></channel>
+<programme start="20261221140841 +0000" stop="20991231235959 +0000" channel="entitygonuldagicanonicalnamegonuldagi.youtube"><title>【entity-Gönül Dağı¦canonical_name=Gönül Dağı】 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="avrupayakasi.youtube"><display-name>Avrupa Yakası YouTube</display-name></channel>
+<programme start="20261221140841 +0000" stop="20991231235959 +0000" channel="avrupayakasi.youtube"><title>Avrupa Yakası Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="kurtlarvadisi.youtube"><display-name>Kurtlar Vadisi YouTube</display-name></channel>
+<programme start="20261221140841 +0000" stop="20991231235959 +0000" channel="kurtlarvadisi.youtube"><title>Kurtlar Vadisi Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="eskiyadunyayahukumdarolmaz.youtube"><display-name>Eşkıya Dünyaya Hükümdar Olmaz YouTube</display-name></channel>
+<programme start="20261221140841 +0000" stop="20991231235959 +0000" channel="eskiyadunyayahukumdarolmaz.youtube"><title>Eşkıya Dünyaya Hükümdar Olmaz Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="gecesozlerimuzik.youtube"><display-name>Gece Sözleri Müzik YouTube</display-name></channel>
+<programme start="20261221140841 +0000" stop="20991231235959 +0000" channel="gecesozlerimuzik.youtube"><title>Gece Sözleri Müzik Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+</tv>
