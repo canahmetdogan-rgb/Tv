@@ -1568,49 +1568,49 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/tracks-v1a1/mono.ts.
 #EXTINF:-1 tvg-name="beIN 9 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",beIN HD - beIN 9 HD 1⭕
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV 4K 2⭕
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_4k_hdr/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV 1 2⭕
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
-http://edge01.cdn.omxx.net:80/live/ku/ku/unit/falcone_1/index.m3u8
-http://edge01.cdn.omxx.net:80/live/ku/ku/unit/sima_sport/index.m3u8
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_1_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+http://edge02.cdn.omxx.net/live/ku/ku/unit/falcone_1/index.m3u8
+http://edge02.cdn.omxx.net/live/ku/ku/unit/sima_sport/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV 2 2⭕
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
-http://edge01.cdn.omxx.net:80/live/ku/ku/unit/falcone_2/index.m3u8
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_2_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+http://edge02.cdn.omxx.net/live/ku/ku/unit/falcone_2/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV 3 2⭕
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_3_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV 4 2⭕
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_4_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV 5 2⭕
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_5_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV 6 2⭕
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_6_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV 7 2⭕
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_7_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV 8 2⭕
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_8_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV 9 2⭕
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_9_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV  XTRA 1 2⭕
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV XTRA 2 2⭕
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV XTRA 3 2⭕
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV XTRA 4 2⭕
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV XTRA 5 2⭕
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV XTRA 6 2⭕
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",BEIN SPORT |NM| - |NM| | BEIN SPORT 1 3⭕
 http://pro.netmos.ovh:7355/live/31599265557939220/U09ZEDdu@6X!PeD/273341.ts
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",BEIN SPORT |NM| - |NM| | BEIN SPORT 2 3⭕
