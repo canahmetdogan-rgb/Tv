@@ -6,7 +6,6 @@ Annesinin Kuzusu-Dram (2023) -> https://raw.githubusercontent.com/GitLatte/patr0
 Margaret. (?) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 The Magnificent Seven (?) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Will (?) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
-Öğrenci Ofisi (2019) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Me & Tuscany (2026) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 In the Grey (2026) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 The Devil Wears Prada 2 (2026) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
@@ -20,6 +19,7 @@ Dracula: A Love Tale (2025) -> https://raw.githubusercontent.com/GitLatte/patr0n
 The Smashing Machine (2025) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 In the Hand of Dante (2025) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Kısa Ziyaret Uzun Hikaye (2025) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
+Rebuilding (2025) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Кракен (2025) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Marty Supreme (2025) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 I Swear (2025) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
@@ -29,6 +29,7 @@ I Swear (2025) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/s
 器子 (2025) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Красный шелк (2025) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Manevi Değer (2025) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
+Suç Takımı 2: Pantera (2025) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Nuremberg (2025) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Materialists (2025) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Kızıl Sonja (2025) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
@@ -49,6 +50,7 @@ Kuşatma (?) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/sit
 Mortal Kombat (?) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Sessiz Gece (?) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 X (?) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
+Öğrenci Ofisi (2019) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Anna (?) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Ava (?) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Baba (?) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
@@ -8536,7 +8538,6 @@ John Rambo (2008) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/
 Rambo: Son Kan (2019) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Kuralsızlar (2022) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Jack Reacher: Asla Geri Dönme (2016) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
-Suç Takımı 2: Pantera (2025) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Benim Yolum (?) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Kiminle Evlendim (2010) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Suikast Treni (2022) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
@@ -24803,6 +24804,7 @@ Dangal-Dram-Aile-Komedi (2016) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgp
 🌟8.7)Matrix :The Matrix(Aksiyon-Bilim-Kurgu (1999) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 🌟9.2)Baba :The Godfather(Suç-Dram (1972) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 🌟8.9)Yüzüklerin Efendisi: Yüzük Kardeşliği:The Lord of the Rings: The Fellowship of the Ring (2001) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+Soguk Cüzdan (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 İncir Reçeli (?) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Eyyvah Eyvah 2 (?) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Fetih 1453 (?) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
@@ -28582,7 +28584,13 @@ Alien Sniperess (?) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/powe
 02:22 (?) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 1... Frankie Go Boom (?) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 10 Things I Hate About You (?) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+Hold the Fort (2025) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+The Three Musketeers: Milady (2023) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Rebuilding (2025) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+Teslimiyet (2025) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+On Swift Horses (2024) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+Prahaar: The Untold Story of Ujjwal Nikam (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+Ebenezer (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Den of Thieves: Pantera (2025) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Mikaela (2025) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Best Pancakes in the County (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
