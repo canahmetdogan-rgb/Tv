@@ -4,7 +4,8 @@ import subprocess, re, json, os, sys
 from datetime import datetime, timezone
 
 GIRIS="streams.txt"; HEDEF="68.m3u"; CIKTI="dizi_canli.m3u"; EPG="dizi_canli_epg.xml"
-GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹ RADYO | YOUTUBE 📻"}
+GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹️  RADYO | MUZİK 📻"}
+ANAHTAR={"DIZI":"DIZI | YOUTUBE", "RADYO":"RADYO | MUZIK"}
 CLIENTLAR=["tv","ios","web_safari","android_vr","mweb","web"]
 
 if os.path.exists("cookies.txt"):
@@ -16,11 +17,22 @@ def temiz_id(ad):
     ad=ad.lower().replace("ı","i").replace("ş","s").replace("ğ","g").replace("ü","u").replace("ö","o").replace("ç","c")
     return re.sub(r'[^a-z0-9]+','',ad)+".youtube"
 
+def norm(s):
+    s=s.upper().replace("İ","I").replace("ı","I").replace("Ş","S").replace("Ğ","G").replace("Ü","U").replace("Ö","O").replace("Ç","C")
+    return re.sub(r'\s+',' ',s)
+
+def grup_tipi(icerik):
+    n=norm(icerik)
+    for t,a in ANAHTAR.items():
+        if a in n:
+            return t
+    return None
+
 def yt(url, ekstra=[]):
     son_hata=""
     for client in CLIENTLAR:
         cmd=["yt-dlp","-J","--no-warnings","--cookies","cookies.txt",
-             "--remote-components","ejs:github",
+             "--remote-components","ejs:【entity-github¦canonical_name=github】",
              "--extractor-args",f"youtube:player_client={client}"]+ekstra+[url]
         try:
             r=subprocess.run(cmd,capture_output=True,text=True,timeout=120)
@@ -28,7 +40,6 @@ def yt(url, ekstra=[]):
                 print(f"  client={client} OK")
                 return json.loads(r.stdout)
             son_hata=r.stderr.strip()
-            # Bot degilse baska client denemenin anlami yok
             if "Sign in to confirm" not in son_hata and "bot" not in son_hata.lower():
                 break
             print(f"  client={client} bot yedi, digeri deneniyor")
@@ -98,11 +109,19 @@ for satir in open(GIRIS,encoding="utf-8"):
     print(f"[{ad}] {'OK '+str(len(gelen)) if gelen else 'OLMADI'}")
     kanallar+=gelen
 
+if not kanallar:
+    print("0 kanal bulundu, eski liste korundu, yazilmadi")
+    sys.exit(0)
+
 yeni_gruplar={"DIZI":[],"RADYO":[]}
 for ad,logo,link,tip in kanallar:
     yeni_gruplar[tip].append(f'#EXTINF:-1 tvg-id="{temiz_id(ad)}" tvg-name="{ad} YouTube" tvg-logo="{logo}" group-title="{GRUPLAR[tip]}",{ad} YouTube ⭕\n{link}\n')
 
-# 68.m3u oku, eski gruplari sakla
+with open(CIKTI,"w",encoding="utf-8") as out:
+    out.write("#EXTM3U\n")
+    out.writelines(yeni_gruplar["DIZI"])
+    out.writelines(yeni_gruplar["RADYO"])
+
 baslik="#EXTM3U\n"
 bloklar=[]
 if os.path.exists(HEDEF):
@@ -116,55 +135,34 @@ if os.path.exists(HEDEF):
             blok.append(satir)
     if blok: bloklar.append(blok)
 
-eski_gruplar={"DIZI":[],"RADYO":[]}
+# Mevcut kanallari koru, sadece bizim onceki .youtube kanallarimizi at
+cikti=[]  # her eleman bir kanal blogu (metin)
+son_yer={"DIZI":-1,"RADYO":-1}
 for b in bloklar:
     icerik="".join(b)
-    for t,g in GRUPLAR.items():
-        if g in icerik:
-            eski_gruplar[t].append(icerik)
-            break
-
-# Hicbiri bulunamadiysa hicbir dosyaya dokunma
-if not kanallar:
-    print("0 kanal bulundu, eski liste korundu, yazilmadi")
-    sys.exit(0)
-
-# Bir grup bos kaldiysa o grubun eskisini koru
-for tip in GRUPLAR:
-    if not yeni_gruplar[tip] and eski_gruplar[tip]:
-        print(f"{GRUPLAR[tip]}: yeni yok, eski {len(eski_gruplar[tip])} kanal korundu")
-        yeni_gruplar[tip]=eski_gruplar[tip]
-
-with open(CIKTI,"w",encoding="utf-8") as out:
-    out.write("#EXTM3U\n")
-    out.writelines(yeni_gruplar["DIZI"])
-    out.writelines(yeni_gruplar["RADYO"])
-
-cikti=[]
-yerlestirildi={"DIZI":False,"RADYO":False}
-for b in bloklar:
-    icerik="".join(b)
-    tip=None
-    for t,g in GRUPLAR.items():
-        if g in icerik:
-            tip=t; break
-    if tip:
-        if not yerlestirildi[tip]:
-            cikti.extend(yeni_gruplar[tip])
-            yerlestirildi[tip]=True
-            print(f"{GRUPLAR[tip]} grubunun yerine yazildi: {len(yeni_gruplar[tip])} kanal")
+    if '.youtube"' in icerik:
         continue
-    cikti.extend(b)
+    tip=grup_tipi(icerik)
+    cikti.append(icerik)
+    if tip:
+        son_yer[tip]=len(cikti)-1
 
-eksikler=[]
-for tip in ("DIZI","RADYO"):
-    if not yerlestirildi[tip] and yeni_gruplar[tip]:
-        print(f"{GRUPLAR[tip]} grubu yoktu, en uste acildi")
-        eksikler.extend(yeni_gruplar[tip])
+print(f"Grup bulundu: DIZI={'var' if son_yer['DIZI']>=0 else 'yok'} RADYO={'var' if son_yer['RADYO']>=0 else 'yok'}")
+
+# Sondan basa ekle ki yerler kaymasin
+for tip in sorted(("DIZI","RADYO"), key=lambda t: son_yer[t], reverse=True):
+    if not yeni_gruplar[tip]:
+        continue
+    if son_yer[tip]>=0:
+        yer=son_yer[tip]+1
+        print(f"{GRUPLAR[tip]} grubunun icine, en alta yazildi: {len(yeni_gruplar[tip])} kanal")
+    else:
+        yer=len(cikti)
+        print(f"{GRUPLAR[tip]} grubu yoktu, dosyanin en altina yazildi: {len(yeni_gruplar[tip])} kanal")
+    cikti[yer:yer]=yeni_gruplar[tip]
 
 with open(HEDEF,"w",encoding="utf-8") as out:
     out.write(baslik)
-    out.writelines(eksikler)
     out.writelines(cikti)
 
 bas=datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S +0000")
