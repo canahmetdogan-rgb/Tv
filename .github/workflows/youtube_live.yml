@@ -61,17 +61,28 @@ jobs:
       - name: Playlist uret
         run: python generate.py
 
+      - name: WARP kapat
+        if: always()
+        continue-on-error: true
+        run: |
+          sudo wg-quick down /etc/wireguard/wgcf.conf || true
+          curl -s --max-time 10 https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|warp=" || true
+
       - name: Commit at
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add dizi_canli.m3u dizi_canli_epg.xml
+          git add 68.m3u dizi_canli.m3u dizi_canli_epg.xml
           if git diff --cached --quiet; then
             echo "Degisiklik yok"
             exit 0
           fi
           git commit -m "Dizi Canli guncelle - $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git push
+          for i in 1 2 3; do
+            git push && break
+            echo "Push olmadi, 10 saniye sonra tekrar $i"
+            sleep 10
+          done
 
       - name: Temizlik
         if: always()
