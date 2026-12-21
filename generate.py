@@ -83,19 +83,21 @@ for satir in open(GIRIS,encoding="utf-8"):
     print(f"[{ad}] {'OK '+str(len(gelen)) if gelen else 'OLMADI'}")
     kanallar+=gelen
 
-# Once diziler, sonra radyolar
-kanallar.sort(key=lambda x: 0 if x[3]=="DIZI" else 1)
-
-yeni=[]
+# Gruplara ayir
+yeni_gruplar={"DIZI":[],"RADYO":[]}
 for ad,logo,link,tip in kanallar:
-    yeni.append(f'#EXTINF:-1 tvg-id="{temiz_id(ad)}" tvg-name="{ad} YouTube" tvg-logo="{logo}" group-title="{GRUPLAR[tip]}",{ad} YouTube ⭕\n{link}\n')
+    yeni_gruplar[tip].append(f'#EXTINF:-1 tvg-id="{temiz_id(ad)}" tvg-name="{ad} YouTube" tvg-logo="{logo}" group-title="{GRUPLAR[tip]}",{ad} YouTube ⭕\n{link}\n')
 
 with open(CIKTI,"w",encoding="utf-8") as out:
-    out.write("#EXTM3U\n"); out.writelines(yeni)
+    out.write("#EXTM3U\n")
+    out.writelines(yeni_gruplar["DIZI"])
+    out.writelines(yeni_gruplar["RADYO"])
 
-baslik="#EXTM3U\n"; kalan=[]
+# 68.m3u: grubun oldugu yere yaz, yerini degistirme
+baslik="#EXTM3U\n"
+bloklar=[]
 if os.path.exists(HEDEF):
-    blok=[]; bloklar=[]
+    blok=[]
     for satir in open(HEDEF,encoding="utf-8",errors="ignore"):
         if satir.startswith("#EXTM3U"):
             baslik=satir if satir.endswith("\n") else satir+"\n"; continue
@@ -104,13 +106,35 @@ if os.path.exists(HEDEF):
         else:
             blok.append(satir)
     if blok: bloklar.append(blok)
-    for b in bloklar:
-        icerik="".join(b)
-        if not any(g in icerik for g in GRUPLAR.values()):
-            kalan.extend(b)
+
+cikti=[]
+yerlestirildi={"DIZI":False,"RADYO":False}
+for b in bloklar:
+    icerik="".join(b)
+    tip=None
+    for t,g in GRUPLAR.items():
+        if g in icerik:
+            tip=t; break
+    if tip:
+        # Eski grubun ilk yerine yenilerini koy, eskileri at
+        if not yerlestirildi[tip]:
+            cikti.extend(yeni_gruplar[tip])
+            yerlestirildi[tip]=True
+            print(f"{GRUPLAR[tip]} grubunun yerine yazildi: {len(yeni_gruplar[tip])} kanal")
+        continue
+    cikti.extend(b)
+
+# Grup dosyada hic yoksa en uste koy
+eksikler=[]
+for tip in ("DIZI","RADYO"):
+    if not yerlestirildi[tip] and yeni_gruplar[tip]:
+        print(f"{GRUPLAR[tip]} grubu yoktu, en uste acildi")
+        eksikler.extend(yeni_gruplar[tip])
 
 with open(HEDEF,"w",encoding="utf-8") as out:
-    out.write(baslik); out.writelines(yeni); out.writelines(kalan)
+    out.write(baslik)
+    out.writelines(eksikler)
+    out.writelines(cikti)
 
 bas=datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S +0000")
 with open(EPG,"w",encoding="utf-8") as e:
