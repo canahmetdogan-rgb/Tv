@@ -6,7 +6,7 @@ import codecs
 import shutil
 
 OUTPUT_FILE = "68.m3u"
-GROUP = "🟨◆  ULUSAL a"
+GROUP = "🟨◆  ULUSAL ⭕"
 
 CHANNELS = {
     "SHOW ⭕": {"page": "https://www.showtv.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/show.png", "keyword": "show tv", "marker": "# MIRTI68_SHOWTV_AUTO"},
