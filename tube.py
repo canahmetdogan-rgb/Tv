@@ -1,8 +1,10 @@
 # -*- coding: utf-8 -*-
 # tube.py -> direk 68.m3u icine aktarir
 # Grup: 🔳◆ DİZİ | YOUTUBE  (dizi + show)
+# Calismayan kanallari almaz
 import re
 import requests
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 HEDEF = "68.m3u"
 GRUP = "🔳◆ DİZİ | YOUTUBE"
@@ -21,6 +23,8 @@ YASAK = {
 }
 YASAK_KELIME = ["haber", "belgesel", "cartoon", "kids", "film"]
 
+HEADERS = {"User-Agent": "Mozilla/5.0"}
+
 def dizi_mi(dosya):
     ad = dosya[:-5].lower() if dosya.lower().endswith(".m3u8") else dosya.lower()
     return ad not in YASAK and not any(k in ad for k in YASAK_KELIME)
@@ -34,8 +38,35 @@ def grup_al(satir):
     m = re.search(r'group-title="([^"]*)"', satir)
     return m.group(1) if m else ""
 
+def calisiyor_mu(url):
+    try:
+        # 1) Dosyanin kendisi aciliyor mu, icinde yayin var mi
+        r = requests.get(url, timeout=15, headers=HEADERS)
+        if r.status_code != 200:
+            return False
+        ic_url = None
+        for satir in r.text.splitlines():
+            satir = satir.strip()
+            if satir.startswith("http"):
+                ic_url = satir
+                break
+        if not ic_url:
+            return False
+
+        # 2) Icindeki asil yayin cevap veriyor mu
+        # HEAD bazi sunucularda 403 veriyor, o yuzden kucuk GET
+        with requests.get(ic_url, timeout=15, headers=HEADERS, stream=True) as s:
+            if s.status_code >= 400:
+                return False
+            for parca in s.iter_content(chunk_size=1024):
+                if parca:
+                    return True
+            return False
+    except Exception:
+        return False
+
 def main():
-    r = requests.get(API, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+    r = requests.get(API, timeout=30, headers=HEADERS)
     r.raise_for_status()
     dosyalar = sorted(
         {x["name"] for x in r.json()
@@ -61,17 +92,41 @@ def main():
         if s.startswith("#EXTINF") and grup_al(s) == GRUP:
             mevcut_isim.add(s.rsplit(",", 1)[-1].strip().upper())
 
-    yeniler = []
+    adaylar = []
     for isim, tvg, url in gelen:
         if url in mevcut_url or isim.upper() in mevcut_isim:
             continue
+        adaylar.append((isim, tvg, url))
+
+    if not adaylar:
+        print(f"tube: yeni yok, gelen={len(gelen)}")
+        return
+
+    # Sadece adaylari kontrol et, paralel
+    calisan = {}
+    with ThreadPoolExecutor(max_workers=10) as ex:
+        isler = {ex.submit(calisiyor_mu, url): (isim, tvg, url)
+                 for isim, tvg, url in adaylar}
+        for is_ in as_completed(isler):
+            isim, tvg, url = isler[is_]
+            try:
+                ok = is_.result()
+            except Exception:
+                ok = False
+            print(f"{'OK ' if ok else 'YOK'} {isim}")
+            if ok:
+                calisan[url] = (isim, tvg, url)
+
+    # Sirasi bozulmasin diye aday sirasinda ekle
+    yeniler = []
+    for isim, tvg, url in adaylar:
+        if url not in calisan:
+            continue
         yeniler.append(f'#EXTINF:-1 tvg-id="{tvg}" group-title="{GRUP}",{isim}')
         yeniler.append(url)
-        mevcut_url.add(url)
-        mevcut_isim.add(isim.upper())
 
     if not yeniler:
-        print(f"tube: yeni yok, gelen={len(gelen)}")
+        print(f"tube: calisan yeni yok, aday={len(adaylar)}")
         return
 
     grup_son = None
@@ -101,7 +156,8 @@ def main():
     with open(HEDEF, "w", encoding="utf-8") as f:
         f.write("\n".join(satirlar) + "\n")
 
-    print(f"tube: {len(yeniler)//2} yeni eklendi ({yer}), gelen={len(gelen)}")
+    print(f"tube: {len(yeniler)//2} calisan eklendi ({yer}), "
+          f"calismayan={len(adaylar) - len(yeniler)//2}, gelen={len(gelen)}")
 
 if __name__ == "__main__":
     main()
