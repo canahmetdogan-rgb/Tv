@@ -75,8 +75,8 @@ channels = [
     ("androstreamliveexn6", "S SPORT 2 ᵐ⭕", "S Sport", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
     ("androstreamliveexn8", "S SPORT ᵐ⭕", "ssport", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunssport.png", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
      ("androstreamliveexn7", "AZ TV ᵐ⭕", "Az TV", DEFAULT_LOGO, "🟩◆ SPOR 🏟️"),
-    ("androstreamliveatv", "ATV ᵐ⭕", "atv", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/atv.png", "🟨◆  ULUSAL"),
-    ("androstreamlivetrt1", "TRT 1 ᵐ⭕", "TRT 1", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/trt1.png", "🟨◆  ULUSAL"),
+    ("androstreamliveatv", "ATV ᵐ⭕", "atv", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/atv.png", "🟨◆  ULUSAL⭕"),
+    ("androstreamlivetrt1", "TRT 1 ᵐ⭕", "TRT 1", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/trt1.png", "🟨◆  ULUSAL⭕"),
 ]
 
 BASE_PATTERN = "https://mahsunsports{}.xyz"
