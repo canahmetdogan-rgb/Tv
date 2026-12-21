@@ -6,7 +6,7 @@ import codecs
 import shutil
 
 OUTPUT_FILE = "68.m3u"
-GROUP = "🟨◆  ULUSAL ⭕"
+GROUP = "🟨◆  ULUSAL⭕"
 
 CHANNELS = {
     "SHOW ⭕": {"page": "https://www.showtv.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/show.png", "keyword": "show tv", "marker": "# MIRTI68_SHOWTV_AUTO"},
@@ -31,7 +31,7 @@ def normalize_isim(text):
     t = re.sub(r'[^A-Z0-9 ]', ' ', t)
     t = re.sub(r'\s+', ' ', t).strip()
     t = re.sub(r'\s+TV$', '', t)
-    return t.replace(" ", "")  # TV 2 == TV2, KANAL D == KANALD
+    return t.replace(" ", "")
 
 def extinf_satiri(line):
     return line.lstrip().startswith("#EXTINF:")
@@ -108,14 +108,11 @@ def dosyayi_oku():
     return baslik, records, "utf-8-sig" if bom else "utf-8", newline
 
 def eski_kayit_index(records, marker, name):
-    # 1) Marker varsa sadece o
     hedef_marker = normalize_marker(marker)
     for i, record in enumerate(records):
         m = marker_bul(record)
         if m and normalize_marker(m) == hedef_marker:
             return i
-    # 2) Marker yoksa sadece HEDEF GRUPTAKI ilk kayit
-    #    Diger ULUSAL gruplarindaki yedeklere DOKUNMA
     hedef_isim = normalize_isim(name)
     for i, record in enumerate(records):
         if grup_bul(record) == GROUP and normalize_isim(isim_bul(record)) == hedef_isim:
@@ -206,9 +203,27 @@ def yeni_kayit_olustur(name, info, url, eski_record=None):
                 extra.append(line)
     return [info["marker"], extinf_hazirla(name, info, eski_extinf, url)] + extra + [url]
 
+def ekleme_yeri(records):
+    # 1) Grup varsa grubun sonu
+    son = None
+    for i, record in enumerate(records):
+        if grup_bul(record) == GROUP:
+            son = i
+    if son is not None:
+        return son + 1, "grup var, sonuna eklendi"
+    # 2) Grup yoksa ULUSAL gruplarinin hemen arkasi (sari blok bozulmaz)
+    son = None
+    for i, record in enumerate(records):
+        if "ULUSAL" in grup_bul(record).upper():
+            son = i
+    if son is not None:
+        return son + 1, "grup yoktu, ULUSAL bloktan sonra kuruldu"
+    # 3) Hic ULUSAL yoksa listenin basi
+    return 0, "grup yoktu, listenin basina kuruldu"
+
 def main():
     print("=" * 55)
-    print(" MIRTI68 ULUSAL v7 - YEDEKLERE DOKUNMA, SILME YOK")
+    print(" MIRTI68 ULUSAL v8 - GRUP YOKSA KUR, VARSA GUNCELLE")
     print("=" * 55)
     baslik, records, encoding, newline = dosyayi_oku()
     eski_toplam = kayit_sayisi(records)
@@ -241,7 +256,6 @@ def main():
             continue
         idx = eski_kayit_index(son_records, info["marker"], name)
         if idx is not None:
-            # Sadece bu tek kayit guncellenir, ayni isimli yedekler kalir
             son_records[idx] = yeni_kayit_olustur(name, info, results[name], son_records[idx])
             degisen += 1
             print(f"[YERINDE GUNCELLENDI] {name} -> sira {idx} korundu")
@@ -250,17 +264,12 @@ def main():
             print(f"[YENI EKLENECEK] {name}")
 
     if eklenecek:
-        son = None
-        for i, record in enumerate(son_records):
-            if grup_bul(record) == GROUP:
-                son = i
-        if son is None:
-            print(f"\n[UYARI] {GROUP} grubu yok. DOSYAYA DOKUNULMADI.")
-            return
-        son_records = son_records[:son + 1] + eklenecek + son_records[son + 1:]
+        yer, aciklama = ekleme_yeri(son_records)
+        print(f"[GRUP] {GROUP}: {aciklama}")
+        son_records = son_records[:yer] + eklenecek + son_records[yer:]
 
     yeni_toplam = kayit_sayisi(son_records)
-    beklenen = eski_toplam + len(eklenecek)  # silme yok
+    beklenen = eski_toplam + len(eklenecek)
     print(f"\nEski: {eski_toplam} | Guncellenen: {degisen} | Yeni: {len(eklenecek)} | Silinen: 0")
     print(f"Beklenen: {beklenen} | Hazirlanan: {yeni_toplam}")
     if yeni_toplam != beklenen:
