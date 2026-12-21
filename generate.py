@@ -1,25 +1,40 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-import subprocess, re, json, os
+import subprocess, re, json, os, sys
 from datetime import datetime, timezone
 
 GIRIS="streams.txt"; HEDEF="68.m3u"; CIKTI="dizi_canli.m3u"; EPG="dizi_canli_epg.xml"
 GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹ RADYO | YOUTUBE 📻"}
+CLIENTLAR=["tv","ios","web_safari","android_vr","mweb","web"]
+
+if os.path.exists("cookies.txt"):
+    print(f"cookies.txt: {os.path.getsize('cookies.txt')} byte")
+else:
+    print("UYARI: cookies.txt YOK")
 
 def temiz_id(ad):
     ad=ad.lower().replace("ı","i").replace("ş","s").replace("ğ","g").replace("ü","u").replace("ö","o").replace("ç","c")
     return re.sub(r'[^a-z0-9]+','',ad)+".youtube"
 
 def yt(url, ekstra=[]):
-    cmd=["yt-dlp","-J","--no-warnings","--cookies","cookies.txt",
-         "--extractor-args","youtube:player_client=tv,ios,web"]+ekstra+[url]
-    try:
-        r=subprocess.run(cmd,capture_output=True,text=True,timeout=120)
-        if r.returncode==0 and r.stdout.strip():
-            return json.loads(r.stdout)
-        print(r.stderr[-300:])
-    except Exception as e:
-        print(e)
+    son_hata=""
+    for client in CLIENTLAR:
+        cmd=["yt-dlp","-J","--no-warnings","--cookies","cookies.txt",
+             "--remote-components","ejs:github",
+             "--extractor-args",f"youtube:player_client={client}"]+ekstra+[url]
+        try:
+            r=subprocess.run(cmd,capture_output=True,text=True,timeout=120)
+            if r.returncode==0 and r.stdout.strip():
+                print(f"  client={client} OK")
+                return json.loads(r.stdout)
+            son_hata=r.stderr.strip()
+            # Bot degilse baska client denemenin anlami yok
+            if "Sign in to confirm" not in son_hata and "bot" not in son_hata.lower():
+                break
+            print(f"  client={client} bot yedi, digeri deneniyor")
+        except Exception as e:
+            son_hata=str(e)
+    print(son_hata[-300:])
     return None
 
 def link_logo(d):
@@ -83,17 +98,11 @@ for satir in open(GIRIS,encoding="utf-8"):
     print(f"[{ad}] {'OK '+str(len(gelen)) if gelen else 'OLMADI'}")
     kanallar+=gelen
 
-# Gruplara ayir
 yeni_gruplar={"DIZI":[],"RADYO":[]}
 for ad,logo,link,tip in kanallar:
     yeni_gruplar[tip].append(f'#EXTINF:-1 tvg-id="{temiz_id(ad)}" tvg-name="{ad} YouTube" tvg-logo="{logo}" group-title="{GRUPLAR[tip]}",{ad} YouTube ⭕\n{link}\n')
 
-with open(CIKTI,"w",encoding="utf-8") as out:
-    out.write("#EXTM3U\n")
-    out.writelines(yeni_gruplar["DIZI"])
-    out.writelines(yeni_gruplar["RADYO"])
-
-# 68.m3u: grubun oldugu yere yaz, yerini degistirme
+# 68.m3u oku, eski gruplari sakla
 baslik="#EXTM3U\n"
 bloklar=[]
 if os.path.exists(HEDEF):
@@ -107,6 +116,30 @@ if os.path.exists(HEDEF):
             blok.append(satir)
     if blok: bloklar.append(blok)
 
+eski_gruplar={"DIZI":[],"RADYO":[]}
+for b in bloklar:
+    icerik="".join(b)
+    for t,g in GRUPLAR.items():
+        if g in icerik:
+            eski_gruplar[t].append(icerik)
+            break
+
+# Hicbiri bulunamadiysa hicbir dosyaya dokunma
+if not kanallar:
+    print("0 kanal bulundu, eski liste korundu, yazilmadi")
+    sys.exit(0)
+
+# Bir grup bos kaldiysa o grubun eskisini koru
+for tip in GRUPLAR:
+    if not yeni_gruplar[tip] and eski_gruplar[tip]:
+        print(f"{GRUPLAR[tip]}: yeni yok, eski {len(eski_gruplar[tip])} kanal korundu")
+        yeni_gruplar[tip]=eski_gruplar[tip]
+
+with open(CIKTI,"w",encoding="utf-8") as out:
+    out.write("#EXTM3U\n")
+    out.writelines(yeni_gruplar["DIZI"])
+    out.writelines(yeni_gruplar["RADYO"])
+
 cikti=[]
 yerlestirildi={"DIZI":False,"RADYO":False}
 for b in bloklar:
@@ -116,7 +149,6 @@ for b in bloklar:
         if g in icerik:
             tip=t; break
     if tip:
-        # Eski grubun ilk yerine yenilerini koy, eskileri at
         if not yerlestirildi[tip]:
             cikti.extend(yeni_gruplar[tip])
             yerlestirildi[tip]=True
@@ -124,7 +156,6 @@ for b in bloklar:
         continue
     cikti.extend(b)
 
-# Grup dosyada hic yoksa en uste koy
 eksikler=[]
 for tip in ("DIZI","RADYO"):
     if not yerlestirildi[tip] and yeni_gruplar[tip]:
