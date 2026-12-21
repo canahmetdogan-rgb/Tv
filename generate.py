@@ -1,80 +1,124 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-import subprocess, re, json
+import subprocess, re, json, os
 from datetime import datetime, timezone
 
-GIRIS = "streams.txt"
-CIKTI = "dizi_canli.m3u"
-EPG = "dizi_canli_epg.xml"
-GRUP = "🟪◆ DİZİ | CANLI YOUTUBE"
+GIRIS="streams.txt"; HEDEF="68.m3u"; CIKTI="dizi_canli.m3u"; EPG="dizi_canli_epg.xml"
+GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹ RADYO | YOUTUBE 📻"}
 
 def temiz_id(ad):
-    ad = ad.lower().replace("ı","i").replace("ş","s").replace("ğ","g").replace("ü","u").replace("ö","o").replace("ç","c")
-    return re.sub(r'[^a-z0-9]+','',ad) + ".youtube"
+    ad=ad.lower().replace("ı","i").replace("ş","s").replace("ğ","g").replace("ü","u").replace("ö","o").replace("ç","c")
+    return re.sub(r'[^a-z0-9]+','',ad)+".youtube"
 
-def bilgi_al(url):
-    cmd = ["yt-dlp","-J","--no-playlist","--no-warnings",
-           "--match-filter","is_live",
-           "--cookies","cookies.txt",
-           "--extractor-args","youtube:player_client=tv,ios,web",
-           url]
+def yt(url, ekstra=[]):
+    cmd=["yt-dlp","-J","--no-warnings","--cookies","cookies.txt",
+         "--extractor-args","youtube:player_client=tv,ios,web"]+ekstra+[url]
     try:
-        r = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
-        if r.returncode != 0:
-            print(r.stderr[-400:])
-            return None, ""
-        d = json.loads(r.stdout)
-
-        # Logo: en buyuk thumbnail
-        logo = d.get("thumbnail","")
-        thumbs = d.get("thumbnails") or []
-        if thumbs:
-            logo = max(thumbs, key=lambda x: (x.get("width") or 0)).get("url", logo)
-
-        # Link: sesli+goruntulu en iyi m3u8
-        adaylar = []
-        for f in d.get("formats",[]):
-            u = f.get("url","")
-            if "googlevideo" in u and f.get("protocol","").startswith("m3u8"):
-                if f.get("acodec") not in (None,"none") and f.get("vcodec") not in (None,"none"):
-                    adaylar.append((f.get("height") or 0, u))
-        if adaylar:
-            return max(adaylar)[1], logo
-
-        # Bulamazsa yt-dlp'nin sectigi url
-        if d.get("url") and "googlevideo" in d["url"]:
-            return d["url"], logo
+        r=subprocess.run(cmd,capture_output=True,text=True,timeout=120)
+        if r.returncode==0 and r.stdout.strip():
+            return json.loads(r.stdout)
+        print(r.stderr[-300:])
     except Exception as e:
         print(e)
-    return None, ""
+    return None
 
-kanallar = []
-for satir in open(GIRIS, encoding="utf-8"):
-    satir = satir.strip()
-    if not satir or satir.startswith("#"):
-        continue
-    p = [x.strip() for x in satir.split("|")]
-    ad, url = p[0], p[1]
-    print(f"[{ad}] aranıyor...")
-    link, logo = bilgi_al(url)
-    if link:
-        print(f"[{ad}] OK logo={'var' if logo else 'yok'}")
-        kanallar.append((ad, logo, link))
-    else:
-        print(f"[{ad}] canlı bulunamadı")
+def link_logo(d):
+    logo=d.get("thumbnail","")
+    th=d.get("thumbnails") or []
+    if th:
+        logo=max(th,key=lambda x:(x.get("width") or 0)).get("url",logo)
+    aday=[]
+    for f in d.get("formats",[]):
+        u=f.get("url","")
+        if "googlevideo" not in u: continue
+        ses=f.get("acodec") not in (None,"none")
+        goruntu=f.get("vcodec") not in (None,"none")
+        m3u8=1 if str(f.get("protocol","")).startswith("m3u8") else 0
+        if ses:
+            aday.append(((m3u8,1 if (ses and goruntu) else 0,f.get("height") or 0),u))
+    if aday:
+        return max(aday)[1],logo
+    if d.get("url") and "googlevideo" in d["url"]:
+        return d["url"],logo
+    return None,logo
+
+def kanal_al(ad,url,tip):
+    sonuc=[]
+    if "/@" in url and "watch?v=" not in url:
+        base=url.rstrip("/").replace("/live","").replace("/streams","")
+        d=yt(base+"/streams",["--flat-playlist","--playlist-items","1:20"])
+        canlilar=[]
+        if d:
+            for e in d.get("entries") or []:
+                if e.get("is_live") or e.get("live_status")=="is_live":
+                    canlilar.append(e.get("url") or f"https://www.youtube.com/watch?v={e.get('id')}")
+        print(f"[{ad}] {len(canlilar)} canli bulundu")
+        if not canlilar:
+            canlilar=[base+"/live"]
+        for i,u in enumerate(canlilar,1):
+            dd=yt(u,["--no-playlist"])
+            if dd:
+                link,logo=link_logo(dd)
+                print(f"[{ad}] baslik={dd.get('title')} canli={dd.get('is_live')} link={'var' if link else 'yok'}")
+                if link:
+                    sonuc.append((ad if len(canlilar)==1 else f"{ad} {i}",logo,link,tip))
+        return sonuc
+    d=yt(url,["--no-playlist"])
+    if d:
+        link,logo=link_logo(d)
+        print(f"[{ad}] baslik={d.get('title')} canli={d.get('is_live')} link={'var' if link else 'yok'}")
+        if link:
+            sonuc.append((ad,logo,link,tip))
+    return sonuc
+
+kanallar=[]
+for satir in open(GIRIS,encoding="utf-8"):
+    satir=satir.strip()
+    if not satir or satir.startswith("#"): continue
+    p=[x.strip() for x in satir.split("|")]
+    ad,url=p[0],p[1]
+    tip="RADYO" if len(p)>2 and p[2].upper()=="RADYO" else "DIZI"
+    print(f"[{ad}] ({tip}) araniyor...")
+    gelen=kanal_al(ad,url,tip)
+    print(f"[{ad}] {'OK '+str(len(gelen)) if gelen else 'OLMADI'}")
+    kanallar+=gelen
+
+# Once diziler, sonra radyolar
+kanallar.sort(key=lambda x: 0 if x[3]=="DIZI" else 1)
+
+yeni=[]
+for ad,logo,link,tip in kanallar:
+    yeni.append(f'#EXTINF:-1 tvg-id="{temiz_id(ad)}" tvg-name="{ad} YouTube" tvg-logo="{logo}" group-title="{GRUPLAR[tip]}",{ad} YouTube ⭕\n{link}\n')
 
 with open(CIKTI,"w",encoding="utf-8") as out:
-    out.write("#EXTM3U\n")
-    for ad, logo, link in kanallar:
-        out.write(f'#EXTINF:-1 tvg-id="{temiz_id(ad)}" tvg-name="{ad} YouTube" tvg-logo="{logo}" group-title="{GRUP}",{ad} YouTube ⭕\n{link}\n')
+    out.write("#EXTM3U\n"); out.writelines(yeni)
 
-bas = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S +0000")
+baslik="#EXTM3U\n"; kalan=[]
+if os.path.exists(HEDEF):
+    blok=[]; bloklar=[]
+    for satir in open(HEDEF,encoding="utf-8",errors="ignore"):
+        if satir.startswith("#EXTM3U"):
+            baslik=satir if satir.endswith("\n") else satir+"\n"; continue
+        if satir.startswith("#EXTINF") and blok:
+            bloklar.append(blok); blok=[satir]
+        else:
+            blok.append(satir)
+    if blok: bloklar.append(blok)
+    for b in bloklar:
+        icerik="".join(b)
+        if not any(g in icerik for g in GRUPLAR.values()):
+            kalan.extend(b)
+
+with open(HEDEF,"w",encoding="utf-8") as out:
+    out.write(baslik); out.writelines(yeni); out.writelines(kalan)
+
+bas=datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S +0000")
 with open(EPG,"w",encoding="utf-8") as e:
     e.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv>\n')
-    for ad, logo, link in kanallar:
-        tid = temiz_id(ad)
+    for ad,logo,link,tip in kanallar:
+        tid=temiz_id(ad)
         e.write(f'<channel id="{tid}"><display-name>{ad} YouTube</display-name></channel>\n')
-        e.write(f'<programme start="{bas}" stop="20991231235959 +0000" channel="{tid}"><title>{ad} Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>\n')
+        e.write(f'<programme start="{bas}" stop="20991231235959 +0000" channel="{tid}"><title>{ad} Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>\n')
     e.write("</tv>\n")
 
-print(f"Bitti: {len(kanallar)} dizi -> {CIKTI}")
+print(f"Bitti: {len(kanallar)} kanal -> {HEDEF}")
