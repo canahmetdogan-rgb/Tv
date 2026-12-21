@@ -1,0 +1,75 @@
+name: YouTube Live M3U8 Generator
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/30 * * * *'
+  push:
+    paths:
+      - 'streams.txt'
+      - 'generate.py'
+      - '.github/workflows/youtube_live.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Python ve yt-dlp kur
+        run: |
+          pip install --upgrade pip yt-dlp requests
+          yt-dlp --version
+
+      - name: Cloudflare WARP ac
+        continue-on-error: true
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq wireguard-tools iptables
+          curl -fsSL https://github.com/ViRb3/wgcf/releases/download/v2.2.22/wgcf_2.2.22_linux_amd64 -o wgcf
+          chmod +x wgcf
+          sudo mv wgcf /usr/local/bin/
+          wgcf register --accept-tos
+          wgcf generate
+          sudo mkdir -p /etc/wireguard
+          sudo cp wgcf-profile.conf /etc/wireguard/wgcf.conf
+          sudo wg-quick up /etc/wireguard/wgcf.conf || true
+          curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|warp=" || true
+
+      - name: Cookies olustur
+        env:
+          COOKIES: ${{ secrets.YT_COOKIES }}
+        run: |
+          if [ -z "$COOKIES" ]; then
+            echo "YT_COOKIES secret yok!"
+            exit 1
+          fi
+          printf "%s" "$COOKIES" > cookies.txt
+          wc -l cookies.txt
+
+      - name: Playlist uret
+        run: python generate.py
+
+      - name: Commit at
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add youtube_live.m3u youtube_epg.xml
+          if git diff --cached --quiet; then
+            echo "Degisiklik yok"
+            exit 0
+          fi
+          git commit -m "YouTube Live guncelle - $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
+
+      - name: Temizlik
+        if: always()
+        run: rm -f cookies.txt wgcf-profile.conf wgcf-account.toml
