@@ -125,12 +125,12 @@ AKTARIMLAR = [
         "ek_kod": "3⃣⭕",
     },
     {
-        "kaynak_url": "https://raw.githubusercontent.com/kadirsener1/livetv/dc73a3a52d0d5be4ba926d7b40a759fb9d5777a3/tv247tr.m3u",
-        "kaynak_grup": "Spor Vavoo",
-        "aranacak": "beIN SPORTS",
-        "hedef_grup": "🟩◆  beIN SPORTS 📡",
-        "hedef_logo": "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/bein.png",
-        "ek_kod": "4⃣⭕",
+        "kaynak_url": "",
+        "kaynak_grup": "",
+        "aranacak": "",
+        "hedef_grup": "",
+        "hedef_logo": "",
+        "ek_kod": "⭕",
     },
     {
         "kaynak_url": "https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/ad.m3u",
