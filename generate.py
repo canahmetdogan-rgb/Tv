@@ -34,7 +34,7 @@ def yt(url, ekstra=[]):
     for client in CLIENTLAR:
         cmd=["yt-dlp","-J","--no-warnings","--ignore-errors","--cookies","cookies.txt",
              "--js-runtimes","deno",
-             "--remote-components","ejs:github",
+             "--remote-components","ejs:【entity-github¦canonical_name=github】",
              "--extractor-args",f"youtube:player_client={client}"]+ekstra+[url]
         try:
             r=subprocess.run(cmd,capture_output=True,text=True,timeout=120)
@@ -58,11 +58,11 @@ def link_logo(d):
     for f in d.get("formats",[]):
         u=f.get("url","")
         if "googlevideo" not in u: continue
-        ses=f.get("acodec") not in (None,"none")
-        goruntu=f.get("vcodec") not in (None,"none")
-        if not (ses and goruntu): continue
+        if f.get("acodec") in (None,"none") or f.get("vcodec") in (None,"none"): continue
         m3u8=1 if str(f.get("protocol","")).startswith("m3u8") else 0
-        aday.append(((m3u8,f.get("height") or 0),u))
+        puan=(m3u8, 1 if str(f.get("format_id")) in ("22","18") else 0, f.get("height") or 0)
+        aday.append((puan,u))
+        print(f"    format={f.get('format_id')} {f.get('height')}p {f.get('protocol')} ses={f.get('acodec')} goruntu={f.get('vcodec')}")
     if aday: return max(aday)[1],logo
     if d.get("url") and "googlevideo" in d["url"]: return d["url"],logo
     return None,logo
@@ -110,7 +110,12 @@ if not kanallar:
 
 yeni_gruplar={t:[] for t in GRUPLAR}
 for ad,logo,link,tip in kanallar:
-    yeni_gruplar[tip].append(f'#EXTINF:-1 tvg-id="{temiz_id(ad)}" tvg-name="{ad} YouTube" tvg-logo="{logo}" group-title="{GRUPLAR[tip]}",{ad} YouTube ⭕\n{link}\n')
+    yeni_gruplar[tip].append(
+        f'#EXTINF:-1 tvg-id="{temiz_id(ad)}" tvg-name="{ad} YouTube" tvg-logo="{logo}" group-title="{GRUPLAR[tip]}",{ad} YouTube ⭕\n'
+        f'#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36\n'
+        f'#EXTVLCOPT:http-referrer=https://www.youtube.com/\n'
+        f'{link}\n'
+    )
 
 with open(CIKTI,"w",encoding="utf-8") as out:
     out.write("#EXTM3U\n")
