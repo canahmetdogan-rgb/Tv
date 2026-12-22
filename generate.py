@@ -59,7 +59,6 @@ def link_logo_al(url):
     return link, logo
 
 def canlilari(url):
-    """@kanal/streams icindeki canlilarin hepsini don, sinir yok"""
     base = url.rstrip("/").replace("/live","").replace("/streams","")
     cmd = ["yt-dlp","--flat-playlist","--no-warnings",
            "--print","%(id)s|%(is_live)s|%(live_status)s",
@@ -89,7 +88,6 @@ for satir in open(GIRIS, encoding="utf-8"):
     tip = p[2].upper() if len(p) > 2 and p[2].upper() in GRUPLAR else "DIZI"
     print(f"[{ad}] ({tip}) aranıyor...")
 
-    # dizi, haber, radyo hepsinde ayni: @kanal ise canlilarin hepsi
     if "/@" in url:
         urller = canlilari(url)
     else:
@@ -141,24 +139,28 @@ if os.path.exists(HEDEF):
         bloklar.append(blok)
 
 cikti = []
-son_yer = {t: -1 for t in GRUPLAR}
+# yer = yeni kanallarin girecegi nokta (benzer grubun hemen sonrasi)
+yer = {t: -1 for t in GRUPLAR}
 for b in bloklar:
     icerik = "".join(b)
-    if '.youtube"' in icerik:
-        continue
     tip = grup_tipi(icerik)
+    if '.youtube"' in icerik:
+        # eski satir siliniyor ama yeri hatirlaniyor
+        if tip:
+            yer[tip] = len(cikti)
+        continue
     cikti.append(icerik)
     if tip:
-        son_yer[tip] = len(cikti) - 1
+        yer[tip] = len(cikti)
 
-print("Benzer grup bulundu: " + " ".join(f"{t}={'var' if son_yer[t] >= 0 else 'yok'}" for t in GRUPLAR))
+print("Benzer grup bulundu: " + " ".join(f"{t}={'var' if yer[t] >= 0 else 'yok'}" for t in GRUPLAR))
 
-for tip in sorted(GRUPLAR, key=lambda t: son_yer[t], reverse=True):
+for tip in sorted(GRUPLAR, key=lambda t: yer[t], reverse=True):
     if not yeni_gruplar[tip]:
         continue
-    yer = son_yer[tip] + 1 if son_yer[tip] >= 0 else len(cikti)
+    nokta = yer[tip] if yer[tip] >= 0 else len(cikti)
     print(f"{GRUPLAR[tip]} benzerinden sonra yazildi: {len(yeni_gruplar[tip])} kanal")
-    cikti[yer:yer] = yeni_gruplar[tip]
+    cikti[nokta:nokta] = yeni_gruplar[tip]
 
 with open(HEDEF,"w",encoding="utf-8") as out:
     out.write(baslik)
