@@ -21,6 +21,7 @@ CALISMAYAN_DOSYA = "calismayan.txt"
 POSTER_CACHE = "poster_cache.json"
 LINK_CACHE = "link_cache.json"
 YERLI_CACHE = "yerli_cache.json"
+TUR_CACHE = "tur_cache.json"
 
 HEADERS = {"User-Agent": "Mozilla/5.0 MIRTI68/1.0"}
 LINK_KONTROL = True
@@ -29,21 +30,27 @@ LINK_TIMEOUT = 10
 PARALEL = 20
 
 TURLER = [
-    ("ANİMASYON / ÇOCUK", ["animasyon", "cocuk", "cizgi", "aile"]),
+    ("ANİMASYON / ÇOCUK", ["animasyon", "cocuk", "cizgi", "aile", "animation", "animated", "family", "kids"]),
     ("AKSİYON", ["aksiyon", "action"]),
     ("KOMEDİ", ["komedi", "comedy"]),
-    ("KORKU / GERİLİM", ["korku", "gerilim", "horror", "thriller"]),
-    ("BİLİM KURGU / FANTASTİK", ["bilim kurgu", "fantastik", "fantazi", "fantezi", "sci fi", "fantasy"]),
+    ("KORKU / GERİLİM", ["korku", "gerilim", "horror", "thriller", "suspense"]),
+    ("BİLİM KURGU / FANTASTİK", ["bilim kurgu", "fantastik", "fantazi", "fantezi", "sci fi", "science fiction", "fantasy", "sci-fi"]),
     ("DRAM", ["dram", "drama"]),
     ("ROMANTİK", ["romantik", "romance"]),
     ("MACERA", ["macera", "adventure"]),
-    ("SUÇ / POLİSİYE", ["suc", "polisiye", "crime", "mafya"]),
-    ("SAVAŞ / TARİH", ["savas", "tarih", "war", "western", "kovboy"]),
+    ("SUÇ / POLİSİYE", ["suc", "polisiye", "crime", "mafya", "gangster", "detective"]),
+    ("SAVAŞ / TARİH", ["savas", "tarih", "war", "western", "kovboy", "historical", "history", "biographical", "biography"]),
     ("GİZEM", ["gizem", "mystery"]),
     ("BELGESEL", ["belgesel", "documentary"]),
 ]
 TUR_SIRA = {ad: i for i, (ad, _) in enumerate(TURLER)}
 TUR_SIRA["DİĞER"] = 99
+
+# Oncelik sirasi: Animasyon > Korku > Bilim Kurgu > Aksiyon...
+# Bir film hem Dram hem Aksiyon ise Aksiyon grubuna girsin diye
+TUR_ONCELIK = ["ANİMASYON / ÇOCUK", "BELGESEL", "KORKU / GERİLİM", "BİLİM KURGU / FANTASTİK",
+               "AKSİYON", "MACERA", "SUÇ / POLİSİYE", "SAVAŞ / TARİH", "GİZEM",
+               "KOMEDİ", "ROMANTİK", "DRAM"]
 
 def cache_oku(dosya):
     if os.path.exists(dosya):
@@ -73,7 +80,6 @@ def yil_bul(isim, extinf):
 
 def isim_temizle(ham, yil):
     isim = re.sub(r"\s+", " ", html.unescape(ham or "")).strip()
-    # Yildan sonrasini at: (2026)(Komedi-Aile--oyuncular) / ⭐ puan
     if yil:
         isim = re.split(rf"\(\s*{yil}\s*\)", isim)[0]
     isim = re.sub(r"⭐.*$", "", isim)
@@ -81,25 +87,31 @@ def isim_temizle(ham, yil):
     isim = re.sub(r"\(?\b(Türkçe Dublaj|Türkçe Altyazılı|TR DUBLAJ|ALTYAZILI|DUBLAJ)\b.*$", "", isim, flags=re.I)
     return re.sub(r"\s+", " ", isim).strip(" -|(),")
 
-def tur_metni_bul(ham_isim, eski_grup):
-    # Once eski grup, yoksa ismin yil sonrasi tur kismi
-    metin = sadelestir(eski_grup)
+def tur_eslestir(metin):
+    """Serbest metinden (Wikidata/iTunes/grup) tur bulur."""
+    metin = sadelestir(metin)
+    bulunanlar = []
     for tur, kelimeler in TURLER:
         if any(k in metin for k in kelimeler):
-            # ANIMASYON grubunda aile kelimesi tek basina animasyon yapmasin
-            if tur == "ANİMASYON / ÇOCUK" and "animasyon" not in metin and "cocuk" not in metin:
-                continue
+            if tur == "ANİMASYON / ÇOCUK" and not any(k in metin for k in ["animasyon", "cocuk", "cizgi", "animation", "animated"]):
+                continue  # sadece "aile/family" animasyon yapmasin
+            bulunanlar.append(tur)
+    if not bulunanlar:
+        return None
+    for tur in TUR_ONCELIK:
+        if tur in bulunanlar:
             return tur
+    return bulunanlar[0]
+
+def tur_metni_bul(ham_isim, eski_grup):
+    tur = tur_eslestir(eski_grup)
+    if tur:
+        return tur
     m = re.search(r"\(\d{4}\)\s*\(?([^)]*)", ham_isim)
     if m:
-        metin = sadelestir(m.group(1).split("--")[0])
-        for tur, kelimeler in TURLER:
-            if tur == "ANİMASYON / ÇOCUK":
-                if "animasyon" in metin:
-                    return tur
-                continue
-            if any(k in metin for k in kelimeler):
-                return tur
+        tur = tur_eslestir(m.group(1).split("--")[0])
+        if tur:
+            return tur
     return "DİĞER"
 
 def anahtar_uret(isim, yil):
@@ -136,12 +148,11 @@ def link_calisiyor_mu(url):
 poster_cache = cache_oku(POSTER_CACHE)
 link_cache = cache_oku(LINK_CACHE)
 yerli_cache = cache_oku(YERLI_CACHE)
+tur_cache = cache_oku(TUR_CACHE)  # tt -> tur veya isim|yil -> tur
 
-def poster_bul(isim, yil):
-    anahtar = anahtar_uret(isim, yil)
-    if anahtar in poster_cache:
-        return poster_cache[anahtar]
-    poster = ""
+def itunes_sor(isim, yil):
+    """Poster + tur ayni istekte. (poster, tur) doner."""
+    poster, tur = "", None
     try:
         sorgu = quote_plus(isim)
         url = f"https://itunes.apple.com/search?term={sorgu}&media=movie&limit=5&country=TR"
@@ -156,51 +167,51 @@ def poster_bul(isim, yil):
             secilen = sonuclar[0]
         if secilen:
             poster = secilen.get("artworkUrl100", "").replace("100x100", "600x600")
+            tur = tur_eslestir(secilen.get("primaryGenreName", ""))
     except Exception:
-        poster = ""
-    poster_cache[anahtar] = poster
-    return poster
+        pass
+    return poster, tur
 
-def yerli_wikidata_sor(tt_listesi):
-    """tt kodlarini toplu sorar, yerli_cache gunceller."""
-    sorulacak = [tt for tt in tt_listesi if tt not in yerli_cache]
-    print(f"Yerli kontrolu: {len(sorulacak)} yeni, {len(tt_listesi)-len(sorulacak)} cacheden")
+def wikidata_toplu_sor(tt_listesi):
+    """Tek sorguda hem yerli (P495/P364) hem tur (P136) ceker."""
+    sorulacak = [tt for tt in tt_listesi if tt not in yerli_cache or tt not in tur_cache]
+    print(f"Wikidata: {len(sorulacak)} yeni, {len(tt_listesi)-len(sorulacak)} cacheden")
     for i in range(0, len(sorulacak), 150):
         grup = sorulacak[i:i+150]
         values = " ".join(f'"{tt}"' for tt in grup)
         sorgu = f"""
-        SELECT ?imdb ?yerli WHERE {{
+        SELECT ?imdb ?yerli (GROUP_CONCAT(DISTINCT ?genreLabel; separator=", ") AS ?turler) WHERE {{
           VALUES ?imdb {{ {values} }}
           ?item wdt:P345 ?imdb .
           BIND(EXISTS {{ ?item wdt:P495 wd:Q43 }} || EXISTS {{ ?item wdt:P364 wd:Q256 }} AS ?yerli)
-        }}
+          OPTIONAL {{ ?item wdt:P136 ?genre . ?genre rdfs:label ?genreLabel . FILTER(LANG(?genreLabel) = "en") }}
+        }} GROUP BY ?imdb ?yerli
         """
         try:
-            r = requests.post(
-                "https://query.wikidata.org/sparql",
-                data={"query": sorgu, "format": "json"},
-                headers=HEADERS, timeout=60,
-            )
+            r = requests.post("https://query.wikidata.org/sparql",
+                              data={"query": sorgu, "format": "json"},
+                              headers=HEADERS, timeout=60)
             r.raise_for_status()
             bulunan = {}
             for b in r.json()["results"]["bindings"]:
                 tt = b["imdb"]["value"]
-                bulunan[tt] = b["yerli"]["value"] in ("true", "1")
+                bulunan[tt] = (b["yerli"]["value"] in ("true", "1"),
+                               tur_eslestir(b.get("turler", {}).get("value", "")))
             for tt in grup:
-                # Wikidata'da yoksa None birak, yedek kurala dus
-                yerli_cache[tt] = bulunan.get(tt)
+                yerli, tur = bulunan.get(tt, (None, None))
+                yerli_cache[tt] = yerli
+                tur_cache[tt] = tur
         except Exception as e:
             print(f"  Wikidata hata: {e}")
             for tt in grup:
                 yerli_cache.setdefault(tt, None)
+                tur_cache.setdefault(tt, None)
         cache_yaz(YERLI_CACHE, yerli_cache)
+        cache_yaz(TUR_CACHE, tur_cache)
         print(f"  {min(i+150, len(sorulacak))}/{len(sorulacak)}")
 
 # 1) TOPLA
-filmler = []
-gorulen_anahtar = set()
-gorulen_url = set()
-tekrarlar = []
+filmler, gorulen_anahtar, gorulen_url, tekrarlar = [], set(), set(), []
 
 for kaynak in KAYNAKLAR:
     print(f"Kaynak: {kaynak}")
@@ -211,9 +222,7 @@ for kaynak in KAYNAKLAR:
     except Exception as e:
         print(f"  HATA: {e}")
         continue
-
-    extinf = None
-    sayac = 0
+    extinf, sayac = None, 0
     for satir in satirlar:
         satir = satir.strip()
         if not satir:
@@ -222,9 +231,7 @@ for kaynak in KAYNAKLAR:
             extinf = satir
         elif extinf and not satir.startswith("#"):
             url = satir
-            ham_isim = extinf.rsplit(",", 1)[-1].strip()
-            if not ham_isim:
-                ham_isim = attr_al(extinf, "tvg-name")
+            ham_isim = extinf.rsplit(",", 1)[-1].strip() or attr_al(extinf, "tvg-name")
             logo = attr_al(extinf, "tvg-logo")
             eski_grup = attr_al(extinf, "group-title")
             yil = yil_bul(ham_isim, extinf)
@@ -239,47 +246,35 @@ for kaynak in KAYNAKLAR:
                 continue
             gorulen_anahtar.add(anahtar)
             gorulen_url.add(url)
-
-            tt = None
             m = re.search(r"(tt\d{6,})", url)
-            if m:
-                tt = m.group(1)
-
-            # Yedek kural: sadece eski gruba bak, tvg-country'ye BAKMA
-            grup_sade = sadelestir(eski_grup)
-            ham_sade = sadelestir(ham_isim)
-            if "yerli" in grup_sade or "turk filmi" in grup_sade:
-                yedek_yerli = True
-            elif "dublaj" in ham_sade or "altyazili" in ham_sade:
-                yedek_yerli = False
-            else:
-                yedek_yerli = False
-
+            tt = m.group(1) if m else None
+            grup_sade, ham_sade = sadelestir(eski_grup), sadelestir(ham_isim)
+            yedek_yerli = ("yerli" in grup_sade or "turk filmi" in grup_sade)
             filmler.append({
                 "isim": f"{isim} ({yil})" if yil else isim,
-                "sade_ad": isim,
-                "sade_isim": isim.lower(),
-                "yil": yil or 0,
+                "sade_ad": isim, "sade_isim": isim.lower(), "yil": yil or 0,
                 "tur": tur_metni_bul(ham_isim, eski_grup),
-                "logo": logo,
-                "url": url,
-                "tt": tt,
-                "yedek_yerli": yedek_yerli,
+                "logo": logo, "url": url, "tt": tt,
+                "anahtar": anahtar, "yedek_yerli": yedek_yerli,
             })
             sayac += 1
             extinf = None
     print(f"  Eklenen: {sayac}")
 
 print(f"\nToplam tekil film: {len(filmler)}")
+print(f"Ilk tur dagilimi DİĞER: {sum(1 for f in filmler if f['tur']=='DİĞER')}")
 
-# 2) YERLI / YABANCI
+# 2) WIKIDATA: YERLI + TUR
 tt_listesi = sorted({f["tt"] for f in filmler if f["tt"]})
-yerli_wikidata_sor(tt_listesi)
+wikidata_toplu_sor(tt_listesi)
 
 for film in filmler:
-    sonuc = yerli_cache.get(film["tt"]) if film["tt"] else None
-    yerli = sonuc if sonuc is not None else film["yedek_yerli"]
-    film["grup"] = grup_bul(yerli, film["tur"])
+    if film["tt"] and tur_cache.get(film["tt"]):
+        film["tur"] = tur_cache[film["tt"]]
+    elif tur_cache.get(film["anahtar"]):
+        film["tur"] = tur_cache[film["anahtar"]]
+
+print(f"Wikidata sonrasi DİĞER: {sum(1 for f in filmler if f['tur']=='DİĞER')}")
 
 # 3) CALISMAYAN LINKLER
 calismayanlar = []
@@ -304,18 +299,38 @@ if LINK_KONTROL:
     filmler = calisanlar
     print(f"Calisan: {len(filmler)} / Calismayan: {len(calismayanlar)}")
 
-# 4) POSTER
-if POSTER_BUL:
-    logosuz = [f for f in filmler if not f["logo"]]
-    print(f"Posteri aranacak: {len(logosuz)}")
-    def poster_isle(film):
-        film["logo"] = poster_bul(film["sade_ad"], film["yil"] or None)
-        return film
-    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
-        list(ex.map(poster_isle, logosuz))
-    cache_yaz(POSTER_CACHE, poster_cache)
+# 4) POSTER + KALAN DİĞERLER ICIN ITUNES TURU
+sorgulanacak = [f for f in filmler if (POSTER_BUL and not f["logo"] and f["anahtar"] not in poster_cache)
+                or (f["tur"] == "DİĞER" and f["anahtar"] not in tur_cache)]
+print(f"iTunes sorgulanacak (poster/tur): {len(sorgulanacak)}")
 
-# 5) SIRALA VE YAZ
+def itunes_isle(film):
+    poster, tur = itunes_sor(film["sade_ad"], film["yil"] or None)
+    return film, poster, tur
+
+with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
+    for film, poster, tur in ex.map(itunes_isle, sorgulanacak):
+        if not film["logo"]:
+            film["logo"] = poster
+        poster_cache.setdefault(film["anahtar"], film["logo"])
+        if film["tur"] == "DİĞER" and tur:
+            film["tur"] = tur
+        tur_cache[film["anahtar"]] = tur  # None ise bir daha sorma
+
+for film in filmler:
+    if not film["logo"]:
+        film["logo"] = poster_cache.get(film["anahtar"], "")
+
+cache_yaz(POSTER_CACHE, poster_cache)
+cache_yaz(TUR_CACHE, tur_cache)
+print(f"iTunes sonrasi DİĞER: {sum(1 for f in filmler if f['tur']=='DİĞER')}")
+
+# 5) GRUP + SIRALA + YAZ
+for film in filmler:
+    sonuc = yerli_cache.get(film["tt"]) if film["tt"] else None
+    yerli = sonuc if sonuc is not None else film["yedek_yerli"]
+    film["grup"] = grup_bul(yerli, film["tur"])
+
 filmler.sort(key=lambda x: (grup_sira(x["grup"]), -x["yil"], x["sade_isim"]))
 
 with open(HEDEF, "w", encoding="utf-8") as f:
