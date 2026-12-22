@@ -8,7 +8,7 @@ HEDEF = "68.m3u"
 CIKTI = "dizi_canli.m3u"
 EPG = "dizi_canli_epg.xml"
 GRUPLAR = {
-    "DIZI": "🟪◆ DİZİ | CANLI YOUTUBE",
+    "DIZI": "🔳◆ DİZİ | CANLI YOUTUBE",
     "RADYO": "⏹️ RADYO | MUZİK 📻",
     "HABER": "🟦◆ HABER 📰",
 }
