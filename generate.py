@@ -8,11 +8,11 @@ HEDEF = "68.m3u"
 CIKTI = "dizi_canli.m3u"
 EPG = "dizi_canli_epg.xml"
 GRUPLAR = {
-    "DIZI": "🔳◆ DİZİ | CANLI YOUTUBE",
+    "DIZI": "🔳◆ DİZİ | YOUTUBE",
     "RADYO": "⏹️ RADYO | MUZİK 📻",
     "HABER": "🟦◆ HABER 📰",
 }
-ANAHTAR = {"DIZI": "DIZI | CANLI YOUTUBE", "RADYO": "RADYO | MUZIK", "HABER": "HABER"}
+ANAHTAR = {"DIZI": "DIZI |", "RADYO": "RADYO | MUZIK", "HABER": "HABER"}
 
 def temiz_id(ad):
     ad = ad.lower().replace("ı","i").replace("ş","s").replace("ğ","g").replace("ü","u").replace("ö","o").replace("ç","c")
@@ -27,8 +27,8 @@ def grup_tipi(icerik):
     if not m:
         return None
     n = norm(m.group(1))
-    for t, a in ANAHTAR.items():
-        if a in n:
+    for t in ("RADYO", "HABER", "DIZI"):
+        if ANAHTAR[t] in n and "YOUTUBE" in n or (t != "DIZI" and ANAHTAR[t] in n):
             return t
     return None
 
@@ -58,6 +58,28 @@ def link_logo_al(url):
         print(e)
     return link, logo
 
+def canlilari(url):
+    """@kanal/streams icindeki canlilarin hepsini don, sinir yok"""
+    base = url.rstrip("/").replace("/live","").replace("/streams","")
+    cmd = ["yt-dlp","--flat-playlist","--no-warnings",
+           "--print","%(id)s|%(is_live)s|%(live_status)s",
+           "--cookies","cookies.txt",
+           "--extractor-args","youtube:player_client=tv,ios,web",
+           base + "/streams"]
+    liste = []
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
+        for s in r.stdout.strip().splitlines():
+            p = s.strip().split("|")
+            if len(p) >= 3 and (p[1] == "True" or p[2] == "is_live"):
+                liste.append(f"https://www.youtube.com/watch?v={p[0]}")
+        if not liste:
+            print(r.stderr[-400:])
+    except Exception as e:
+        print(e)
+    print(f"  {len(liste)} canli bulundu, hepsi alinacak")
+    return liste if liste else [base + "/live"]
+
 kanallar = []
 for satir in open(GIRIS, encoding="utf-8"):
     satir = satir.strip()
@@ -66,12 +88,21 @@ for satir in open(GIRIS, encoding="utf-8"):
     ad, url = p[0], p[1]
     tip = p[2].upper() if len(p) > 2 and p[2].upper() in GRUPLAR else "DIZI"
     print(f"[{ad}] ({tip}) aranıyor...")
-    link, logo = link_logo_al(url)
-    if link:
-        print(f"[{ad}] OK logo={'var' if logo else 'yok'}")
-        kanallar.append((ad, logo, link, tip))
+
+    # dizi, haber, radyo hepsinde ayni: @kanal ise canlilarin hepsi
+    if "/@" in url:
+        urller = canlilari(url)
     else:
-        print(f"[{ad}] canlı bulunamadı")
+        urller = [url]
+
+    for i, u in enumerate(urller, 1):
+        isim = ad if len(urller) == 1 else f"{ad} {i}"
+        link, logo = link_logo_al(u)
+        if link:
+            print(f"[{isim}] OK logo={'var' if logo else 'yok'}")
+            kanallar.append((isim, logo, link, tip))
+        else:
+            print(f"[{isim}] canlı bulunamadı")
 
 gorulen = {}
 kanallar_id = []
@@ -110,23 +141,23 @@ if os.path.exists(HEDEF):
         bloklar.append(blok)
 
 cikti = []
-ilk_yer = {t: -1 for t in GRUPLAR}
+son_yer = {t: -1 for t in GRUPLAR}
 for b in bloklar:
     icerik = "".join(b)
     if '.youtube"' in icerik:
         continue
     tip = grup_tipi(icerik)
-    if tip and ilk_yer[tip] == -1:
-        ilk_yer[tip] = len(cikti)
     cikti.append(icerik)
+    if tip:
+        son_yer[tip] = len(cikti) - 1
 
-print("Grup bulundu: " + " ".join(f"{t}={'var' if ilk_yer[t] >= 0 else 'yok'}" for t in GRUPLAR))
+print("Benzer grup bulundu: " + " ".join(f"{t}={'var' if son_yer[t] >= 0 else 'yok'}" for t in GRUPLAR))
 
-for tip in sorted(GRUPLAR, key=lambda t: ilk_yer[t], reverse=True):
+for tip in sorted(GRUPLAR, key=lambda t: son_yer[t], reverse=True):
     if not yeni_gruplar[tip]:
         continue
-    yer = ilk_yer[tip] if ilk_yer[tip] >= 0 else 0
-    print(f"{GRUPLAR[tip]} grubunun 1. sirasina yazildi: {len(yeni_gruplar[tip])} kanal")
+    yer = son_yer[tip] + 1 if son_yer[tip] >= 0 else len(cikti)
+    print(f"{GRUPLAR[tip]} benzerinden sonra yazildi: {len(yeni_gruplar[tip])} kanal")
     cikti[yer:yer] = yeni_gruplar[tip]
 
 with open(HEDEF,"w",encoding="utf-8") as out:
