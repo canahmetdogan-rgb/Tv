@@ -20,14 +20,19 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
-      - name: Python ve yt-dlp kur
+      - name: Python yt-dlp Deno kur
         run: |
-          pip install --upgrade pip yt-dlp requests
+          pip install --upgrade pip
+          pip install -U --pre "yt-dlp[default]" requests bgutil-ytdlp-pot-provider
+          curl -fsSL https://deno.land/install.sh | sh
+          echo "$HOME/.deno/bin" >> $GITHUB_PATH
+          export PATH="$HOME/.deno/bin:$PATH"
           yt-dlp --version
+          deno --version
 
       - name: Cloudflare WARP ac
         continue-on-error: true
@@ -56,7 +61,16 @@ jobs:
             exit 1
           fi
           printf "%s" "$COOKIES" > cookies.txt
-          wc -l cookies.txt
+          wc -c cookies.txt
+          grep -q "LOGIN_INFO" cookies.txt && echo "LOGIN_INFO var" || echo "UYARI: LOGIN_INFO YOK, cookies eksik/bozuk!"
+          grep -q "__Secure-1PSID" cookies.txt && echo "PSID var" || echo "UYARI: PSID YOK!"
+
+      - name: Test tek video
+        continue-on-error: true
+        run: |
+          yt-dlp --cookies cookies.txt --js-runtimes deno --remote-components ejs:github \
+            --extractor-args "youtube:player_client=android_vr,ios,tv,web_safari" \
+            -F "https://www.youtube.com/watch?v=rS5dHYQsSxs" | head -30
 
       - name: Playlist uret
         run: python generate.py
@@ -66,7 +80,6 @@ jobs:
         continue-on-error: true
         run: |
           sudo wg-quick down /etc/wireguard/wgcf.conf || true
-          curl -s --max-time 10 https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|warp=" || true
 
       - name: Commit at
         run: |
@@ -79,6 +92,7 @@ jobs:
           fi
           git commit -m "Dizi Canli guncelle - $(date -u +'%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3; do
+            git pull --rebase || true
             git push && break
             echo "Push olmadi, 10 saniye sonra tekrar $i"
             sleep 10
