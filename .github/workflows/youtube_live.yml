@@ -23,6 +23,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Python yt-dlp Deno kur
         run: |
@@ -56,20 +58,24 @@ jobs:
           ls -la *.m3u *.xml || true
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add 68.m3u || true
-          git add dizi_canli.m3u || true
-          git add dizi_canli_epg.xml || true
-          if git diff --cached --quiet; then
-            echo "Degisiklik yok"
-            exit 0
-          fi
-          git commit -m "Dizi Canli guncelle - $(date -u +'%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3; do
-            git pull --rebase || true
-            git push && break
-            echo "Push olmadi, tekrar $i"
-            sleep 10
+            git add 68.m3u dizi_canli.m3u dizi_canli_epg.xml || true
+            if git diff --cached --quiet; then
+              echo "Degisiklik yok"
+              exit 0
+            fi
+            git commit -m "Dizi Canli guncelle - $(date -u +'%Y-%m-%d %H:%M UTC')"
+            if git push; then
+              echo "Push OK"
+              exit 0
+            fi
+            echo "Push olmadi, guncel liste cekilip tekrar uretilecek $i"
+            git fetch origin
+            git reset --hard origin/${{ github.ref_name }}
+            python generate.py
           done
+          echo "3 denemede de push olmadi"
+          exit 1
 
       - name: Temizlik
         if: always()
