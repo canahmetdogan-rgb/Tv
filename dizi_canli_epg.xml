@@ -1,43 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv>
 <channel id="yedinumara.youtube"><display-name>YEDİ NUMARA YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="yedinumara.youtube"><title>YEDİ NUMARA Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="yedinumara.youtube"><title>YEDİ NUMARA Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 <channel id="emretkomutanim.youtube"><display-name>EMRET KOMUTANIM YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="emretkomutanim.youtube"><title>EMRET KOMUTANIM Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="emretkomutanim.youtube"><title>EMRET KOMUTANIM Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 <channel id="seksenler.youtube"><display-name>SEKSENLER YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="seksenler.youtube"><title>SEKSENLER Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="seksenler.youtube"><title>SEKSENLER Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 <channel id="gonuldagi.youtube"><display-name>GÖNÜL DAĞI YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="gonuldagi.youtube"><title>GÖNÜL DAĞI Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="gonuldagi.youtube"><title>GÖNÜL DAĞI Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 <channel id="avrupayakasi.youtube"><display-name>AVRUPA YAKASI YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="avrupayakasi.youtube"><title>AVRUPA YAKASI Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="avrupayakasi.youtube"><title>AVRUPA YAKASI Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 <channel id="kurtlarvadisi.youtube"><display-name>KURTLAR VADİSİ YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="kurtlarvadisi.youtube"><title>KURTLAR VADİSİ Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
-<channel id="kurtlarvadisi2.youtube"><display-name>KURTLAR VADİSİ YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="kurtlarvadisi2.youtube"><title>KURTLAR VADİSİ Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="kurtlarvadisi.youtube"><title>KURTLAR VADİSİ Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<channel id="kurtlarvadisi2.youtube"><display-name>KURTLAR VADİSİ 2 YouTube</display-name></channel>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="kurtlarvadisi2.youtube"><title>KURTLAR VADİSİ 2 Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 <channel id="eskiyadunyayahukumdarolmaz.youtube"><display-name>EŞKIYA DÜNYAYA HÜKÜMDAR OLMAZ YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="eskiyadunyayahukumdarolmaz.youtube"><title>EŞKIYA DÜNYAYA HÜKÜMDAR OLMAZ Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="eskiyadunyayahukumdarolmaz.youtube"><title>EŞKIYA DÜNYAYA HÜKÜMDAR OLMAZ Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 <channel id="mucizedoktor.youtube"><display-name>MUCİZE DOKTOR YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="mucizedoktor.youtube"><title>MUCİZE DOKTOR Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="mucizedoktor.youtube"><title>MUCİZE DOKTOR Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 <channel id="hayatbilgisi.youtube"><display-name>HAYAT BİLGİSİ YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="hayatbilgisi.youtube"><title>HAYAT BİLGİSİ Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="hayatbilgisi.youtube"><title>HAYAT BİLGİSİ Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 <channel id="sakaryafirat.youtube"><display-name>SAKARYA FIRAT YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="sakaryafirat.youtube"><title>SAKARYA FIRAT Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="sakaryafirat.youtube"><title>SAKARYA FIRAT Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 <channel id="ikincibahar.youtube"><display-name>İKİNCİ BAHAR YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="ikincibahar.youtube"><title>İKİNCİ BAHAR Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="ikincibahar.youtube"><title>İKİNCİ BAHAR Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 <channel id="doktorlar.youtube"><display-name>DOKTORLAR YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="doktorlar.youtube"><title>DOKTORLAR Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="doktorlar.youtube"><title>DOKTORLAR Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 <channel id="cokluhaber.youtube"><display-name>ÇOKLU HABER YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="cokluhaber.youtube"><title>ÇOKLU HABER Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="cokluhaber.youtube"><title>ÇOKLU HABER Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 <channel id="radyo1.youtube"><display-name>RADYO 1 YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="radyo1.youtube"><title>RADYO 1 Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="radyo1.youtube"><title>RADYO 1 Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 <channel id="radyo2.youtube"><display-name>RADYO 2 YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="radyo2.youtube"><title>RADYO 2 Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="radyo2.youtube"><title>RADYO 2 Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 <channel id="radyo3.youtube"><display-name>RADYO 3 YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="radyo3.youtube"><title>RADYO 3 Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
-<channel id="radyo12.youtube"><display-name>RADYO 1 YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="radyo12.youtube"><title>RADYO 1 Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
-<channel id="radyo22.youtube"><display-name>RADYO 2 YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="radyo22.youtube"><title>RADYO 2 Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
-<channel id="radyo32.youtube"><display-name>RADYO 3 YouTube</display-name></channel>
-<programme start="20261222151756 +0000" stop="20991231235959 +0000" channel="radyo32.youtube"><title>RADYO 3 Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="radyo3.youtube"><title>RADYO 3 Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<channel id="radyo21.youtube"><display-name>RADYO 2 1 YouTube</display-name></channel>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="radyo21.youtube"><title>RADYO 2 1 Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<channel id="radyo22.youtube"><display-name>RADYO 2 2 YouTube</display-name></channel>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="radyo22.youtube"><title>RADYO 2 2 Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<channel id="radyo23.youtube"><display-name>RADYO 2 3 YouTube</display-name></channel>
+<programme start="20261222154321 +0000" stop="20991231235959 +0000" channel="radyo23.youtube"><title>RADYO 2 3 Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 </tv>
