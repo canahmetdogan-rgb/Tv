@@ -9,15 +9,15 @@ OUTPUT_FILE = "68.m3u"
 GROUP = "🟨◆  ULUSAL⭕"
 
 CHANNELS = {
-    "SHOW ⭕": {"page": "https://www.showtv.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/show.png", "keyword": "show tv", "marker": "# MIRTI68_SHOWTV_AUTO"},
-    "KANAL D ⭕": {"page": "https://www.kanald.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/kanald.png", "keyword": "kanal d HD.tr", "marker": "# MIRTI68_KANALD_AUTO"},
-    "STAR ⭕": {"page": "https://www.startv.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/star.png", "keyword": "star tv", "marker": "# MIRTI68_STARTV_AUTO"},
-    "NOW ⭕": {"page": "https://www.nowtv.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/nowtv.png", "keyword": "fox.tr", "marker": "# MIRTI68_NOWTV_AUTO"},
-    "KANAL 7 ⭕": {"page": "https://www.kanal7.com/canli-izle", "logo": "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/kanal7.png", "keyword": "kanal 7.tr", "marker": "# MIRTI68_KANAL7_AUTO"},
-    "TV8 ⭕": {"page": "https://www.tv8.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/tv8.png", "keyword": "tv8", "marker": "# MIRTI68_TV8_AUTO"},
-    "360 ⭕": {"page": "https://www.tv360.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/360.png", "keyword": "360.tr", "marker": "# MIRTI68_360_AUTO"},
-    "TV 4 ⭕": {"page": "https://www.tv4.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/tv4.png", "keyword": "tv4.tr", "marker": "# MIRTI68_TV4_AUTO"},
-    "TV 2 ⭕": {"page": "https://www.tv2.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/tv2.png", "keyword": "tv2.tr", "marker": "# MIRTI68_TV2_AUTO"},
+    "SHOW ⭕": {"page": "https://www.showtv.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/show.png", "keyword": "show tv", "marker": "# MIRTI68_SHOWTV_AUTO"},
+    "KANAL D ⭕": {"page": "https://www.kanald.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/kanald.png", "keyword": "kanal d HD.tr", "marker": "# MIRTI68_KANALD_AUTO"},
+    "STAR ⭕": {"page": "https://www.startv.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/star.png", "keyword": "star tv", "marker": "# MIRTI68_STARTV_AUTO"},
+    "NOW ⭕": {"page": "https://www.nowtv.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/nowtv.png", "keyword": "fox.tr", "marker": "# MIRTI68_NOWTV_AUTO"},
+    "KANAL 7 ⭕": {"page": "https://www.kanal7.com/canli-izle", "logo": "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/kanal7.png", "keyword": "kanal 7.tr", "marker": "# MIRTI68_KANAL7_AUTO"},
+    "TV8 ⭕": {"page": "https://www.tv8.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/tv8.png", "keyword": "tv8", "marker": "# MIRTI68_TV8_AUTO"},
+    "360 ⭕": {"page": "https://www.tv360.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/360.png", "keyword": "360.tr", "marker": "# MIRTI68_360_AUTO"},
+    "TV 4 ⭕": {"page": "https://www.tv4.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/tv4.png", "keyword": "tv4.tr", "marker": "# MIRTI68_TV4_AUTO"},
+    "TV 2 ⭕": {"page": "https://www.tv2.com.tr/canli-yayin", "logo": "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/tv2.png", "keyword": "tv2.tr", "marker": "# MIRTI68_TV2_AUTO"},
 }
 
 def temizle(text):
