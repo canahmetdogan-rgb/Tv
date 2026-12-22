@@ -9,7 +9,8 @@ CIKTI="dizi_canli.m3u"
 EPG="dizi_canli_epg.xml"
 GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹️ RADYO | MUZİK 📻", "HABER":"🟦◆ HABER 📰"}
 ANAHTAR={"HABER":"HABER", "DIZI":"DIZI | YOUTUBE", "RADYO":"RADYO | MUZIK"}
-CLIENTLAR=["web_safari","tv"]
+CLIENTLAR=["ios","web_safari","tv"]
+UA="Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
 
 print(f"cookies.txt: {os.path.getsize('cookies.txt') if os.path.exists('cookies.txt') else 0} byte")
 
@@ -32,7 +33,7 @@ def grup_tipi(icerik):
 def yt(url, ekstra=[]):
     for client in CLIENTLAR:
         cmd=["yt-dlp","-J","--no-warnings","--ignore-errors","--cookies","cookies.txt",
-             "--js-runtimes","deno","--remote-components","ejs:"+"github",
+             "--js-runtimes","deno","--remote-components","ejs:"+"【entity-github¦canonical_name=github】",
              "--sleep-requests","1",
              "--extractor-args",f"youtube:player_client={client}"]+ekstra+[url]
         try:
@@ -40,11 +41,14 @@ def yt(url, ekstra=[]):
             if r.returncode==0 and r.stdout.strip():
                 d=json.loads(r.stdout)
                 if "--flat-playlist" in ekstra or d.get("formats") or d.get("entries"):
+                    # canli ise m3u8 var mi kontrol et, yoksa diger clienta gec
+                    if "--flat-playlist" not in ekstra and d.get("is_live"):
+                        if not any(str(f.get("protocol","")).startswith("m3u8") for f in d.get("formats",[])):
+                            print(f"  client={client} m3u8 yok, geciliyor"); continue
                     print(f"  client={client} OK"); return d
             hata=(r.stderr or "")
             if "rate-limited" in hata:
-                print(f"  client={client} RATE LIMIT, 20sn bekleniyor")
-                time.sleep(20)
+                print(f"  client={client} RATE LIMIT, 20sn bekleniyor"); time.sleep(20)
             else:
                 print(f"  client={client} olmadi: {hata.strip()[-100:]}")
         except Exception as e:
@@ -61,10 +65,18 @@ def link_logo(d):
         u=f.get("url","")
         if "googlevideo" not in u: continue
         if f.get("acodec") in (None,"none") or f.get("vcodec") in (None,"none"): continue
-        m3u8=1 if str(f.get("protocol","")).startswith("m3u8") else 0
-        puan=(m3u8, 1 if str(f.get("format_id")) in ("22","18") else 0, f.get("height") or 0)
-        aday.append((puan,u))
-    if aday: return max(aday)[1],logo
+        if str(f.get("format_id")) in ("22","18"): continue
+        if not str(f.get("protocol","")).startswith("m3u8"): continue
+        h=f.get("height") or 0
+        if h>720: continue
+        # 720 > 480 > 360 sirasi
+        puan=(1 if h==720 else 0, h, f.get("tbr") or 0)
+        aday.append((puan,u,f.get("format_id"),h))
+    if aday:
+        en=max(aday)
+        print(f"  secilen format={en[2]} {en[3]}p m3u8")
+        return en[1],logo
+    print("  m3u8 format bulunamadi!")
     return None,logo
 
 def kanal_al(ad,url,tip):
@@ -114,7 +126,7 @@ yeni_gruplar={t:[] for t in GRUPLAR}
 for ad,logo,link,tip in kanallar:
     yeni_gruplar[tip].append(
         f'#EXTINF:-1 tvg-id="{temiz_id(ad)}" tvg-name="{ad} YouTube" tvg-logo="{logo}" group-title="{GRUPLAR[tip]}",{ad} YouTube ⭕\n'
-        f'#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36\n'
+        f'#EXTVLCOPT:http-user-agent={UA}\n'
         f'#EXTVLCOPT:http-referrer=https://www.youtube.com/\n{link}\n')
 
 with open(CIKTI,"w",encoding="utf-8") as out:
