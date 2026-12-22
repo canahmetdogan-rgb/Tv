@@ -1,6 +1,5 @@
 # -*- coding: utf-8 -*-
-# mirtidizi.py -> mirtidizi.m3u + mirtidizi_bilgi.txt
-# Bulunamayan elenmez, ❓ ile gelir, ELLE_BILGI ile doldurulur
+# mirtidizi.py -> mirtidizi.m3u + mirtidizi_bilgi.txt + gruplama_log.txt
 
 import re
 import html
@@ -29,37 +28,46 @@ KAYNAKLAR = [
 
 HEDEF = "mirtidizi.m3u"
 BILGI = "mirtidizi_bilgi.txt"
+LOG = "gruplama_log.txt"
 ONBELLEK = "dizi_onbellek.json"
 EN_AZ_BOLUM = 5
 LINK_KONTROL = True
 PARALEL = 30
+HEADERS = {"User-Agent": "Mozilla/5.0 MIRTI68/1.0"}
 
-# ❓ gelenlere elle bilgi buraya yazilir
-ELLE_BILGI = {
-    # "DIZI ADI": {
-    #     "yer": "yerli", "tur": "drama",
-    #     "yil": "1998", "puan": "8.1",
-    #     "poster": "", "ozet": "Dizi hakkinda bilgi",
-    # },
-}
-
+ELLE_BILGI = {}
 ELLE_TUR = {"ASI": "drama", "KUZEY GÜNEY": "drama",
             "ARKA SOKAKLAR": "aksiyon", "ÇUKUR": "aksiyon"}
 ELLE_YER = {}
 
 KARA_LISTE = [
-    "HABER", "SPOR", "MAC", "MAÇ", "YARISMA", "YARIŞMA",
-    " 【entity-SURVIVOR¦canonical_name=SURVIVOR】", "MASTERCHEF", "PROGRAM", "BELGESEL",
-    "FILM", "FİLM", "SINEMA", "SİNEMA", "CANLI YAYIN",
-    "ANA HABER", "HAVA DURUMU", "MAGAZIN", "MAGAZİN",
-    "MÜGE ANLI", " ESRA EROL", "YEMEK", "TALK SHOW",
+    "HABER", "SPOR", "MAC", "MAÇ", "YARISMA", "YARIŞMA", "SURVIVOR",
+    "MASTERCHEF", "PROGRAM", "BELGESEL", "FILM", "FİLM", "SINEMA",
+    "SİNEMA", "CANLI YAYIN", "ANA HABER", "HAVA DURUMU", "MAGAZIN",
+    "MAGAZİN", "MÜGE ANLI", "ESRA EROL", "YEMEK", "TALK SHOW",
+    "FRAGMAN", "TANITIM", "OZET", "ÖZET",
 ]
 
-TUR_SIMGE = {
-    "aksiyon": "💥", "drama": "🎭", "komedi": "😂",
-    "romantik": "❤️", "aile": "👨‍👩‍👧", "tarihi": "🏰",
-    "bilinmeyen": "❓",
-}
+# Grupta gecerse atilacak kelimeler: kanal, platform, tur, kalite
+ATILACAK = [
+    "ATV", "SHOW TV", "SHOWTV", "STAR TV", "STARTV", "KANAL D", "KANALD",
+    "NOW TV", "NOWTV", "FOX TV", "TRT 1", "TRT1", "TRT", "TV8", "TV 8",
+    "KANAL 7", "KANAL7", "TABII", "TABİİ", "GAIN", "GAİN", "EXXEN",
+    "NETFLIX", "DISNEY", "AMAZON", "BLUTV", "PUHU", "TOD", "BEIN",
+    "YERLI", "YERLİ", "YABANCI", "TURK", "TÜRK", "DIZI", "DİZİ",
+    "DIZILER", "DİZİLER", "DIZILERI", "DİZİLERİ", "ARSIV", "ARŞİV",
+    "UNUTULMAZ", "EFSANE", "KLASIK", "KLASİK", "NOSTALJI", "NOSTALJİ",
+    "HD", "FHD", "UHD", "4K", "1080P", "720P", "DUBLAJ", "ALTYAZI",
+    "ALTYAZILI", "SEZON", "BOLUM", "BÖLÜM", "FINAL", "FİNAL", "TUM",
+    "TÜM", "TR", "AKSIYON", "DRAM", "DRAMA", "KOMEDI", "ROMANTIK",
+    "AILE", "TARIHI", "KORE", "HINT", "BREZILYA",
+]
+GENEL_GRUPLAR = {"", "DIZI", "DİZİ", "YERLI", "YERLİ", "YABANCI",
+                 "DIZILER", "DİZİLER", "GENEL", "DIGER", "DİĞER"}
+
+TUR_SIMGE = {"aksiyon": "💥", "drama": "🎭", "komedi": "😂",
+             "romantik": "❤️", "aile": "👨‍👩‍👧", "tarihi": "🏰",
+             "bilinmeyen": "❓"}
 TUR_SIRA = {k: i for i, k in enumerate(TUR_SIMGE)}
 TVMAZE_TUR = {
     "Action": "aksiyon", "Crime": "aksiyon", "Thriller": "aksiyon",
@@ -69,11 +77,14 @@ TVMAZE_TUR = {
     "Comedy": "komedi", "Romance": "romantik",
     "Family": "aile", "Children": "aile", "History": "tarihi",
 }
-
-TR_HARF = "abcçdefgğhıijklmnoöprsştuüvyz"
-def tr_sira(s):
-    s = s.lower().replace("i̇", "i")
-    return [TR_HARF.find(c) if c in TR_HARF else 100 + ord(c) for c in s]
+WIKI_TUR = [
+    ("aksiyon", ["action", "crime", "thriller", "aksiyon", "polisiye", "macera"]),
+    ("komedi", ["comedy", "komedi"]),
+    ("romantik", ["romance", "romantik", "ask", "aşk"]),
+    ("tarihi", ["historical", "history", "tarihi", "period"]),
+    ("aile", ["family", "aile", "children"]),
+    ("drama", ["drama", "dram"]),
+]
 
 def buyuk(s):
     s = html.unescape(s or "").strip()
@@ -84,23 +95,40 @@ def sade(s):
     s = buyuk(s)
     for x, y in [("Ç","C"),("Ğ","G"),("İ","I"),("Ö","O"),("Ş","S"),("Ü","U")]:
         s = s.replace(x, y)
-    return re.sub(r"[^A-Z0-9 ]", " ", s).strip()
+    return re.sub(r"\s+", " ", re.sub(r"[^A-Z0-9 ]", " ", s)).strip()
 
 def anahtar(ad):
     return re.sub(r"[^A-Z0-9]", "", sade(ad))
 
-def temiz_ad(grup):
-    ad = buyuk(grup)
-    ad = re.sub(r"^.*?DİZİ[^|]*\|\s*", "", ad)
-    ad = ad.replace("🇹🇷", "").replace("🌍", "").replace("❓", "")
-    ad = re.sub(r"^[^\wÇĞİÖŞÜ]+", "", ad)
+def parca_temizle(ad):
+    ad = buyuk(ad)
+    ad = ad.replace("🇹🇷", " ").replace("🌍", " ").replace("❓", " ")
     ad = re.sub(r"\(.*?\)|\[.*?\]", " ", ad)
+    ad = re.sub(r"⭐.*$", " ", ad)
     ad = re.sub(r"\b(19|20)\d{2}\b", " ", ad)
-    ad = re.sub(r"\b(HD|FHD|4K|DUBLAJ|ALTYAZI|SEZON|"
-                r"BOLUM|BÖLÜM|FINAL|FİNAL|TUM|TÜM|YERLI|YERLİ|"
-                r"YABANCI|DIZI|DİZİ|DIZILERI|DİZİLERİ)\b", " ", ad)
-    ad = re.sub(r"\s*[-|/]\s*$", "", ad)
+    ad = re.sub(r"[^\wÇĞİÖŞÜ ]", " ", ad)  # emoji/simge at
+    # Uzundan kisaya at, SHOW TV once gitsin
+    for kelime in sorted(ATILACAK, key=len, reverse=True):
+        ad = re.sub(rf"\b{re.escape(kelime)}\b", " ", ad)
     return re.sub(r"\s+", " ", ad).strip(" -|")
+
+def temiz_ad(grup, isim=""):
+    """Once grup, grup genelse bolum isminden cikar."""
+    # Grubu ayiracina gore bol, en uzun anlamli parcayi al
+    # Ornek: "ATV | YERLI DIZI | CUKUR" -> CUKUR
+    parcalar = re.split(r"[|/\-–—:>»]+", buyuk(grup or ""))
+    adaylar = [parca_temizle(p) for p in parcalar]
+    adaylar = [a for a in adaylar if len(a) >= 2 and a not in GENEL_GRUPLAR]
+    if adaylar:
+        return max(adaylar, key=len)
+
+    # Grup genel: bolum isminden cikar
+    # Ornek: "Cukur 1. Bolum", "Arka Sokaklar S01E05", "Kuzey Guney - 12"
+    ad = buyuk(isim)
+    ad = re.sub(r"[Ss]\d{1,2}\s*[Ee]\d{1,3}.*$", " ", ad)
+    ad = re.sub(r"\d{1,3}\s*\.?\s*(BÖLÜM|BOLUM|EPISODE).*$", " ", ad)
+    ad = re.sub(r"\s*[-|]\s*\d{1,3}\s*$", " ", ad)
+    return parca_temizle(ad)
 
 def bolum_no(isim, sira):
     m = re.search(r"[Ss](\d{1,2})\s*[Ee](\d{1,3})", isim)
@@ -119,11 +147,7 @@ def attr(satir, ad):
     return html.unescape(m.group(1)).strip() if m else ""
 
 def bayrak_bul(yer):
-    if yer == "yerli":
-        return "🇹🇷"
-    if yer == "yabanci":
-        return "🌍"
-    return "❓"
+    return "🇹🇷" if yer == "yerli" else "🌍" if yer == "yabanci" else "❓"
 
 onbellek = {}
 if os.path.exists(ONBELLEK):
@@ -132,82 +156,156 @@ if os.path.exists(ONBELLEK):
     except Exception:
         onbellek = {}
 
+def tur_cevir(metin):
+    metin = sade(metin).lower()
+    for tur, kelimeler in WIKI_TUR:
+        if any(k in metin for k in kelimeler):
+            return tur
+    return "drama"
+
 def tvmaze_ara(ad):
-    k = anahtar(ad)
-    if k in onbellek:
-        return onbellek[k]
-
-    denemeler = [ad.title(), sade(ad).title(), ad.lower()]
     en_iyi, en_puan = None, 0
-
-    for q in dict.fromkeys(denemeler):
+    for q in dict.fromkeys([ad.title(), sade(ad).title()]):
         try:
             r = requests.get("https://api.tvmaze.com/search/shows",
-                             params={"q": q}, timeout=15)
+                             params={"q": q}, headers=HEADERS, timeout=15)
             if r.status_code != 200:
                 continue
             for sonuc in r.json()[:5]:
                 j = sonuc.get("show") or {}
-                isim = j.get("name") or ""
-                puan = difflib.SequenceMatcher(
-                    None, sade(ad), sade(isim)).ratio()
+                puan = difflib.SequenceMatcher(None, sade(ad), sade(j.get("name") or "")).ratio()
+                # Turk dizisi ise kucuk bonus, yabanci ayni isimliyi gecsin
+                kanal = j.get("network") or j.get("webChannel") or {}
+                if (kanal.get("country") or {}).get("code") == "TR":
+                    puan += 0.05
                 if puan > en_puan:
                     en_iyi, en_puan = j, puan
         except Exception:
             pass
-        if en_puan >= 0.92:
+        if en_puan >= 0.97:
             break
-
     if not en_iyi or en_puan < 0.72:
-        onbellek[k] = None
         return None
-
     j = en_iyi
     ulke = ""
     for alan in ("network", "webChannel"):
-        kanal = j.get(alan) or {}
-        ulke = (kanal.get("country") or {}).get("code", "") or ulke
-
-    tur = "drama"
-    for g in j.get("genres") or []:
-        if g in TVMAZE_TUR:
-            tur = TVMAZE_TUR[g]
-            break
-
+        ulke = ((j.get(alan) or {}).get("country") or {}).get("code", "") or ulke
+    tur = next((TVMAZE_TUR[g] for g in j.get("genres") or [] if g in TVMAZE_TUR), "drama")
     ozet = re.sub(r"<[^>]+>", "", j.get("summary") or "")
-    bilgi = {
-        "poster": ((j.get("image") or {}).get("original")
-                   or (j.get("image") or {}).get("medium") or ""),
-        "tur": tur,
-        "turler": ", ".join(j.get("genres") or []),
-        "yer": "yerli" if ulke == "TR" else "yabanci",
-        "ulke": ulke,
+    return {
+        "poster": ((j.get("image") or {}).get("original") or (j.get("image") or {}).get("medium") or ""),
+        "tur": tur, "turler": ", ".join(j.get("genres") or []),
+        "yer": "yerli" if ulke == "TR" else "yabanci", "ulke": ulke,
         "yil": (j.get("premiered") or "")[:4],
         "puan": (j.get("rating") or {}).get("average") or "",
         "ozet": html.unescape(ozet).strip()[:300],
-        "eslesen": j.get("name") or "",
+        "eslesen": j.get("name") or "", "kaynak": "tvmaze",
     }
+
+def wikidata_ara(ad):
+    """wbsearchentities + SPARQL: ulke, tur, yil, poster."""
+    try:
+        r = requests.get("https://www.wikidata.org/w/api.php", headers=HEADERS, timeout=15,
+                         params={"action": "wbsearchentities", "search": ad.title(),
+                                 "language": "tr", "type": "item", "limit": 5, "format": "json"})
+        adaylar = r.json().get("search", [])
+    except Exception:
+        return None
+    for aday in adaylar:
+        if difflib.SequenceMatcher(None, sade(ad), sade(aday.get("label", ""))).ratio() < 0.8:
+            continue
+        qid = aday["id"]
+        sorgu = f"""
+        SELECT ?ulkeLabel ?turLabel ?yil ?poster WHERE {{
+          OPTIONAL {{ wd:{qid} wdt:P495 ?ulke }}
+          OPTIONAL {{ wd:{qid} wdt:P136 ?tur }}
+          OPTIONAL {{ wd:{qid} wdt:P580|wdt:P571 ?yil }}
+          OPTIONAL {{ wd:{qid} wdt:P18 ?poster }}
+          SERVICE 【entity-wikibase¦canonical_name=Wikipedia】:label {{ bd:serviceParam 【entity-wikibase¦canonical_name=Wikipedia】:language "tr,en" }}
+        }} LIMIT 20
+        """
+        try:
+            r = requests.post("https://query.wikidata.org/sparql", headers=HEADERS, timeout=30,
+                              data={"query": sorgu, "format": "json"})
+            satirlar = r.json()["results"]["bindings"]
+        except Exception:
+            continue
+        if not satirlar:
+            continue
+        ulkeler = {s["ulkeLabel"]["value"] for s in satirlar if "ulkeLabel" in s}
+        turler = ", ".join(sorted({s["turLabel"]["value"] for s in satirlar if "turLabel" in s}))
+        yillar = [s["yil"]["value"][:4] for s in satirlar if "yil" in s]
+        poster = next((s["poster"]["value"] for s in satirlar if "poster" in s), "")
+        # Dizi oldugunu tur/aciklamadan anla, filmse atla
+        aciklama = sade(aday.get("description", ""))
+        if "FILM" in aciklama and "DIZI" not in aciklama and "TELEVIZYON" not in aciklama:
+            continue
+        yerli = any(u in ("Türkiye", "Turkey") for u in ulkeler)
+        return {
+            "poster": poster, "tur": tur_cevir(turler), "turler": turler or "drama",
+            "yer": "yerli" if yerli else "yabanci" if ulkeler else "bilinmeyen",
+            "ulke": "TR" if yerli else "", "yil": min(yillar) if yillar else "",
+            "puan": "", "ozet": aday.get("description", ""),
+            "eslesen": aday.get("label", ""), "kaynak": "wikidata",
+        }
+    return None
+
+def wikipedia_ara(ad):
+    """TR 【entity-Wikipedia¦canonical_name=Wikipedia】 ozeti: poster + yil + yerli varsayimi."""
+    try:
+        r = requests.get("https://tr.wikipedia.org/w/api.php", headers=HEADERS, timeout=15,
+                         params={"action": "query", "list": "search",
+                                 "srsearch": f"{ad.title()} dizi", "format": "json", "srlimit": 3})
+        sonuclar = r.json()["query"]["search"]
+    except Exception:
+        return None
+    for s in sonuclar:
+        baslik = re.sub(r"\(.*?\)", "", s["title"]).strip()
+        if difflib.SequenceMatcher(None, sade(ad), sade(baslik)).ratio() < 0.8:
+            continue
+        try:
+            r = requests.get(f"https://tr.wikipedia.org/api/rest_v1/page/summary/{requests.utils.quote(s['title'])}",
+                             headers=HEADERS, timeout=15)
+            j = r.json()
+        except Exception:
+            continue
+        ozet = j.get("extract", "")
+        if "dizi" not in ozet.lower() and "televizyon" not in ozet.lower():
+            continue
+        m = re.search(r"\b(19|20)\d{2}\b", ozet)
+        return {
+            "poster": (j.get("thumbnail") or {}).get("source", ""),
+            "tur": tur_cevir(ozet), "turler": tur_cevir(ozet),
+            "yer": "yerli", "ulke": "TR", "yil": m.group(0) if m else "",
+            "puan": "", "ozet": ozet[:300],
+            "eslesen": baslik, "kaynak": "wikipedia",
+        }
+    return None
+
+def bilgi_bul(ad):
+    k = anahtar(ad)
+    if k in onbellek:
+        return onbellek[k]
+    bilgi = tvmaze_ara(ad) or wikidata_ara(ad) or wikipedia_ara(ad)
     onbellek[k] = bilgi
     return bilgi
 
 def link_caliyor_mu(url):
     try:
-        with requests.get(url, timeout=8, stream=True,
-                          headers={"User-Agent": "Mozilla/5.0"}) as r:
+        with requests.get(url, timeout=8, stream=True, headers=HEADERS) as r:
             if r.status_code >= 400:
                 return url, False
-            ilk = next(r.iter_content(512), b"")
-            return url, len(ilk) > 0
+            return url, len(next(r.iter_content(512), b"")) > 0
     except Exception:
         return url, False
 
 # ---------- TOPLA ----------
-diziler, gorulen_url = {}, set()
+diziler, gorulen_url, log_satirlari = {}, set(), []
 
 for kaynak in KAYNAKLAR:
     print("Kaynak:", kaynak)
     try:
-        metin = requests.get(kaynak, timeout=30).text
+        metin = requests.get(kaynak, headers=HEADERS, timeout=30).text
     except Exception as e:
         print("  HATA:", e)
         continue
@@ -216,41 +314,66 @@ for kaynak in KAYNAKLAR:
     for i, satir in enumerate(satirlar):
         if not satir.startswith("#EXTINF"):
             continue
-        url = ""
-        for j in range(i + 1, min(i + 4, len(satirlar))):
-            if not satirlar[j].startswith("#"):
-                url = satirlar[j]
-                break
+        url = next((satirlar[j] for j in range(i + 1, min(i + 4, len(satirlar)))
+                    if not satirlar[j].startswith("#")), "")
         if not url or url in gorulen_url:
             continue
         grup = attr(satir, "group-title")
         logo = attr(satir, "tvg-logo")
         isim = satir.rsplit(",", 1)[-1].strip()
-        if not grup:
-            grup = re.sub(r"\d+\s*\.?\s*(bölüm|bolum).*", "",
-                          isim, flags=re.I).strip(" -|")
-        ad = temiz_ad(grup)
+        ad = temiz_ad(grup, isim)
         if len(ad) < 2:
+            log_satirlari.append(f"ATLANDI (adsiz) grup='{grup}' isim='{isim}'")
             continue
-        if any(k in ad for k in KARA_LISTE):
-            continue
+        if any(k in sade(ad) or k in sade(grup) for k in KARA_LISTE):
+            # Kara kelime grupta ama ad temizse diziyi atma
+            if any(k in sade(ad) for k in KARA_LISTE):
+                continue
         k = anahtar(ad)
         sayac[k] += 1
         sezon, bolum = bolum_no(isim, sayac[k])
-        d = diziler.setdefault(k, {"ad": ad, "bolumler": {}})
+        d = diziler.setdefault(k, {"ad": ad, "bolumler": {}, "ham_gruplar": set()})
+        d["ham_gruplar"].add(grup)
         if (sezon, bolum) in d["bolumler"]:
             continue
         gorulen_url.add(url)
         d["bolumler"][(sezon, bolum)] = (logo, url)
 
 print(f"\nToplanan: {len(diziler)}")
-diziler = {k: v for k, v in diziler.items()
-           if len(v["bolumler"]) >= EN_AZ_BOLUM}
+
+# Benzer isimleri birlestir: CUKUR / CUKURDIZISI gibi
+anahtarlar = list(diziler.keys())
+for i, k1 in enumerate(anahtarlar):
+    if k1 not in diziler:
+        continue
+    for k2 in anahtarlar[i + 1:]:
+        if k2 not in diziler:
+            continue
+        if difflib.SequenceMatcher(None, k1, k2).ratio() >= 0.92:
+            buyuk_k, kucuk_k = (k1, k2) if len(diziler[k1]["bolumler"]) >= len(diziler[k2]["bolumler"]) else (k2, k1)
+            for sb, lu in diziler[kucuk_k]["bolumler"].items():
+                diziler[buyuk_k]["bolumler"].setdefault(sb, lu)
+            diziler[buyuk_k]["ham_gruplar"] |= diziler[kucuk_k]["ham_gruplar"]
+            log_satirlari.append(f"BIRLESTI '{diziler[kucuk_k]['ad']}' -> '{diziler[buyuk_k]['ad']}'")
+            del diziler[kucuk_k]
+
+diziler = {k: v for k, v in diziler.items() if len(v["bolumler"]) >= EN_AZ_BOLUM}
 print(f"5+ bolum: {len(diziler)}")
 
-# ---------- BILGI ----------
-hazir, soru_isareti = [], []
+for v in diziler.values():
+    log_satirlari.append(f"'{v['ad']}' ({len(v['bolumler'])} bolum) <- {sorted(v['ham_gruplar'])[:3]}")
 
+# ---------- BILGI (paralel) ----------
+adlar = [v["ad"] for v in diziler.values()]
+bilgiler = {}
+with ThreadPoolExecutor(max_workers=10) as ex:
+    isler = {ex.submit(bilgi_bul, ad): ad for ad in adlar}
+    for f in as_completed(isler):
+        bilgiler[isler[f]] = f.result()
+
+json.dump(onbellek, open(ONBELLEK, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+hazir, soru_isareti = [], []
 for v in diziler.values():
     ad = v["ad"]
     bolumler = sorted(v["bolumler"].items())
@@ -258,44 +381,31 @@ for v in diziler.values():
 
     if ad in ELLE_BILGI:
         e = ELLE_BILGI[ad]
-        bilgi = {
-            "poster": e.get("poster", ""),
-            "tur": e.get("tur", "drama"),
-            "turler": e.get("tur", "drama"),
-            "yer": e.get("yer", "yerli"),
-            "ulke": "TR" if e.get("yer") == "yerli" else "",
-            "yil": e.get("yil", ""),
-            "puan": e.get("puan", ""),
-            "ozet": e.get("ozet", ""),
-            "eslesen": ad,
-        }
+        bilgi = {"poster": e.get("poster", ""), "tur": e.get("tur", "drama"),
+                 "turler": e.get("tur", "drama"), "yer": e.get("yer", "yerli"),
+                 "ulke": "TR" if e.get("yer") == "yerli" else "",
+                 "yil": e.get("yil", ""), "puan": e.get("puan", ""),
+                 "ozet": e.get("ozet", ""), "eslesen": ad, "kaynak": "elle"}
     else:
-        bilgi = tvmaze_ara(ad)
+        bilgi = bilgiler.get(ad)
         if not bilgi:
             soru_isareti.append(ad)
-            bilgi = {
-                "poster": "", "tur": "bilinmeyen",
-                "turler": "bilinmeyen", "yer": "bilinmeyen",
-                "ulke": "", "yil": "", "puan": "",
-                "ozet": "", "eslesen": ad,
-            }
+            bilgi = {"poster": "", "tur": "bilinmeyen", "turler": "bilinmeyen",
+                     "yer": "bilinmeyen", "ulke": "", "yil": "", "puan": "",
+                     "ozet": "", "eslesen": ad, "kaynak": "-"}
         else:
-            bilgi = dict(
-                bilgi,
-                tur=ELLE_TUR.get(ad, bilgi["tur"]),
-                yer=ELLE_YER.get(ad, bilgi["yer"]),
-            )
+            bilgi = dict(bilgi, tur=ELLE_TUR.get(ad, bilgi["tur"]),
+                         yer=ELLE_YER.get(ad, bilgi["yer"]))
 
     logo = logo or bilgi["poster"]
-    yer_sira = (0 if bilgi["yer"] == "yerli"
-                else 1 if bilgi["yer"] == "yabanci" else 2)
-    hazir.append((yer_sira, TUR_SIRA[bilgi["tur"]], tr_sira(ad),
+    yer_sira = 0 if bilgi["yer"] == "yerli" else 1 if bilgi["yer"] == "yabanci" else 2
+    yil = int(bilgi["yil"]) if str(bilgi["yil"]).isdigit() else 0
+    puan = float(bilgi["puan"]) if bilgi["puan"] else 0
+    # Siralama: yerli once, tur, yenilik, puan
+    hazir.append(((yer_sira, TUR_SIRA[bilgi["tur"]], -yil, -puan),
                   ad, bilgi, logo, bolumler))
 
-json.dump(onbellek, open(ONBELLEK, "w", encoding="utf-8"),
-          ensure_ascii=False, indent=1)
-
-print(f"Dizi: {len(hazir)} | ❓ Soru isareti: {len(soru_isareti)}")
+print(f"Dizi: {len(hazir)} | ❓ {len(soru_isareti)}")
 for ad in soru_isareti:
     print("  ❓", ad)
 
@@ -305,40 +415,35 @@ if LINK_KONTROL:
     print(f"Link kontrol: {len(tum_url)}")
     calisan = set()
     with ThreadPoolExecutor(max_workers=PARALEL) as ex:
-        isler = [ex.submit(link_caliyor_mu, u) for u in tum_url]
-        for f in as_completed(isler):
+        for f in as_completed([ex.submit(link_caliyor_mu, u) for u in tum_url]):
             url, ok = f.result()
             if ok:
                 calisan.add(url)
-    yeni = []
-    for yer_sira, tur_sira, ad_sira, ad, bilgi, logo, bolumler in hazir:
-        bolumler = [(sb, lu) for sb, lu in bolumler if lu[1] in calisan]
-        if len(bolumler) >= EN_AZ_BOLUM:
-            yeni.append((yer_sira, tur_sira, ad_sira,
-                         ad, bilgi, logo, bolumler))
-    hazir = yeni
+    hazir = [(s, ad, bilgi, logo,
+              [(sb, lu) for sb, lu in bolumler if lu[1] in calisan])
+             for s, ad, bilgi, logo, bolumler in hazir]
+    hazir = [h for h in hazir if len(h[4]) >= EN_AZ_BOLUM]
     print(f"Calisan dizi: {len(hazir)}")
 
-hazir.sort(key=lambda x: (x[0], x[1], x[2]))
+hazir.sort(key=lambda x: x[0])
 
 with open(HEDEF, "w", encoding="utf-8") as f, \
      open(BILGI, "w", encoding="utf-8") as bf:
     f.write("#EXTM3U\n")
-    for _, _, _, ad, bilgi, logo, bolumler in hazir:
+    for _, ad, bilgi, logo, bolumler in hazir:
         bayrak = bayrak_bul(bilgi["yer"])
-        ek = ""
-        if bilgi["yil"]:
-            ek += f' ({bilgi["yil"]})'
-        if bilgi["puan"]:
-            ek += f' ⭐{bilgi["puan"]}'
+        ek = f' ({bilgi["yil"]})' if bilgi["yil"] else ""
+        ek += f' ⭐{bilgi["puan"]}' if bilgi["puan"] else ""
         grup = f'🔳◆ DİZİ {bayrak} | {TUR_SIMGE[bilgi["tur"]]} {ad}{ek}'
-        bf.write(f'{bayrak} {ad}{ek} | {bilgi["turler"]} | '
-                 f'{len(bolumler)} bolum\n{bilgi["ozet"]}\n\n')
+        bf.write(f'{bayrak} {ad}{ek} | {bilgi["turler"]} | {len(bolumler)} bolum '
+                 f'| {bilgi.get("kaynak","")}\n{bilgi["ozet"]}\n\n')
         for (sezon, bolum), (b_logo, url) in bolumler:
             kullanilan = b_logo or logo
             logo_kismi = f' tvg-logo="{kullanilan}"' if kullanilan else ""
-            f.write(f'#EXTINF:-1{logo_kismi} '
-                    f'group-title="{grup}",S{sezon:02d}E{bolum:02d}\n')
+            f.write(f'#EXTINF:-1{logo_kismi} group-title="{grup}",S{sezon:02d}E{bolum:02d}\n')
             f.write(url + "\n")
 
-print("Yazildi:", HEDEF, "|", BILGI, "| Dizi:", len(hazir))
+with open(LOG, "w", encoding="utf-8") as f:
+    f.write("\n".join(log_satirlari))
+
+print("Yazildi:", HEDEF, "|", BILGI, "|", LOG, "| Dizi:", len(hazir))
