@@ -50,8 +50,8 @@ channels = [
     ("androstreamlivets3", "Tivibu Sport 3 ᵐ⭕", "Tivibu Spor 3 HD", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntivibu.jpg", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
     ("androstreamlivets4", "Tivibu Sport 4 ᵐ⭕", "Tivibu Spor 4 HD", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsuntivibu.jpg", "🟩◆  S | TABii |TİVİBU SPOR ⚽"),
 
-    ("androstreamlivesm1", "Smart Sport 1 ᵐ⭕", "Smart Spor 1 HD", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunsmart.jpg", "🟩◆ SPOR 🏟️"),
-    ("androstreamlivesm2", "Smart Sport 2 ᵐ⭕", "Smart Spor 2 HD", "https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/mahsunsmart.jpg", "🟩◆ SPOR 🏟️"),
+    ("androstreamlivesm1", "Smart Sport 1 ᵐ⭕", "Smart Spor 1 HD", "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunsmart.jpg", "🟩◆ SPOR 🏟️"),
+    ("androstreamlivesm2", "Smart Sport 2 ᵐ⭕", "Smart Spor 2 HD", "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunsmart.jpg", "🟩◆ SPOR 🏟️"),
 
     ("androstreamlivees1", "Euro Sport 1 ᵐ⭕", "Eurosport 1 HD", DEFAULT_LOGO, "🟩◆ SPOR 🏟️"),
     ("androstreamlivees2", "Euro Sport 2 ᵐ⭕", "Eurosport 2 HD", DEFAULT_LOGO, "🟩◆ SPOR 🏟️"),
