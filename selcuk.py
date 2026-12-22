@@ -15,6 +15,7 @@ warnings.filterwarnings("ignore")
 
 HOME_URL = "https://www.selcuksportshdfe44b96fcb.xyz/"
 HEDEF_DOSYA = "68.m3u"
+LOGO_URL = "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/selcukbein.png"
 
 GRUP_BEIN = "🟩◆  beIN SPORTS 🖥"
 GRUP_DIGER = "🟩◆  S | TABii |TİVİBU SPOR ⚽"
@@ -41,7 +42,32 @@ KANALLAR = {
     "selcukbeinsportsmax2": ("BEIN SPORTS MAX 2 ⭕▶", GRUP_BEIN, "beIN SPORTS MAX 2"),
     "selcukbeinsportshaber": ("BEIN SPORTS HABER ⭕▶", GRUP_BEIN, "beIN SPORTS HABER"),
     "selcukbeinconnect1": ("BEIN CONNECT 1 ⭕▶", GRUP_BEIN, "beIN CONNECT 1"),
-  
+    "selcukssport": ("S SPORT 1 ⭕▶", GRUP_DIGER, "S Sport 1"),
+    "selcukssport1": ("S SPORT 1 ⭕▶", GRUP_DIGER, "S Sport 1"),
+    "selcukssport2": ("S SPORT 2 ⭕▶", GRUP_DIGER, "S Sport 2"),
+    "selcukssplus1": ("S SPORT PLUS 1 ⭕▶", GRUP_DIGER, "S Sport Plus 1"),
+    "selcukssplus2": ("S SPORT PLUS 2 ⭕▶", GRUP_DIGER, "S Sport Plus 2"),
+    "selcukssplus3": ("S SPORT PLUS 3 ⭕▶", GRUP_DIGER, "S Sport Plus 3"),
+    "selcukssplus4": ("S SPORT PLUS 4 ⭕▶", GRUP_DIGER, "S Sport Plus 4"),
+    "selcukssplus5": ("S SPORT PLUS 5 ⭕▶", GRUP_DIGER, "S Sport Plus 5"),
+    "selcukssplus6": ("S SPORT PLUS 6 ⭕▶", GRUP_DIGER, "S Sport Plus 6"),
+    "selcukssplus7": ("S SPORT PLUS 7 ⭕▶", GRUP_DIGER, "S Sport Plus 7"),
+    "selcukssplus8": ("S SPORT PLUS 8 ⭕▶", GRUP_DIGER, "S Sport Plus 8"),
+    "selcukssplus9": ("S SPORT PLUS 9 ⭕▶", GRUP_DIGER, "S Sport Plus 9"),
+    "selcukssplus10": ("S SPORT PLUS 10 ⭕▶", GRUP_DIGER, "S Sport Plus 10"),
+    "selcuktivibuspor": ("TİVİBU SPOR ⭕▶", GRUP_DIGER, "Tivibu Spor"),
+    "selcuktivibuspor1": ("TİVİBU SPOR 1 ⭕▶", GRUP_DIGER, "Tivibu Spor 1"),
+    "selcuktivibuspor2": ("TİVİBU SPOR 2 ⭕▶", GRUP_DIGER, "Tivibu Spor 2"),
+    "selcuktivibuspor3": ("TİVİBU SPOR 3 ⭕▶", GRUP_DIGER, "Tivibu Spor 3"),
+    "selcuktivibuspor4": ("TİVİBU SPOR 4 ⭕▶", GRUP_DIGER, "Tivibu Spor 4"),
+    "selcuktabiispor": ("TABII SPOR ⭕▶", GRUP_DIGER, "Tabii Spor"),
+    "selcuktabiispor1": ("TABII SPOR 1 ⭕▶", GRUP_DIGER, "Tabii Spor 1"),
+    "selcuktabiispor2": ("TABII SPOR 2 ⭕▶", GRUP_DIGER, "Tabii Spor 2"),
+    "selcuktabiispor3": ("TABII SPOR 3 ⭕▶", GRUP_DIGER, "Tabii Spor 3"),
+    "selcuktabiispor4": ("TABII SPOR 4 ⭕▶", GRUP_DIGER, "Tabii Spor 4"),
+    "selcuktabiispor5": ("TABII SPOR 5 ⭕▶", GRUP_DIGER, "Tabii Spor 5"),
+    "selcuktabiispor6": ("TABII SPOR 6 ⭕▶", GRUP_DIGER, "Tabii Spor 6"),
+    "selcuktabiispor7": ("TABII SPOR 7 ⭕▶", GRUP_DIGER, "Tabii Spor 7"),
 }
 
 def sadelestir(s):
@@ -170,13 +196,13 @@ def guncelle_veya_ekle(entries):
         kendi = next((b for b in ayni_ad if selcuk_url_mi(blok_url(b))), None)
 
         if kendi:
-            if blok_url(kendi) == url:
-                print(f"  = {ad} URL ayni, dokunulmadi")
+            if blok_url(kendi) == url and kendi["logo"] == LOGO_URL:
+                print(f"  = {ad} URL ve logo ayni, dokunulmadi")
                 continue
-            logo = f' tvg-logo="{kendi["logo"]}"' if kendi["logo"] else ""
-            kendi["extinf"] = f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{tvg_id}"{logo} group-title="{gercek_grup}",{ad}'
+            kendi["extinf"] = f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{tvg_id}" tvg-logo="{LOGO_URL}" group-title="{gercek_grup}",{ad}'
             kendi["govde"] = [f"#EXTVLCOPT:http-referrer={STREAM_REFERER}", url]
-            print(f"  ~ {ad} URL guncellendi (selcuk kaydi)")
+            kendi["logo"] = LOGO_URL
+            print(f"  ~ {ad} URL/logo guncellendi (selcuk kaydi)")
             guncellenen += 1
             continue
 
@@ -185,9 +211,9 @@ def guncelle_veya_ekle(entries):
             print(f"  + {ad} baska kaynakta var ({blok_url(ayni_ad[0])[:45]}...), yedek olarak eklendi")
         yeni = {
             "on": [],
-            "extinf": f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{tvg_id}" group-title="{gercek_grup}",{ad}',
+            "extinf": f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{tvg_id}" tvg-logo="{LOGO_URL}" group-title="{gercek_grup}",{ad}',
             "govde": [f"#EXTVLCOPT:http-referrer={STREAM_REFERER}", url],
-            "ad": ad, "grup": gercek_grup, "logo": "",
+            "ad": ad, "grup": gercek_grup, "logo": LOGO_URL,
         }
         son = max((idx for idx, b in enumerate(bloklar)
                    if grup_anahtar(b["grup"]) == gk), default=-1)
