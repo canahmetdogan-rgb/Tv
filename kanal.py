@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 GIRIS="kanallar.txt"; CIKTI="oyun_canli.m3u"; EPG="oyun_canli_epg.xml"
 GRUP="🟪◆ OYUN HAVALARI 🎶"
 CLIENTLAR=["android_vr","ios","tv","web_safari","mweb","web"]
-MIN_SURE=240   # 5 dk
+MIN_SURE=240   # 4 dk
 LIMIT=20       # kanal basina en yeni 20 video
 
 print(f"cookies.txt: {os.path.getsize('cookies.txt') if os.path.exists('cookies.txt') else 0} byte")
