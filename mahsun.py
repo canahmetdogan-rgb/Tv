@@ -36,7 +36,7 @@ channels = [
     ("androstreamlivebs5", "beIN SPORTS 5 v⭕", "beinsports 5.tr", "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
     ("androstreamlivebs4", "beIN SPORTS 4 ᵐ⭕", "beinsports 4.tr", "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
     ("androstreamlivebs3", "beIN SPORTS 3 ᵐ⭕", "beinsports 3.tr", "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
-    ("androstreamlivebs2", "beIN SPORTS 2 ᵐ⭕", "beinsports 2.tr", "hhttps://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
+    ("androstreamlivebs2", "beIN SPORTS 2 ᵐ⭕", "beinsports 2.tr", "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
     ("androstreamlivebiraz1", "beIN SPORTS 1ᴴᴰ Ⓜ⭕", "beinsports 1.tr", "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
     ("androstreamlivebs1", "beIN SPORTS 1 ᵐ⭕", "beinsports 1.tr", "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg", "🟩◆  beIN SPORTS 🖥"),
     
