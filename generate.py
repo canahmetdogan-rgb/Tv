@@ -4,11 +4,13 @@ import subprocess, re, json, os, sys
 from datetime import datetime, timezone
 
 GIRIS="streams.txt"; HEDEF="68.m3u"; CIKTI="dizi_canli.m3u"; EPG="dizi_canli_epg.xml"
-GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹️ RADYO | MUZİK 📻", "HABER":"🟦◆ HABER 📰"}
-CLIENTLAR=["tv","ios","web_safari","android_vr","mweb","web"]
+GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹ RADYO | MUZİK 📻", "HABER":"🟦◆ HABER 📰"}
+CLIENTLAR=["android_vr","ios","tv","web_safari","mweb","web","tv_embedded"]
 
 if os.path.exists("cookies.txt"):
     print(f"cookies.txt: {os.path.getsize('cookies.txt')} byte")
+    if os.path.getsize('cookies.txt') < 2500:
+        print("UYARI: cookies cok kucuk, YT_COOKIES yenile!")
 else:
     print("UYARI: cookies.txt YOK")
 
@@ -22,55 +24,52 @@ def norm(s):
 
 def grup_tipi(icerik):
     m=re.search(r'group-title="([^"]*)"', icerik)
-    if not m:
-        return None
+    if not m: return None
     n=norm(m.group(1))
-    if n==norm(GRUPLAR["HABER"]):
-        return "HABER"
-    if n==norm(GRUPLAR["DIZI"]):
-        return "DIZI"
-    if n==norm(GRUPLAR["RADYO"]):
-        return "RADYO"
+    for tip,grup in GRUPLAR.items():
+        if n==norm(grup): return tip
     return None
 
 def yt(url, ekstra=[]):
     son_hata=""
     for client in CLIENTLAR:
-        cmd=["yt-dlp","-J","--no-warnings","--cookies","cookies.txt",
-             "--remote-components","ejs:github",
-             "--extractor-args",f"youtube:player_client={client}"]+ekstra+[url]
+        cmd=["yt-dlp","-J","--no-warnings","--ignore-errors","--cookies","cookies.txt",
+             "--js-runtimes","deno",
+             "--remote-components","ejs:【entity-github¦canonical_name=github】",
+             "--extractor-args",f"youtube:player_client={client};player_skip=webpage,configs"]+ekstra+[url]
         try:
             r=subprocess.run(cmd,capture_output=True,text=True,timeout=120)
             if r.returncode==0 and r.stdout.strip():
-                print(f"  client={client} OK")
-                return json.loads(r.stdout)
-            son_hata=r.stderr.strip()
-            if "Sign in to confirm" not in son_hata and "bot" not in son_hata.lower():
-                break
-            print(f"  client={client} bot yedi, digeri deneniyor")
+                d=json.loads(r.stdout)
+                # flat-playlist ise formats olmaz, direkt kabul et
+                if "--flat-playlist" in ekstra or d.get("formats") or d.get("entries"):
+                    print(f"  client={client} OK")
+                    return d
+                print(f"  client={client} format bos, digeri deneniyor")
+                continue
+            son_hata=(r.stderr or r.stdout).strip()
+            print(f"  client={client} olmadi: {son_hata[-120:]}")
+            continue  # ESKI KODDA BURADA break VARDI, HATA OYDU
         except Exception as e:
-            son_hata=str(e)
-    print(son_hata[-300:])
+            son_hata=str(e); print(f"  client={client} hata: {e}")
+    print("  HEPSI OLMA DI:", son_hata[-300:])
     return None
 
 def link_logo(d):
     logo=d.get("thumbnail","")
     th=d.get("thumbnails") or []
-    if th:
-        logo=max(th,key=lambda x:(x.get("width") or 0)).get("url",logo)
+    if th: logo=max(th,key=lambda x:(x.get("width") or 0)).get("url",logo)
     aday=[]
     for f in d.get("formats",[]):
         u=f.get("url","")
         if "googlevideo" not in u: continue
         ses=f.get("acodec") not in (None,"none")
         goruntu=f.get("vcodec") not in (None,"none")
+        if not (ses and goruntu): continue
         m3u8=1 if str(f.get("protocol","")).startswith("m3u8") else 0
-        if ses:
-            aday.append(((m3u8,1 if (ses and goruntu) else 0,f.get("height") or 0),u))
-    if aday:
-        return max(aday)[1],logo
-    if d.get("url") and "googlevideo" in d["url"]:
-        return d["url"],logo
+        aday.append(((m3u8,f.get("height") or 0),u))
+    if aday: return max(aday)[1],logo
+    if d.get("url") and "googlevideo" in d["url"]: return d["url"],logo
     return None,logo
 
 def kanal_al(ad,url,tip):
@@ -84,22 +83,19 @@ def kanal_al(ad,url,tip):
                 if e.get("is_live") or e.get("live_status")=="is_live":
                     canlilar.append(e.get("url") or f"https://www.youtube.com/watch?v={e.get('id')}")
         print(f"[{ad}] {len(canlilar)} canli bulundu")
-        if not canlilar:
-            canlilar=[base+"/live"]
+        if not canlilar: canlilar=[base+"/live"]
         for i,u in enumerate(canlilar,1):
             dd=yt(u,["--no-playlist"])
             if dd:
                 link,logo=link_logo(dd)
                 print(f"[{ad}] baslik={dd.get('title')} canli={dd.get('is_live')} link={'var' if link else 'yok'}")
-                if link:
-                    sonuc.append((ad if len(canlilar)==1 else f"{ad} {i}",logo,link,tip))
+                if link: sonuc.append((ad if len(canlilar)==1 else f"{ad} {i}",logo,link,tip))
         return sonuc
     d=yt(url,["--no-playlist"])
     if d:
         link,logo=link_logo(d)
         print(f"[{ad}] baslik={d.get('title')} canli={d.get('is_live')} link={'var' if link else 'yok'}")
-        if link:
-            sonuc.append((ad,logo,link,tip))
+        if link: sonuc.append((ad,logo,link,tip))
     return sonuc
 
 kanallar=[]
@@ -115,8 +111,7 @@ for satir in open(GIRIS,encoding="utf-8"):
     kanallar+=gelen
 
 if not kanallar:
-    print("0 kanal bulundu, eski liste korundu, yazilmadi")
-    sys.exit(0)
+    print("0 kanal bulundu, eski liste korundu, yazilmadi"); sys.exit(0)
 
 yeni_gruplar={t:[] for t in GRUPLAR}
 for ad,logo,link,tip in kanallar:
@@ -124,11 +119,9 @@ for ad,logo,link,tip in kanallar:
 
 with open(CIKTI,"w",encoding="utf-8") as out:
     out.write("#EXTM3U\n")
-    for tip in ("HABER","DIZI","RADYO"):
-        out.writelines(yeni_gruplar[tip])
+    for tip in ("HABER","DIZI","RADYO"): out.writelines(yeni_gruplar[tip])
 
-baslik="#EXTM3U\n"
-bloklar=[]
+baslik="#EXTM3U\n"; bloklar=[]
 if os.path.exists(HEDEF):
     blok=[]
     for satir in open(HEDEF,encoding="utf-8",errors="ignore"):
@@ -136,40 +129,25 @@ if os.path.exists(HEDEF):
             baslik=satir if satir.endswith("\n") else satir+"\n"; continue
         if satir.startswith("#EXTINF") and blok:
             bloklar.append(blok); blok=[satir]
-        else:
-            blok.append(satir)
+        else: blok.append(satir)
     if blok: bloklar.append(blok)
 
-cikti=[]
-son_yer={t:-1 for t in GRUPLAR}
+cikti=[]; son_yer={t:-1 for t in GRUPLAR}
 for b in bloklar:
     icerik="".join(b)
-    if '.youtube"' in icerik:
-        continue
-    tip=grup_tipi(icerik)
-    cikti.append(icerik)
-    if tip:
-        son_yer[tip]=len(cikti)-1
+    if '.youtube"' in icerik: continue
+    tip=grup_tipi(icerik); cikti.append(icerik)
+    if tip: son_yer[tip]=len(cikti)-1
 
 print("Grup bulundu: " + " ".join(f"{t}={son_yer[t]}" for t in GRUPLAR))
-for t in GRUPLAR:
-    if son_yer[t]>=0:
-        print(t, "son kanal:", cikti[son_yer[t]].splitlines()[0][:140])
-
 for tip in sorted(GRUPLAR, key=lambda t: son_yer[t], reverse=True):
-    if not yeni_gruplar[tip]:
-        continue
-    if son_yer[tip]>=0:
-        yer=son_yer[tip]+1
-        print(f"{GRUPLAR[tip]} grubunun icine, en alta yazildi: {len(yeni_gruplar[tip])} kanal")
-    else:
-        yer=len(cikti)
-        print(f"{GRUPLAR[tip]} grubu yoktu, dosyanin en altina yazildi: {len(yeni_gruplar[tip])} kanal")
+    if not yeni_gruplar[tip]: continue
+    yer=son_yer[tip]+1 if son_yer[tip]>=0 else len(cikti)
+    print(f"{GRUPLAR[tip]} -> {len(yeni_gruplar[tip])} kanal yazildi")
     cikti[yer:yer]=yeni_gruplar[tip]
 
 with open(HEDEF,"w",encoding="utf-8") as out:
-    out.write(baslik)
-    out.writelines(cikti)
+    out.write(baslik); out.writelines(cikti)
 
 bas=datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S +0000")
 with open(EPG,"w",encoding="utf-8") as e:
@@ -179,5 +157,4 @@ with open(EPG,"w",encoding="utf-8") as e:
         e.write(f'<channel id="{tid}"><display-name>{ad} YouTube</display-name></channel>\n')
         e.write(f'<programme start="{bas}" stop="20991231235959 +0000" channel="{tid}"><title>{ad} Canli</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>\n')
     e.write("</tv>\n")
-
 print(f"Bitti: {len(kanallar)} kanal -> {HEDEF}")
