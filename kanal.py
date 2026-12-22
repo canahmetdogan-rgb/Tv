@@ -11,7 +11,7 @@ EPG = "oyun_canli_epg.xml"
 GRUP = "⏹️ MÜZİK | ANKARA HAVALARI"
 CLIENTLAR = ["android_vr", "ios", "tv", "web_safari", "mweb", "web"]
 MIN_SURE = 240   # 4 dk
-LIMIT = 20       # kanal basina en yeni 20 video
+LIMIT = 30      # kanal basina en yeni 20 video
 
 print(f"cookies.txt: {os.path.getsize('cookies.txt') if os.path.exists('cookies.txt') else 0} byte")
 
