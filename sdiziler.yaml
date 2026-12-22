@@ -9,10 +9,10 @@ series:
     logo: ""
     url: "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/oyun_canli.m3u"
 
-    - name: "GASSAL"
-    group: "🔳◆ DİZİ |GASSAL ⭕"
+    - name: ""
+    group: "🔳◆ DİZİ |G"
     logo: ""
-    url: "https://raw.githubusercontent.com/canahmetdogan-rgb/tv68/refs/heads/main/cikti/dizi.Gassal.m3u"
+    url: ""
     
     - name: "BİZİMKİLER"
     group: "🔳◆ DİZİ |BİZİMKİLER ⭕"
