@@ -4,7 +4,7 @@ import subprocess, re, json, os, sys
 from datetime import datetime, timezone
 
 GIRIS="streams.txt"; HEDEF="68.m3u"; CIKTI="dizi_canli.m3u"; EPG="dizi_canli_epg.xml"
-GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹ RADYO | MUZİK 📻", "HABER":"🟦◆ HABER 📰"}
+GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹️ RADYO | MUZİK 📻", "HABER":"🟦◆ HABER 📰"}
 CLIENTLAR=["tv","ios","web_safari","android_vr","mweb","web"]
 
 if os.path.exists("cookies.txt"):
