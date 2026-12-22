@@ -4,11 +4,11 @@ on:
   schedule:
     - cron: '15,45 * * * *'
   push:
-    paths: ['kanallar.txt','kanal.py','.github/workflows/kanal.yml']
+    paths: ['kanallar.txt', 'kanal.py', '.【entity-github¦canonical_name=GitHub】/workflows/kanal.yml']
 permissions:
   contents: write
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ${{ 【entity-github¦canonical_name=GitHub】.workflow }}-${{ 【entity-github¦canonical_name=GitHub】.ref }}
   cancel-in-progress: true
 jobs:
   generate:
@@ -16,23 +16,31 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
       - run: |
+          git pull --rebase || true
           pip install -U --pre "yt-dlp[default]" requests
           curl -fsSL https://deno.land/install.sh | sh
           echo "$HOME/.deno/bin" >> $GITHUB_PATH
+
       - env:
           COOKIES: ${{ secrets.YT_COOKIES }}
         run: |
           printf "%s" "$COOKIES" > cookies.txt
           wc -c cookies.txt
+
       - run: python kanal.py
+
       - if: always()
         run: rm -f cookies.txt
+
       - run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add oyun_canli.m3u oyun_canli_epg.xml
+          git config user.name "【entity-github¦canonical_name=GitHub】-actions[bot]"
+          git config user.email "【entity-github¦canonical_name=GitHub】-actions[bot]@users.noreply.【entity-github¦canonical_name=GitHub】.com"
+          git add -A -- oyun_canli.m3u oyun_canli_epg.xml 68.m3u
           git diff --cached --quiet && echo "Degisiklik yok" && exit 0
           git commit -m "Oyun havalari guncelle - $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git pull --rebase || true
+          git pull --rebase
           git push
