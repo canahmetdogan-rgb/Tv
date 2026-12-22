@@ -4,8 +4,8 @@ import subprocess, re, json, os, sys
 from datetime import datetime, timezone
 
 GIRIS="streams.txt"; HEDEF="68.m3u"; CIKTI="dizi_canli.m3u"; EPG="dizi_canli_epg.xml"
-GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹️ RADYO | MUZİK 📻"}
-ANAHTAR={"DIZI":"DIZI | YOUTUBE", "RADYO":"RADYO | MUZIK"}
+GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹️ RADYO | MUZİK 📻", "HABER":"🟦◆ HABER 📰"}
+ANAHTAR={"HABER":"HABER", "DIZI":"DIZI | YOUTUBE", "RADYO":"RADYO | MUZIK"}
 CLIENTLAR=["tv","ios","web_safari","android_vr","mweb","web"]
 
 if os.path.exists("cookies.txt"):
@@ -32,7 +32,7 @@ def yt(url, ekstra=[]):
     son_hata=""
     for client in CLIENTLAR:
         cmd=["yt-dlp","-J","--no-warnings","--cookies","cookies.txt",
-             "--remote-components","ejs:【entity-github¦canonical_name=github】",
+             "--remote-components","ejs:github",
              "--extractor-args",f"youtube:player_client={client}"]+ekstra+[url]
         try:
             r=subprocess.run(cmd,capture_output=True,text=True,timeout=120)
@@ -103,7 +103,7 @@ for satir in open(GIRIS,encoding="utf-8"):
     if not satir or satir.startswith("#"): continue
     p=[x.strip() for x in satir.split("|")]
     ad,url=p[0],p[1]
-    tip="RADYO" if len(p)>2 and p[2].upper()=="RADYO" else "DIZI"
+    tip=p[2].upper() if len(p)>2 and p[2].upper() in GRUPLAR else "DIZI"
     print(f"[{ad}] ({tip}) araniyor...")
     gelen=kanal_al(ad,url,tip)
     print(f"[{ad}] {'OK '+str(len(gelen)) if gelen else 'OLMADI'}")
@@ -113,14 +113,14 @@ if not kanallar:
     print("0 kanal bulundu, eski liste korundu, yazilmadi")
     sys.exit(0)
 
-yeni_gruplar={"DIZI":[],"RADYO":[]}
+yeni_gruplar={t:[] for t in GRUPLAR}
 for ad,logo,link,tip in kanallar:
     yeni_gruplar[tip].append(f'#EXTINF:-1 tvg-id="{temiz_id(ad)}" tvg-name="{ad} YouTube" tvg-logo="{logo}" group-title="{GRUPLAR[tip]}",{ad} YouTube ⭕\n{link}\n')
 
 with open(CIKTI,"w",encoding="utf-8") as out:
     out.write("#EXTM3U\n")
-    out.writelines(yeni_gruplar["DIZI"])
-    out.writelines(yeni_gruplar["RADYO"])
+    for tip in ("HABER","DIZI","RADYO"):
+        out.writelines(yeni_gruplar[tip])
 
 baslik="#EXTM3U\n"
 bloklar=[]
@@ -135,9 +135,8 @@ if os.path.exists(HEDEF):
             blok.append(satir)
     if blok: bloklar.append(blok)
 
-# Mevcut kanallari koru, sadece bizim onceki .youtube kanallarimizi at
-cikti=[]  # her eleman bir kanal blogu (metin)
-son_yer={"DIZI":-1,"RADYO":-1}
+cikti=[]
+son_yer={t:-1 for t in GRUPLAR}
 for b in bloklar:
     icerik="".join(b)
     if '.youtube"' in icerik:
@@ -147,10 +146,9 @@ for b in bloklar:
     if tip:
         son_yer[tip]=len(cikti)-1
 
-print(f"Grup bulundu: DIZI={'var' if son_yer['DIZI']>=0 else 'yok'} RADYO={'var' if son_yer['RADYO']>=0 else 'yok'}")
+print("Grup bulundu: " + " ".join(f"{t}={'var' if son_yer[t]>=0 else 'yok'}" for t in GRUPLAR))
 
-# Sondan basa ekle ki yerler kaymasin
-for tip in sorted(("DIZI","RADYO"), key=lambda t: son_yer[t], reverse=True):
+for tip in sorted(GRUPLAR, key=lambda t: son_yer[t], reverse=True):
     if not yeni_gruplar[tip]:
         continue
     if son_yer[tip]>=0:
