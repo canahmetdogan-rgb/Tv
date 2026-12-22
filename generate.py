@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-import subprocess, re, json, os, sys
+import subprocess, re, json, os, sys, time
 from datetime import datetime, timezone
 
-GIRIS="streams.txt"; HEDEF="68.m3u";  EPG="dizi_canli_epg.xml"
-GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹️ RADYO | MUZİK 📻", "HABER":"🟦◆ HABER 📰"}
+GIRIS="streams.txt"
+HEDEF="68.m3u"
+CIKTI="dizi_canli.m3u"
+EPG="dizi_canli_epg.xml"
+GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹ RADYO | MUZİK 📻", "HABER":"🟦◆ HABER 📰"}
 ANAHTAR={"HABER":"HABER", "DIZI":"DIZI | YOUTUBE", "RADYO":"RADYO | MUZIK"}
-CLIENTLAR=["android_vr","ios","tv","web_safari","mweb","web","tv_embedded"]
+CLIENTLAR=["web_safari","tv"]
 
-if os.path.exists("cookies.txt"):
-    print(f"cookies.txt: {os.path.getsize('cookies.txt')} byte")
-else:
-    print("UYARI: cookies.txt YOK")
+print(f"cookies.txt: {os.path.getsize('cookies.txt') if os.path.exists('cookies.txt') else 0} byte")
 
 def temiz_id(ad):
     ad=ad.lower().replace("ı","i").replace("ş","s").replace("ğ","g").replace("ü","u").replace("ö","o").replace("ç","c")
@@ -30,11 +30,10 @@ def grup_tipi(icerik):
     return None
 
 def yt(url, ekstra=[]):
-    son_hata=""
     for client in CLIENTLAR:
         cmd=["yt-dlp","-J","--no-warnings","--ignore-errors","--cookies","cookies.txt",
-             "--js-runtimes","deno",
-             "--remote-components","ejs:【entity-github¦canonical_name=github】",
+             "--js-runtimes","deno","--remote-components","ejs:"+"github",
+             "--sleep-requests","1",
              "--extractor-args",f"youtube:player_client={client}"]+ekstra+[url]
         try:
             r=subprocess.run(cmd,capture_output=True,text=True,timeout=120)
@@ -42,13 +41,16 @@ def yt(url, ekstra=[]):
                 d=json.loads(r.stdout)
                 if "--flat-playlist" in ekstra or d.get("formats") or d.get("entries"):
                     print(f"  client={client} OK"); return d
-                print(f"  client={client} format bos"); continue
-            son_hata=(r.stderr or "").strip()
-            print(f"  client={client} olmadi: {son_hata[-100:]}")
-            continue
+            hata=(r.stderr or "")
+            if "rate-limited" in hata:
+                print(f"  client={client} RATE LIMIT, 20sn bekleniyor")
+                time.sleep(20)
+            else:
+                print(f"  client={client} olmadi: {hata.strip()[-100:]}")
         except Exception as e:
-            son_hata=str(e); print(f"  client={client} hata: {e}")
-    print(son_hata[-300:]); return None
+            print(f"  client={client} hata: {e}")
+        time.sleep(3)
+    return None
 
 def link_logo(d):
     logo=d.get("thumbnail","")
@@ -62,9 +64,7 @@ def link_logo(d):
         m3u8=1 if str(f.get("protocol","")).startswith("m3u8") else 0
         puan=(m3u8, 1 if str(f.get("format_id")) in ("22","18") else 0, f.get("height") or 0)
         aday.append((puan,u))
-        print(f"    format={f.get('format_id')} {f.get('height')}p {f.get('protocol')} ses={f.get('acodec')} goruntu={f.get('vcodec')}")
     if aday: return max(aday)[1],logo
-    if d.get("url") and "googlevideo" in d["url"]: return d["url"],logo
     return None,logo
 
 def kanal_al(ad,url,tip):
@@ -79,12 +79,13 @@ def kanal_al(ad,url,tip):
                     canlilar.append(e.get("url") or f"https://www.youtube.com/watch?v={e.get('id')}")
         print(f"[{ad}] {len(canlilar)} canli bulundu")
         if not canlilar: canlilar=[base+"/live"]
-        for i,u in enumerate(canlilar,1):
+        for i,u in enumerate(canlilar[:3],1):
             dd=yt(u,["--no-playlist"])
             if dd:
                 link,logo=link_logo(dd)
                 print(f"[{ad}] baslik={dd.get('title')} canli={dd.get('is_live')} link={'var' if link else 'yok'}")
                 if link: sonuc.append((ad if len(canlilar)==1 else f"{ad} {i}",logo,link,tip))
+            time.sleep(3)
         return sonuc
     d=yt(url,["--no-playlist"])
     if d:
@@ -104,6 +105,7 @@ for satir in open(GIRIS,encoding="utf-8"):
     gelen=kanal_al(ad,url,tip)
     print(f"[{ad}] {'OK '+str(len(gelen)) if gelen else 'OLMADI'}")
     kanallar+=gelen
+    time.sleep(3)
 
 if not kanallar:
     print("0 kanal bulundu, eski liste korundu, yazilmadi"); sys.exit(0)
@@ -113,9 +115,7 @@ for ad,logo,link,tip in kanallar:
     yeni_gruplar[tip].append(
         f'#EXTINF:-1 tvg-id="{temiz_id(ad)}" tvg-name="{ad} YouTube" tvg-logo="{logo}" group-title="{GRUPLAR[tip]}",{ad} YouTube ⭕\n'
         f'#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36\n'
-        f'#EXTVLCOPT:http-referrer=https://www.youtube.com/\n'
-        f'{link}\n'
-    )
+        f'#EXTVLCOPT:http-referrer=https://www.youtube.com/\n{link}\n')
 
 with open(CIKTI,"w",encoding="utf-8") as out:
     out.write("#EXTM3U\n")
