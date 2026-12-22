@@ -1,8 +1,13 @@
 series:
-    - name: ""
+  - name: ""
     group: "🔳◆ DİZİ | ⭕"
     logo: ""
     url: ""
+    
+    - name: "OYUN HAVASI"
+    group: "⏹️ MUZİK | ANKARA OYUN HAVASI ⭕"
+    logo: ""
+    url: "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/oyun_canli.m3u"
 
     - name: "GASSAL"
     group: "🔳◆ DİZİ |GASSAL ⭕"
