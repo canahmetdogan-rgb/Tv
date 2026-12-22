@@ -4,8 +4,7 @@ import subprocess, re, json, os, sys
 from datetime import datetime, timezone
 
 GIRIS="streams.txt"; HEDEF="68.m3u"; CIKTI="dizi_canli.m3u"; EPG="dizi_canli_epg.xml"
-GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹️ RADYO | MUZİK 📻", "HABER":"🟦◆ HABER 📰"}
-ANAHTAR={"HABER":"HABER", "DIZI":"DIZI | YOUTUBE", "RADYO":"RADYO | MUZIK"}
+GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹ RADYO | MUZİK 📻", "HABER":"🟦◆ HABER 📰"}
 CLIENTLAR=["tv","ios","web_safari","android_vr","mweb","web"]
 
 if os.path.exists("cookies.txt"):
@@ -19,13 +18,19 @@ def temiz_id(ad):
 
 def norm(s):
     s=s.upper().replace("İ","I").replace("ı","I").replace("Ş","S").replace("Ğ","G").replace("Ü","U").replace("Ö","O").replace("Ç","C")
-    return re.sub(r'\s+',' ',s)
+    return re.sub(r'\s+',' ',s).strip()
 
 def grup_tipi(icerik):
-    n=norm(icerik)
-    for t,a in ANAHTAR.items():
-        if a in n:
-            return t
+    m=re.search(r'group-title="([^"]*)"', icerik)
+    if not m:
+        return None
+    n=norm(m.group(1))
+    if n==norm(GRUPLAR["HABER"]):
+        return "HABER"
+    if n==norm(GRUPLAR["DIZI"]):
+        return "DIZI"
+    if n==norm(GRUPLAR["RADYO"]):
+        return "RADYO"
     return None
 
 def yt(url, ekstra=[]):
@@ -146,7 +151,10 @@ for b in bloklar:
     if tip:
         son_yer[tip]=len(cikti)-1
 
-print("Grup bulundu: " + " ".join(f"{t}={'var' if son_yer[t]>=0 else 'yok'}" for t in GRUPLAR))
+print("Grup bulundu: " + " ".join(f"{t}={son_yer[t]}" for t in GRUPLAR))
+for t in GRUPLAR:
+    if son_yer[t]>=0:
+        print(t, "son kanal:", cikti[son_yer[t]].splitlines()[0][:140])
 
 for tip in sorted(GRUPLAR, key=lambda t: son_yer[t], reverse=True):
     if not yeni_gruplar[tip]:
