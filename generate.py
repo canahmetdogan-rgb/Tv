@@ -4,7 +4,7 @@ import subprocess, re, json, os, sys
 from datetime import datetime, timezone
 
 GIRIS="streams.txt"; HEDEF="68.m3u"; CIKTI="dizi_canli.m3u"; EPG="dizi_canli_epg.xml"
-GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹ RADYO | MUZİK 📻", "HABER":"🟦◆ HABER 📰"}
+GRUPLAR={"DIZI":"🔳◆ DİZİ | YOUTUBE", "RADYO":"⏹️ RADYO | MUZİK 📻", "HABER":"🟦◆ HABER 📰"}
 ANAHTAR={"HABER":"HABER", "DIZI":"DIZI | YOUTUBE", "RADYO":"RADYO | MUZIK"}
 CLIENTLAR=["android_vr","ios","tv","web_safari","mweb","web","tv_embedded"]
 
