@@ -35,7 +35,7 @@ def yt(url, ekstra=[]):
         cmd=["yt-dlp","-J","--no-warnings","--ignore-errors","--cookies","cookies.txt",
              "--js-runtimes","deno",
              "--remote-components","ejs:github",
-             "--extractor-args",f"youtube:player_client={client};player_skip=webpage,configs"]+ekstra+[url]
+             "--extractor-args",f"youtube:player_client={client}"]+ekstra+[url]
         try:
             r=subprocess.run(cmd,capture_output=True,text=True,timeout=120)
             if r.returncode==0 and r.stdout.strip():
