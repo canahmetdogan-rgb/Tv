@@ -1,6 +1,14 @@
 series:
+    - name: ""
+    group: "🔳◆ DİZİ | ⭕"
+    logo: ""
+    url: ""
 
-
+    - name: "GASSAL"
+    group: "🔳◆ DİZİ |GASSAL ⭕"
+    logo: ""
+    url: "https://raw.githubusercontent.com/canahmetdogan-rgb/tv68/refs/heads/main/cikti/dizi.Gassal.m3u"
+    
     - name: "BİZİMKİLER"
     group: "🔳◆ DİZİ |BİZİMKİLER ⭕"
     logo: ""
