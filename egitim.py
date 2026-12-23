@@ -1,23 +1,18 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-import subprocess, re, os
+import subprocess, re
 from datetime import datetime, timezone
 from urllib.parse import urlparse, parse_qs
 
 GIRIS = "streams_egitim.txt"
 CIKTI = "egitim.m3u"
 EPG = "egitim_epg.xml"
-HEDEF = "68.m3u"
-GRUP = "📚◆ EĞİTİM | MATEMATİK ⭕"
+GRUP = "🎓◆ EĞİTİM | 5. SINIF"
 CLIENTS = ["android_vr", "ios", "tv", "web", "mweb"]
 
 def temiz_id(ad):
     ad = ad.lower().replace("ı","i").replace("ş","s").replace("ğ","g").replace("ü","u").replace("ö","o").replace("ç","c")
     return re.sub(r'[^a-z0-9]+','',ad)[:60] + ".youtube"
-
-def norm(s):
-    s = s.upper().replace("İ","I").replace("ı","I").replace("Ş","S").replace("Ğ","G").replace("Ü","U").replace("Ö","O").replace("Ç","C")
-    return re.sub(r'\s+',' ',s)
 
 def link_logo_al(url):
     for client in CLIENTS:
@@ -89,21 +84,19 @@ for satir in open(GIRIS, encoding="utf-8"):
             kanallar.append((isim, logo, link))
         else:
             print(f"[{isim}] bulunamadı")
+            break
 
 gorulen = {}
-satirlar = []
-for ad, logo, link in kanallar:
-    tid = temiz_id(ad)
-    if tid in gorulen:
-        gorulen[tid] += 1
-        tid = tid.replace(".youtube", f"{gorulen[tid]}.youtube")
-    else:
-        gorulen[tid] = 1
-    satirlar.append(f'#EXTINF:-1 tvg-id="{tid}" tvg-name="{ad} YouTube" tvg-logo="{logo}" group-title="{GRUP}",{ad} YouTube ⭕\n{link}\n')
-
 with open(CIKTI, "w", encoding="utf-8") as out:
     out.write("#EXTM3U\n")
-    out.writelines(satirlar)
+    for ad, logo, link in kanallar:
+        tid = temiz_id(ad)
+        if tid in gorulen:
+            gorulen[tid] += 1
+            tid = tid.replace(".youtube", f"{gorulen[tid]}.youtube")
+        else:
+            gorulen[tid] = 1
+        out.write(f'#EXTINF:-1 tvg-id="{tid}" tvg-name="{ad} YouTube" tvg-logo="{logo}" group-title="{GRUP}",{ad} YouTube ⭕\n{link}\n')
 
 bas = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S +0000")
 with open(EPG, "w", encoding="utf-8") as e:
@@ -113,33 +106,5 @@ with open(EPG, "w", encoding="utf-8") as e:
         e.write(f'<channel id="{tid}"><display-name>{ad} YouTube</display-name></channel>\n')
         e.write(f'<programme start="{bas}" stop="20991231235959 +0000" channel="{tid}"><title>{ad}</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>\n')
     e.write("</tv>\n")
-
-# 68.m3u en alta ekle, eski egitim grubunu sil
-if satirlar and os.path.exists(HEDEF):
-    baslik = "#EXTM3U\n"
-    bloklar, blok = [], []
-    for satir in open(HEDEF, encoding="utf-8", errors="ignore"):
-        if satir.startswith("#EXTM3U"):
-            baslik = satir if satir.endswith("\n") else satir + "\n"
-            continue
-        if satir.startswith("#EXTINF") and blok:
-            bloklar.append(blok); blok = [satir]
-        else:
-            blok.append(satir)
-    if blok:
-        bloklar.append(blok)
-    kalan = []
-    for b in bloklar:
-        icerik = "".join(b)
-        if "EGITIM" in norm(icerik) and "5. MAT" in norm(icerik):
-            continue
-        kalan.append(icerik)
-    with open(HEDEF, "w", encoding="utf-8") as out:
-        out.write(baslik)
-        out.writelines(kalan)
-        out.writelines(satirlar)
-    print(f"{HEDEF} en alta eklendi: {len(satirlar)} video")
-else:
-    print(f"Video yok, {HEDEF} dosyasina dokunulmadi")
 
 print(f"Bitti: {len(kanallar)} video -> {CIKTI} + {EPG}")
