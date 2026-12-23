@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 from urllib.parse import urlparse, parse_qs
 
 GIRIS = "streams_egitim.txt"
-CIKTI = "egitim.m3u"
+CIKTI = "egitim.m3u","68.m3u"
 EPG = "egitim_epg.xml"
 GRUP = "🎓◆ EĞİTİM | 5. SINIF"
 CLIENTS = ["android_vr", "ios", "tv", "web", "mweb"]
