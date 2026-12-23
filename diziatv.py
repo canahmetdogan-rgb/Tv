@@ -16,7 +16,7 @@ def get(u):
         r=S.get(u,timeout=15); return r if r.status_code==200 else None
     except Exception: return None
 def temiz(u):
-    u=html.unescape(u).strip().replace("\\/","/")
+    u=html.unescape(u).strip().replace("\\/","/").split("?")[0].split("#")[0]
     return "https:"+u if u.startswith("//") else BASE+u if u.startswith("/") else u
 def sayfalar(slug):
     return [f"{BASE}/{slug}",f"{BASE}/{slug}/bolumler",f"{BASE}/dizi/{slug}",
@@ -28,48 +28,73 @@ def logo(slug):
             m=re.search(r'property=["\']og:image["\'][^>]+content=["\']([^"\']+)',html.unescape(r.text),re.I)
             if m: return temiz(m.group(1))
     return ""
-def m3u8(url,fragman=False):
-    r=get(url)
-    if not r: return None
-    t=html.unescape(r.text).replace("\\/","/")
+def video_bul(t,fragman=False):
     for pat in [r'https?://[^\s"\'<>]+\.m3u8[^\s"\'<>]*',r'https?://[^\s"\'<>]+\.mp4[^\s"\'<>]*']:
         for m in re.finditer(pat,t):
             u=m.group(0)
             if fragman: return u
             if not any(k in u.lower() for k in ("fragman","teaser","intro","tanitim")): return u
-    m=re.search(r'itemprop=["\']embedURL["\'][^>]+href=["\']([^"\']+)',t,re.I)
-    if m:
-        r2=get(temiz(m.group(1)))
-        if r2:
-            m2=re.search(r'https?://[^\s"\'<>]+\.m3u8[^\s"\'<>]*',html.unescape(r2.text).replace("\\/","/"))
-            if m2: return m2.group(0)
+    return None
+def m3u8(url,fragman=False):
+    r=get(url)
+    if not r: return None
+    t=html.unescape(r.text).replace("\\/","/")
+    v=video_bul(t,fragman)
+    if v: return v
+    # embedURL + iframe icine de bak
+    for pat in [r'itemprop=["\']embedURL["\'][^>]+href=["\']([^"\']+)',
+                r'<iframe[^>]+src=["\']([^"\']+)']:
+        for m in re.finditer(pat,t,re.I):
+            r2=get(temiz(m.group(1)))
+            if r2:
+                v=video_bul(html.unescape(r2.text).replace("\\/","/"),fragman)
+                if v: return v
     return None
 def aday(slug,n):
     if n==1:
         return [f"{BASE}/{slug}/bolumler/1-bolum",f"{BASE}/{slug}/bolumler/ilk-bolum",
-                f"{BASE}/{slug}/bolumler/{slug}-ilk-bolum",f"{BASE}/{slug}-ilk-bolum",
-                f"{BASE}/{slug}-1-bolum",f"{BASE}/dizi/{slug}/bolumler/1-bolum",
-                f"{BASE}/dizi/{slug}/bolumler/ilk-bolum"]
+                f"{BASE}/{slug}/bolumler/{slug}-1-bolum",f"{BASE}/{slug}/bolumler/{slug}-ilk-bolum",
+                f"{BASE}/{slug}-ilk-bolum",f"{BASE}/{slug}-1-bolum",
+                f"{BASE}/dizi/{slug}/bolumler/1-bolum",f"{BASE}/dizi/{slug}/bolumler/ilk-bolum"]
     return [f"{BASE}/{slug}/bolumler/{n}-bolum",f"{BASE}/{slug}/bolumler/{slug}-{n}-bolum",
-            f"{BASE}/{slug}-{n}-bolum",f"{BASE}/dizi/{slug}/bolumler/{n}-bolum"]
+            f"{BASE}/{slug}-{n}-bolum",f"{BASE}/dizi/{slug}/bolumler/{n}-bolum",
+            f"{BASE}/dizi/{slug}/bolumler/{slug}-{n}-bolum"]
+def linkleri_ayikla(t,slug,bolum,fragman):
+    # href + JSON icindeki tum slug'li yollar
+    yollar=set(re.findall(r'href=["\']([^"\']+)["\']',t,re.I))
+    yollar|=set(re.findall(r'["\']((?:https?://[^"\']*)?/[^"\']*'+re.escape(slug)+r'[^"\']*)["\']',t))
+    yeni=0
+    for href in yollar:
+        if slug not in href: continue
+        low=href.lower()
+        if "fragman" in low or "tanitim" in low:
+            if temiz(href) not in fragman: fragman.append(temiz(href))
+            continue
+        if any(k in low for k in ("sahne","ozet","on-izleme","galeri","haber")): continue
+        if "ilk-bolum" in low:
+            if 1 not in bolum: bolum[1]=temiz(href); yeni+=1
+            continue
+        m=re.search(r'(?:^|[-/])(\d+)-bolum',href)
+        if m and int(m.group(1)) not in bolum:
+            bolum[int(m.group(1))]=temiz(href); yeni+=1
+    return yeni
 def linkleri_topla(slug):
     bolum, fragman = {}, []
     for u in sayfalar(slug):
         r=get(u)
-        if not r: continue
-        t=html.unescape(r.text).replace("\\/","/")
-        for href in re.findall(r'href=["\']([^"\']+)["\']',t,re.I):
-            if slug not in href: continue
-            low=href.lower()
-            if "fragman" in low or "tanitim" in low:
-                if temiz(href) not in fragman: fragman.append(temiz(href))
-                continue
-            if any(k in low for k in ("sahne","ozet","on-izleme")): continue
-            if "ilk-bolum" in low:
-                bolum.setdefault(1,temiz(href)); continue
-            m=re.search(r'(?:^|[-/])(\d+)-bolum',href)
-            if m: bolum.setdefault(int(m.group(1)),temiz(href))
+        if r: linkleri_ayikla(html.unescape(r.text).replace("\\/","/"),slug,bolum,fragman)
         time.sleep(BEKLEME)
+    # SAYFALAMA: liste sadece son bolumleri gosteriyor, eskiler sonraki sayfada
+    for sayfa in range(2,11):
+        yeni=0
+        for kalip in ("{b}/{s}/bolumler?sayfa={p}","{b}/{s}/bolumler?page={p}",
+                      "{b}/{s}/bolumler?p={p}","{b}/dizi/{s}/bolumler?sayfa={p}"):
+            r=get(kalip.format(b=BASE,s=slug,p=sayfa))
+            if r:
+                yeni+=linkleri_ayikla(html.unescape(r.text).replace("\\/","/"),slug,bolum,fragman)
+            time.sleep(BEKLEME)
+        print(f"    Sayfa {sayfa}: +{yeni} bolum (toplam {len(bolum)})")
+        if yeni==0: break
     return bolum, fragman
 def bolumler(slug):
     found, fragmanlar = linkleri_topla(slug)
@@ -114,11 +139,13 @@ def main():
             else:
                 print(f"    Bolum {no} video yok -> {url}")
             time.sleep(BEKLEME)
-        # Bolum yoksa fragman al, bolum gelince fragman kendiliginden duser
         if not satir and fragmanlar:
-            for i,url in enumerate(fragmanlar[:3],1):
+            i=0
+            for url in fragmanlar:
+                if i>=3: break
                 v=m3u8(url,fragman=True)
                 if v:
+                    i+=1
                     satir.append(f'#EXTINF:-1 tvg-id="{slug}.{KANAL}" tvg-name="{isim_u} Fragman {i}" tvg-logo="{lg}" group-title="{grup}",{isim_u} - Fragman {i}')
                     satir.append(v); print(f"    Fragman {i} OK -> {url}")
                 time.sleep(BEKLEME)
