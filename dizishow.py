@@ -43,6 +43,27 @@ def getir(url: str) -> str:
         return ""
 
 
+def sitemap_adaylari(slug: str) -> list[str]:
+    kok = slug.split("-")[0]
+    bulunan: list[str] = []
+    for s_url in (
+        f"{BASE}/sitemap.xml",
+        f"{BASE}/sitemap-series.xml",
+        f"{BASE}/diziler",
+    ):
+        txt = getir(s_url)
+        if not txt:
+            continue
+        locs = re.findall(r"<loc>([^<]+)</loc>|href=[\"']([^\"']+)[\"']", txt, re.I)
+        for a, b in locs:
+            u = urljoin(BASE, (a or b).strip())
+            low = u.lower()
+            if slug in low or kok in low:
+                if u not in bulunan:
+                    bulunan.append(u)
+    return bulunan
+
+
 def bolum_linkleri(slug: str) -> list[tuple[int, str]]:
     adaylar = [
         f"{BASE}/dizi/tum_bolumler/{slug}",
@@ -90,12 +111,42 @@ def bolum_linkleri(slug: str) -> list[tuple[int, str]]:
             print(f"    Liste tuttu: {url} ({len(bulunan)} link)")
             break
 
+    if not bulunan:
+        for u in sitemap_adaylari(slug):
+            html = getir(u)
+            if not html:
+                continue
+            temiz = unquote(html.replace("\\/", "/").replace("&quot;", '"'))
+            for raw in re.findall(r"""href=["']([^"']+)["']""", temiz, re.I):
+                full = urljoin(BASE, raw)
+                low = full.lower()
+                if kok in low and "bolum" in low:
+                    bolum_m = re.search(r"(?:bolum[-_]?(\d+)|(\d+)[-_]?bolum)", low)
+                    if bolum_m:
+                        no = int(bolum_m.group(1) or bolum_m.group(2))
+                        bulunan[(1, no)] = full
+            if bulunan:
+                print(f"    Sitemap/dizin tuttu: {u} ({len(bulunan)} link)")
+                break
+
     return [(k[1], v) for k, v in sorted(bulunan.items())]
 
 
 def m3u8_bul(html: str) -> str | None:
     temiz = unquote(html.replace("\\/", "/").replace("\\u002F", "/"))
-    adaylar = re.findall(r"""https?://[^\s"'<>\\]+\.m3u8[^\s"'<>\\]*""", temiz)
+
+    # 1) Ciner imzalı (.m3u8?e=...&st=...) öncelikli
+    ciner = re.findall(
+        r"""https?://vmcdn\.ciner\.com\.tr/[^\s"'<>\\]+\.m3u8(?:\?[^\s"'<>\\]+)?""",
+        temiz,
+    )
+    if ciner:
+        ciner = [u.rstrip(".,);") for u in ciner]
+        ciner.sort(key=lambda u: ("st=" not in u, "e=" not in u))
+        return ciner[0]
+
+    # 2) Genel .m3u8 fallback
+    adaylar = re.findall(r"""https?://[^\s"'<>\\]+\.m3u8(?:\?[^\s"'<>\\]+)?""", temiz)
     adaylar = [a.rstrip(".,);") for a in adaylar]
     if not adaylar:
         return None
