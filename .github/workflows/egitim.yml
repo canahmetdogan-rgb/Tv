@@ -1,0 +1,56 @@
+name: EGITIM 5 SINIF M3U
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 */2 * * *'
+  push:
+    paths:
+      - 'streams_egitim.txt'
+      - 'egitim.py'
+      - '.github/workflows/egitim.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: egitim-m3u
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: yt-dlp kur
+        run: |
+          pip install -U yt-dlp
+          yt-dlp --version
+
+      - name: cookies.txt yaz
+        env:
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+        run: |
+          printf '%s' "$YT_COOKIES" > cookies.txt
+          echo "cookies.txt: $(wc -c < cookies.txt) byte"
+
+      - name: egitim.py calistir
+        run: python egitim.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          rm -f cookies.txt
+          git add egitim.m3u egitim_epg.xml
+          if git diff --cached --quiet; then
+            echo "Degisiklik yok"
+          else
+            git commit -m "egitim.m3u guncellendi"
+            git push
+          fi
