@@ -24060,6 +24060,8 @@ Efsane 6'lı (2015) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/he
 Forsaken (2015) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 İntikam Yolunda (2012) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Jonah Hex (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
+Şapkalı Kedi (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+Ray Gunn (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Tad and the Magic Lamp (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Minions & Monsters (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Oyuncak Hikayesi 5 (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
@@ -28584,6 +28586,10 @@ Alien Sniperess (?) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/powe
 02:22 (?) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 1... Frankie Go Boom (?) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 10 Things I Hate About You (?) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+Avengers:Doomsday (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+Your Mother Your Mother Your Mother (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+Heretic--Sapkın (2024) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+Drummer Boy (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Hold the Fort (2025) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 The Three Musketeers: Milady (2023) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Rebuilding (2025) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
