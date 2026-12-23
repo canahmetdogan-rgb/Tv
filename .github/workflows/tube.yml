@@ -1,0 +1,63 @@
+name: TUBEFILM
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 */2 * * *'
+  push:
+    paths:
+      - 'streams_film.txt'
+      - 'tubefilm.py'
+      - '.github/workflows/tubefilm.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ana-68-m3u
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Repo cek
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: yt-dlp kur
+        run: pip install -U yt-dlp
+
+      - name: cookies.txt yaz
+        env:
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+        run: |
+          printf '%s' "$YT_COOKIES" > cookies.txt
+          ls -lh cookies.txt
+
+      - name: tubefilm.py calistir
+        run: python tubefilm.py
+
+      - name: Kaydet
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ls -lh tubefilm.m3u tubefilm_epg.xml 68.m3u || true
+          grep -c '^#EXTINF' tubefilm.m3u || true
+          git add tubefilm.m3u tubefilm_epg.xml 68.m3u || true
+          if git diff --cached --quiet; then
+            echo "Degisiklik yok"
+          else
+            git commit -m "tubefilm guncellendi"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+          fi
