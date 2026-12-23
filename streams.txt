@@ -15,3 +15,7 @@ TRT|https://www.youtube.com/@NostaljiTRT | DIZI
 ÇOKLU HABER | https://www.youtube.com/watch?v=QXbvmSYFgxg | HABER
 RADYO | https://www.youtube.com/@gecesozlerimuzik/live | RADYO
 RADYO 2 | https://www.youtube.com/@evrekasound/live | RADYO
+JAZ | https://www.youtube.com/@SunlitCottageJazz/streams | RADYO
+RADYO 7 | https://www.youtube.com/@radyoyedi/streams | RADYO
+İLAHİ | https://www.youtube.com/@hazanproduksiyon/streams | RADYO
+RADYO | https://www.youtube.com/@Sazphoria/streams | RADYO
