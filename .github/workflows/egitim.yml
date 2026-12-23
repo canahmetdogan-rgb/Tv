@@ -50,7 +50,11 @@ jobs:
           git add egitim.m3u egitim_epg.xml
           if git diff --cached --quiet; then
             echo "Degisiklik yok"
-          else
-            git commit -m "egitim.m3u guncellendi"
-            git push
+            exit 0
           fi
+          git commit -m "egitim.m3u guncellendi"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && break
+            echo "Push olmadi, tekrar deneniyor $i"
+            sleep 10
+          done
