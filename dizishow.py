@@ -34,8 +34,8 @@ def getir(url: str) -> str:
         print(f"    {r.status_code} {len(r.text)} {r.url}")
         if r.status_code != 200:
             return ""
-        if "cf-mitigation" in r.text or "challenge-platform" in r.text:
-            print("    UYARI: Bot/WAF koruması algılandı")
+        if "challenge-platform" in r.text or "cf-mitigation" in r.text:
+            print("    UYARI: WAF/bot engeli")
             return ""
         return r.text
     except Exception as e:
@@ -60,20 +60,31 @@ def bolum_linkleri(slug: str) -> list[tuple[int, str]]:
         if not html:
             continue
         temiz = unquote(html.replace("\\/", "/").replace("&quot;", '"'))
-        aday_linkler = re.findall(r"""(?:href|url)["']?\s*[:=]\s*["']([^"']+)["']""", temiz, re.I)
+        aday_linkler = re.findall(
+            r"""(?:href|url)["']?\s*[:=]\s*["']([^"']+)["']""", temiz, re.I
+        )
 
         for raw in aday_linkler:
             full = urljoin(BASE, raw)
-            if kok not in full.lower():
+            low = full.lower()
+            if kok not in low:
                 continue
-            if not any(k in full.lower() for k in ("bolum", "fragman", "ozel", "dizi")):
+            if not any(k in low for k in ("bolum", "fragman", "ozel", "dizi")):
                 continue
-            sezon_m = re.search(r"sezon[-_](\d+)", full, re.I)
-            bolum_m = re.search(r"(?:bolum[-_]?(\d+)|(\d+)[-_]?bolum)", full, re.I)
+            sezon_m = re.search(r"sezon[-_](\d+)", low)
+            bolum_m = re.search(r"(?:bolum[-_]?(\d+)|(\d+)[-_]?bolum)", low)
             sezon = int(sezon_m.group(1)) if sezon_m else 1
             bolum_raw = (bolum_m.group(1) or bolum_m.group(2)) if bolum_m else None
             if bolum_raw:
                 bulunan[(sezon, int(bolum_raw))] = full
+
+        if not bulunan:
+            for raw in aday_linkler:
+                full = urljoin(BASE, raw)
+                low = full.lower()
+                if kok in low and ("ilk-bolum" in low or "fragman" in low):
+                    bulunan[(1, 1)] = full
+                    break
 
         if bulunan:
             print(f"    Liste tuttu: {url} ({len(bulunan)} link)")
@@ -104,8 +115,7 @@ def logo_bul(html: str) -> str:
 
 def eski_gruplari_temizle(icerik: str, gruplar: set[str]) -> list[str]:
     satirlar = icerik.splitlines()
-    cikti = []
-    i = 0
+    cikti, i = [], 0
     while i < len(satirlar):
         s = satirlar[i]
         if s.startswith("#EXTINF") and any(f'group-title="{g}"' in s for g in gruplar):
@@ -153,7 +163,7 @@ def main() -> None:
         print(f"    {ad}: {gelen}/{len(linkler)} bölüm yazıldı")
 
     if not tum:
-        print("\nHiç bölüm çıkmadı, dosyalar güncellenmedi.")
+        print("\nHiç bölüm çıkmadı, dosyalara dokunulmadı.")
         if not os.path.exists(CIKTI):
             with open(CIKTI, "w", encoding="utf-8") as f:
                 f.write("#EXTM3U\n")
