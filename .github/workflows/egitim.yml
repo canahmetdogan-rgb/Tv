@@ -52,7 +52,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           rm -f cookies.txt
-          git add egitim.m3u egitim_epg.xml
+          git add egitim.m3u egitim_epg.xml 68.m3u
           if git diff --cached --quiet; then
             echo "Degisiklik yok"
             exit 0
