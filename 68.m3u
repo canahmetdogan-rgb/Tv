@@ -24175,3 +24175,19 @@ https://kanaldvod.duhnet.tv/hls/V/Bd/daha17_bolum_25/daha17_bolum_25.smil/playli
 https://kanaldvod.duhnet.tv/hls/9/8O/doy_26blm/doy_26blm.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="daha-17.kanald" tvg-name="DAHA 17 30. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a0b708b6857e013a393b8de.jpg" group-title="🔳◆ DİZİ | DAHA 17 ⭕",DAHA 17 - 30. Bolum
 https://kanaldvod.duhnet.tv/hls/D/Du/doy_30blm_altbantli/doy_30blm_altbantli.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="sevdan-bir-ates.show" tvg-name="SEVDAN BIR ATES" tvg-logo="https://mo.ciner.com.tr/video/2026/10/14/ver1792225961/A8C2AC9A25DDC871ADE0BB9BB0595A20_630x314.jpg" group-title="🔳◆ DİZİ | SEVDAN BIR ATES ⭕",SEVDAN BIR ATES - 1. Bolum
+https://vmcdn.ciner.com.tr/ht/2026/10/14/A8C2AC9A25DDC871ADE0BB9BB0595A20.m3u8
+#EXTINF:-1 tvg-id="kizilcik-serbeti.show" tvg-name="KIZILCIK SERBETI" tvg-logo="https://mo.ciner.com.tr/video/2026/10/09/ver1791802945/6B5BD936748666C1383F1EF787B9B9CF_630x314.jpg" group-title="🔳◆ DİZİ | KIZILCIK SERBETI ⭕",KIZILCIK SERBETI - 5. Bolum
+https://vmcdn.ciner.com.tr/ht/2026/10/09/6B5BD936748666C1383F1EF787B9B9CF.m3u8
+#EXTINF:-1 tvg-id="kizilcik-serbeti.show" tvg-name="KIZILCIK SERBETI" tvg-logo="https://mo.ciner.com.tr/video/2026/12/18/ver1797628523/61D0B2309B7376B9F1483784D32DCF40_630x314.jpg" group-title="🔳◆ DİZİ | KIZILCIK SERBETI ⭕",KIZILCIK SERBETI - 152. Bolum
+https://vmcdn.ciner.com.tr/ht/2026/12/18/61D0B2309B7376B9F1483784D32DCF40.m3u8
+#EXTINF:-1 tvg-id="menekse.show" tvg-name="MENEKSE" tvg-logo="https://mo.ciner.com.tr/video/2026/12/11/ver1797500177/CF77E15BE32BE6A96AAF69063F0944F9_630x314.jpg" group-title="🔳◆ DİZİ | MENEKSE ⭕",MENEKSE - 1. Bolum
+https://vmcdn.ciner.com.tr/ht/2026/12/11/CF77E15BE32BE6A96AAF69063F0944F9.m3u8
+#EXTINF:-1 tvg-id="menekse.show" tvg-name="MENEKSE" tvg-logo="https://mo.ciner.com.tr/video/2026/12/09/ver1796828928/4DD5B025FF3EC0830727C7BAC914C93A_630x314.jpg" group-title="🔳◆ DİZİ | MENEKSE ⭕",MENEKSE - 4. Bolum
+https://vmcdn.ciner.com.tr/ht/2026/12/09/4DD5B025FF3EC0830727C7BAC914C93A.m3u8
+#EXTINF:-1 tvg-id="menekse.show" tvg-name="MENEKSE" tvg-logo="https://mo.ciner.com.tr/video/2026/12/10/ver1796915403/A1691230B730FA32660286CBECB288B0_630x314.jpg" group-title="🔳◆ DİZİ | MENEKSE ⭕",MENEKSE - 5. Bolum
+https://vmcdn.ciner.com.tr/ht/2026/12/10/A1691230B730FA32660286CBECB288B0.m3u8
+#EXTINF:-1 tvg-id="menekse.show" tvg-name="MENEKSE" tvg-logo="https://mo.ciner.com.tr/video/2026/12/11/ver1797001740/094DF9DEA318DE841FF0E778704D8C50_630x314.jpg" group-title="🔳◆ DİZİ | MENEKSE ⭕",MENEKSE - 6. Bolum
+https://vmcdn.ciner.com.tr/ht/2026/12/11/094DF9DEA318DE841FF0E778704D8C50.m3u8
+#EXTINF:-1 tvg-id="menekse.show" tvg-name="MENEKSE" tvg-logo="https://mo.ciner.com.tr/video/2026/12/14/ver1797261463/27EA82C2973F9F1576754438AF629FB7_630x314.jpg" group-title="🔳◆ DİZİ | MENEKSE ⭕",MENEKSE - 7. Bolum
+https://vmcdn.ciner.com.tr/ht/2026/12/14/27EA82C2973F9F1576754438AF629FB7.m3u8
