@@ -9,11 +9,14 @@ BASE = "https://www.startv.com.tr"
 HEDEF = "68.m3u"
 CIKTI = "dizistar.m3u"
 
-# İsteğe bağlı ortam değişkenleri:
-# SON_N_BOLUM=2   -> Sadece son N bölümü tarar (Playwright ile CI süresini kısaltmak için)
-# KULLAN_PLAYWRIGHT=1 -> requests bulamazsa Playwright ile Play tıklayıp mncdn m3u8 yakalar
+# Ortam değişkenleri:
+# SON_N_BOLUM=2        -> Her dizide yalnızca son N bölümü tarar (CI hızlandırma)
+# KULLAN_PLAYWRIGHT=1  -> requests bulamazsa Playwright ile Play tıklayıp mncdn m3u8 yakalar
+# DEBUG_NET=1          -> Playwright yakaladığı ağ isteklerini/yanıtlarını yazdırır
+# STARTV_PLAYER_API    -> İsteğe bağlı JSON/embed endpoint şablonu (örn. "...?url={url}")
 SON_N_BOLUM = int(os.environ.get("SON_N_BOLUM", "0") or "0")
 KULLAN_PLAYWRIGHT = os.environ.get("KULLAN_PLAYWRIGHT", "1").strip() == "1"
+DEBUG_NET = os.environ.get("DEBUG_NET", "0").strip() == "1"
 PLAYER_API_TEMPLATE = os.environ.get("STARTV_PLAYER_API", "").strip()
 
 DIZILER = [
@@ -111,7 +114,8 @@ def m3u8_playwright_bul(url: str) -> str:
         return ""
     try:
         from playwright.sync_api import sync_playwright
-    except ImportError:
+    except ImportError as e:
+        print(f"    Playwright yüklü değil: {e}")
         return ""
 
     yakalanan: list[str] = []
@@ -134,11 +138,37 @@ def m3u8_playwright_bul(url: str) -> str:
                 low = u.lower()
                 if any(k in low for k in reklam_desen):
                     return
+                if DEBUG_NET and any(k in low for k in ("m3u8", "mncdn", "player", "video", "stream", "api")):
+                    print(f"      [REQ] {req.method} {u}")
+                if ".m3u8" in low and ("mncdn.com" in low or "startv" in low):
+                    yakalanan.append(u)
+
+            def on_response(res):
+                u = res.url
+                low = u.lower()
+                if DEBUG_NET and any(k in low for k in ("m3u8", "mncdn", "player", "video", "stream", "api")):
+                    print(f"      [RES] {res.status} {u}")
                 if ".m3u8" in low and ("mncdn.com" in low or "startv" in low):
                     yakalanan.append(u)
 
             page.on("request", on_request)
+            page.on("response", on_response)
             page.goto(url, wait_until="domcontentloaded", timeout=35000)
+
+            # Çerez/reklam kapatma denemesi
+            for sel in [
+                "button:has-text('Kabul')",
+                "button:has-text('Tamam')",
+                "button[aria-label*='close' i]",
+                ".cookie-accept",
+            ]:
+                try:
+                    loc = page.locator(sel).first
+                    if loc.is_visible(timeout=800):
+                        loc.click(force=True)
+                        break
+                except Exception:
+                    pass
 
             # Ana sayfa ve iframe'lerde olası Play butonlarına tıkla
             hedefler = [page] + list(page.frames)
@@ -158,8 +188,8 @@ def m3u8_playwright_bul(url: str) -> str:
                     except Exception:
                         pass
 
-            # Reklam/pre-roll sonrası manifest isteğinin düşmesi için bekle
-            for _ in range(6):
+            # Pre-roll/reklam sonrası manifest isteğinin düşmesi için bekle
+            for _ in range(8):
                 if any("playlist.m3u8" in u.lower() and "st=" in u.lower() for u in yakalanan):
                     break
                 page.wait_for_timeout(2500)
