@@ -10,6 +10,7 @@ on:
       - 'dizistar.py'
       - 'dizishow.py'
       - 'diziatv.py'
+      - 'debug.py'
       - '.github/workflows/dizikanald.yml'
 
 permissions:
@@ -41,8 +42,14 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+      # 0) DEBUG - Star API + Show adresleri
+      - name: debug.py calistir
+        continue-on-error: true
+        run: python debug.py
+
       # 1) KANAL D
       - name: dizikanald.py calistir
+        if: always()
         continue-on-error: true
         run: python dizikanald.py
 
