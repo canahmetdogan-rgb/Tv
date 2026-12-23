@@ -1,4 +1,4 @@
-
+```yaml
 name: TUBEFILM
 
 on:
@@ -46,19 +46,19 @@ jobs:
           yt-dlp --version
           deno --version
 
-      - name: YouTube cookies dosyasi olustur
+      - name: Cookies dosyasi olustur
         env:
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
         run: |
           if [ -z "$YT_COOKIES" ]; then
-            echo "HATA: YT_COOKIES Secret bos veya tanimli degil!"
+            echo "HATA: YT_COOKIES Secret bos!"
             exit 1
           fi
 
           printf '%s' "$YT_COOKIES" > cookies.txt
 
           if [ ! -s cookies.txt ]; then
-            echo "HATA: cookies.txt olusturulamadi!"
+            echo "HATA: cookies.txt bos!"
             exit 1
           fi
 
@@ -66,21 +66,25 @@ jobs:
           wc -c < cookies.txt
 
       - name: tubefilm.py calistir
+        run: python tubefilm.py
+
+      - name: Cikti kontrol
         run: |
-          python tubefilm.py
+          test -s tubefilm.m3u
+          test -s tubefilm_epg.xml
+          test -s 68.m3u
+          echo "Tum cikti dosyalari hazir."
+          grep -c '^#EXTINF' tubefilm.m3u || true
 
       - name: Cookies dosyasini sil
         if: always()
         run: rm -f cookies.txt
 
-      - name: Kaydet
+      - name: GitHub kaydet
         if: success()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          ls -lh tubefilm.m3u tubefilm_epg.xml 68.m3u || true
-          grep -c '^#EXTINF' tubefilm.m3u || true
 
           git add tubefilm.m3u tubefilm_epg.xml 68.m3u
 
