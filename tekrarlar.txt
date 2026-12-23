@@ -38,6 +38,7 @@ Tin Soldier-Aksiyon-Gerilim (2025) -> https://raw.githubusercontent.com/GitLatte
 Inheritance (?) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Kar Kardeşliği-Society of the Snow (2023) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 The Life of Chuck (2024) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
+Heretic-Sapkın-Korku-Gerilim (2024) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Dublör (?) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Acımasız (?) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
 Anne (?) -> https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u
@@ -22464,6 +22465,8 @@ Seni Uzaktan Sevmek (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/
 Uzun Boylu Esmer Adam (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Aşk Şarkım (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Burke & Hare (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
+Ray Gunn (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
+Şapkalı Kedi (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Batman: Knightfall Part 1: Knightfall (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Oyuncak Hikayesi 5 (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Hoplayanlar (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
@@ -23526,6 +23529,7 @@ Zorlu Görev (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/he
 Sihirli Oyuncaklar (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Son Sirk (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Evrenin Askerleri 3: Yeniden Doğuş (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
+Avengers: Doomsday (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Kurtuluş Projesi (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Hope (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 İfşa Günü (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
@@ -23647,6 +23651,7 @@ Jakuzi Ekspres (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/
 Yukarıdaki Tehlike (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Superman/Batman: Kıyamet (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 ஓ.ம்: ஆபரேஷன் மோல் (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
+Your Mother Your Mother Your Mother (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Suç 101 (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 दृश्यम: आखिरी हिस्सा (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Citizen Vigilante (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
@@ -23977,6 +23982,7 @@ Sayfa 8 (2011) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/m
 Batman: Kırmızı Başlığın Altında (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Scooby Doo: Göl Canavarının Laneti (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Karanlık Yakında (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
+Drummer Boy (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Çatışma (2025) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Antlaşma (2023) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Batı Cephesinde Yeni Bir Şey Yok (2022) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
@@ -28588,6 +28594,8 @@ Alien Sniperess (?) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/powe
 10 Things I Hate About You (?) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Avengers:Doomsday (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Your Mother Your Mother Your Mother (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+Sense and Sensibility-Aşk ve Yaşam (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+Clika:Şöhretin Bedeli (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Heretic--Sapkın (2024) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Drummer Boy (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Hold the Fort (2025) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
