@@ -7,19 +7,22 @@ on:
   push:
     paths:
       - 'dizikanald.py'
+      - 'dizistar.py'
+      - 'dizishow.py'
+      - 'diziatv.py'
       - '.github/workflows/dizikanald.yml'
 
 permissions:
   contents: write
 
 concurrency:
-  group: dizikanald
+  group: ana-68-m3u
   cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
 
     steps:
       - name: Repo cek
@@ -33,23 +36,90 @@ jobs:
       - name: Paketleri kur
         run: pip install requests
 
-      - name: dizikanald.py calistir
-        run: python dizikanald.py
-
-      - name: Kontrol et
-        run: |
-          ls -lh dizikanald.m3u
-          grep -c '^#EXTINF' dizikanald.m3u || true
-          head -20 dizikanald.m3u
-
-      - name: Commit ve push
+      - name: Git ayar
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dizikanald.m3u 68.m3u
+
+      # 1) KANAL D
+      - name: dizikanald.py calistir
+        continue-on-error: true
+        run: python dizikanald.py
+
+      - name: Kanal D kaydet
+        if: always()
+        continue-on-error: true
+        run: |
+          ls -lh dizikanald.m3u 68.m3u || true
+          grep -c '^#EXTINF' dizikanald.m3u || true
+          git add dizikanald.m3u 68.m3u || true
           if git diff --cached --quiet; then
-            echo "Degisiklik yok, commit atlandi"
+            echo "Kanal D degisiklik yok"
           else
-            git commit -m "dizikanald.m3u guncellendi"
+            git commit -m "dizikanald guncellendi"
+            git pull --rebase || true
+            git push
+          fi
+
+      # 2) STAR
+      - name: dizistar.py calistir
+        if: always()
+        continue-on-error: true
+        run: python dizistar.py
+
+      - name: Star kaydet
+        if: always()
+        continue-on-error: true
+        run: |
+          ls -lh dizistar.m3u 68.m3u || true
+          grep -c '^#EXTINF' dizistar.m3u || true
+          git add dizistar.m3u 68.m3u || true
+          if git diff --cached --quiet; then
+            echo "Star degisiklik yok"
+          else
+            git commit -m "dizistar guncellendi"
+            git pull --rebase || true
+            git push
+          fi
+
+      # 3) SHOW
+      - name: dizishow.py calistir
+        if: always()
+        continue-on-error: true
+        run: python dizishow.py
+
+      - name: Show kaydet
+        if: always()
+        continue-on-error: true
+        run: |
+          ls -lh dizishow.m3u 68.m3u || true
+          grep -c '^#EXTINF' dizishow.m3u || true
+          git add dizishow.m3u 68.m3u || true
+          if git diff --cached --quiet; then
+            echo "Show degisiklik yok"
+          else
+            git commit -m "dizishow guncellendi"
+            git pull --rebase || true
+            git push
+          fi
+
+      # 4) ATV
+      - name: diziatv.py calistir
+        if: always()
+        continue-on-error: true
+        run: python diziatv.py
+
+      - name: ATV kaydet
+        if: always()
+        continue-on-error: true
+        run: |
+          ls -lh diziatv.m3u 68.m3u || true
+          grep -c '^#EXTINF' diziatv.m3u || true
+          git add diziatv.m3u 68.m3u || true
+          if git diff --cached --quiet; then
+            echo "ATV degisiklik yok"
+          else
+            git commit -m "diziatv guncellendi"
+            git pull --rebase || true
             git push
           fi
