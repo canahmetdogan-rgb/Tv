@@ -24233,6 +24233,8 @@ https://kanaldvod.duhnet.tv/hls/K/m5/doy_bolum28/doy_bolum28.smil/playlist.m3u8
 https://kanaldvod.duhnet.tv/hls/n/gI/d17_bolum_29_rev/d17_bolum_29_rev.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="daha-17.kanald" tvg-name="DAHA 17 30. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a0b708b6857e013a393b8de.jpg" group-title="🔳◆ DİZİ | DAHA 17 ⭕",DAHA 17 - 30. Bolum
 https://kanaldvod.duhnet.tv/hls/D/Du/doy_30blm_altbantli/doy_30blm_altbantli.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="adana-ayazi.atv" tvg-name="ADANA AYAZI Fragman 1" tvg-logo="" group-title="🔳◆ DİZİ | ADANA AYAZI ⭕",ADANA AYAZI - Fragman 1
+https://httxxkbiqd.erbvr.com/vms/3/0a/85/30a8561f-ec9a-4e13-a484-e0ac58571bce/30a8561f-ec9a-4e13-a484-e0ac58571bce_1080p_3000k.mp4
 #EXTINF:-1 tvg-id="alti-ustu-istanbul.atv" tvg-name="ALTI USTU ISTANBUL 1. Bolum" tvg-logo="" group-title="🔳◆ DİZİ | ALTI USTU ISTANBUL ⭕",ALTI USTU ISTANBUL - 1. Bolum
 https://httxxkbiqd.erbvr.com/vms/c/8c/65/c8c65e4b-900b-4e68-976f-c46b1af6db16/c8c65e4b-900b-4e68-976f-c46b1af6db16_1080p_3000k.mp4
 #EXTINF:-1 tvg-id="alti-ustu-istanbul.atv" tvg-name="ALTI USTU ISTANBUL 2. Bolum" tvg-logo="" group-title="🔳◆ DİZİ | ALTI USTU ISTANBUL ⭕",ALTI USTU ISTANBUL - 2. Bolum
@@ -24314,8 +24316,6 @@ https://httxxkbiqd.erbvr.com/vms/c/78/25/c78252cc-e9e9-41b4-816d-e1075530b45c/c7
 #EXTINF:-1 tvg-id="hamal.atv" tvg-name="HAMAL Fragman 1" tvg-logo="" group-title="🔳◆ DİZİ | HAMAL ⭕",HAMAL - Fragman 1
 https://httxxkbiqd.erbvr.com/vms/a/fb/47/afb47be0-abcb-4fa3-a250-11babcc159a1/afb47be0-abcb-4fa3-a250-11babcc159a1_1080p_3000k.mp4
 #EXTINF:-1 tvg-id="hamal.atv" tvg-name="HAMAL Fragman 2" tvg-logo="" group-title="🔳◆ DİZİ | HAMAL ⭕",HAMAL - Fragman 2
-https://httxxkbiqd.erbvr.com/vms/f/d2/df/fd2dff98-e4a0-45ef-a46c-295d7940dfb4/fd2dff98-e4a0-45ef-a46c-295d7940dfb4_1080p_3000k.mp4
-#EXTINF:-1 tvg-id="hamal.atv" tvg-name="HAMAL Fragman 3" tvg-logo="" group-title="🔳◆ DİZİ | HAMAL ⭕",HAMAL - Fragman 3
 https://httxxkbiqd.erbvr.com/vms/0/47/58/047587be-5f07-4ec5-a001-80e716881f14/047587be-5f07-4ec5-a001-80e716881f14_1080p_3000k.mp4
-#EXTINF:-1 tvg-id="adana-ayazi.atv" tvg-name="ADANA AYAZI Fragman 1" tvg-logo="" group-title="🔳◆ DİZİ | ADANA AYAZI ⭕",ADANA AYAZI - Fragman 1
-https://httxxkbiqd.erbvr.com/vms/3/0a/85/30a8561f-ec9a-4e13-a484-e0ac58571bce/30a8561f-ec9a-4e13-a484-e0ac58571bce_1080p_3000k.mp4
+#EXTINF:-1 tvg-id="hamal.atv" tvg-name="HAMAL Fragman 3" tvg-logo="" group-title="🔳◆ DİZİ | HAMAL ⭕",HAMAL - Fragman 3
+https://httxxkbiqd.erbvr.com/vms/0/bb/17/0bb17034-82b9-4de5-9c2a-741105f21246/0bb17034-82b9-4de5-9c2a-741105f21246_1080p_3000k.mp4
