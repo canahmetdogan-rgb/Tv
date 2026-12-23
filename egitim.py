@@ -8,35 +8,40 @@ GIRIS = "streams_egitim.txt"
 CIKTI = "egitim.m3u"
 EPG = "egitim_epg.xml"
 GRUP = "🎓◆ EĞİTİM | 5. SINIF"
+CLIENTS = ["android_vr", "ios", "tv", "web", "mweb"]
 
 def temiz_id(ad):
     ad = ad.lower().replace("ı","i").replace("ş","s").replace("ğ","g").replace("ü","u").replace("ö","o").replace("ç","c")
     return re.sub(r'[^a-z0-9]+','',ad)[:60] + ".youtube"
 
 def link_logo_al(url):
-    cmd = ["yt-dlp","-g",
-           "-f","best[height<=720][vcodec!=none][acodec!=none]/best[ext=mp4]/best",
-           "--print","%(thumbnail)s",
-           "--no-playlist","--no-warnings",
-           "--cookies","cookies.txt",
-           "--extractor-args","youtube:player_client=tv,ios,web",
-           url]
-    link, logo = None, ""
-    try:
-        r = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
-        for s in r.stdout.strip().splitlines():
-            s = s.strip()
-            if not s.startswith("http"):
-                continue
-            if "googlevideo" in s:
-                link = link or s
-            elif not logo:
-                logo = s
-        if not link:
-            print(r.stderr[-400:])
-    except Exception as e:
-        print(e)
-    return link, logo
+    for client in CLIENTS:
+        cmd = ["yt-dlp","-g",
+               "-f","18/22/best[height<=720][vcodec!=none][acodec!=none]/best",
+               "--print","%(thumbnail)s",
+               "--no-playlist","--no-warnings",
+               "--cookies","cookies.txt",
+               "--remote-components","ejs:github",
+               "--extractor-args",f"youtube:player_client={client}",
+               url]
+        link, logo = None, ""
+        try:
+            r = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
+            for s in r.stdout.strip().splitlines():
+                s = s.strip()
+                if not s.startswith("http"):
+                    continue
+                if "googlevideo" in s:
+                    link = link or s
+                elif not logo:
+                    logo = s
+            if link:
+                print(f"  client={client} oldu")
+                return link, logo
+            print(f"  client={client} olmadi")
+        except Exception as e:
+            print(f"  client={client} hata: {e}")
+    return None, ""
 
 def playlist_videolari(url):
     liste_id = parse_qs(urlparse(url).query).get("list", [None])[0]
@@ -59,6 +64,7 @@ def playlist_videolari(url):
             print(r.stderr[-600:])
     except Exception as e:
         print(e)
+    liste.reverse()
     print(f"  playlistte {len(liste)} video bulundu")
     return liste
 
