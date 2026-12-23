@@ -8,6 +8,8 @@ import requests
 BASE = "https://www.showtv.com.tr"
 HEDEF = "68.m3u"
 CIKTI = "dizishow.m3u"
+ESKILERI_KORU = True  # Yeni taramada düşen bölüm olursa eskisini kaybetmemek için
+
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -43,28 +45,77 @@ def getir(url: str) -> str:
         return ""
 
 
-def sitemap_adaylari(slug: str) -> list[str]:
-    kok = slug.split("-")[0]
-    bulunan: list[str] = []
-    for s_url in (
-        f"{BASE}/sitemap.xml",
-        f"{BASE}/sitemap-series.xml",
-        f"{BASE}/diziler",
-    ):
-        txt = getir(s_url)
-        if not txt:
+def link_cikart(html: str, kok: str, slug: str, hedef_dict: dict[tuple[int, int], str]) -> None:
+    temiz = unquote(html.replace("\\/", "/").replace("\\u002F", "/").replace("&quot;", '"'))
+    adaylar = re.findall(
+        r"""(?:href|url|canonical|link)["']?\s*[:=]\s*["']([^"'<>]+)["']""",
+        temiz,
+        re.I,
+    )
+    for raw in adaylar:
+        full = urljoin(BASE, raw.strip())
+        low = full.lower()
+        if "showtv.com.tr" not in low:
             continue
-        locs = re.findall(r"<loc>([^<]+)</loc>|href=[\"']([^\"']+)[\"']", txt, re.I)
-        for a, b in locs:
-            u = urljoin(BASE, (a or b).strip())
-            low = u.lower()
-            if slug in low or kok in low:
-                if u not in bulunan:
-                    bulunan.append(u)
-    return bulunan
+        if kok not in low and slug not in low:
+            continue
+        if any(k in low for k in ("fragman", "ozet", "teaser", "galeri", "foto", "haber")):
+            continue
+        if not any(k in low for k in ("bolum", "blm", "izle", "video", "dizi")):
+            continue
+
+        sezon_m = re.search(r"(?:sezon|season)[-_/]?(\d+)", low)
+        bolum_m = re.search(
+            r"(?:bolum|blm)[-_/]?(\d+)|(\d+)[-_](?:bolum|blm)|/(\d+)-bolum",
+            low,
+        )
+        if not bolum_m:
+            continue
+        sezon = int(sezon_m.group(1)) if sezon_m else 1
+        no = int(next(g for g in bolum_m.groups() if g is not None))
+        key = (sezon, no)
+        if key not in hedef_dict:
+            hedef_dict[key] = full
 
 
-def bolum_linkleri(slug: str) -> list[tuple[int, str]]:
+def sitemap_bolumleri(slug: str, kok: str, hedef_dict: dict[tuple[int, int], str]) -> None:
+    sitemap_adaylari = [
+        f"{BASE}/sitemap.xml",
+        f"{BASE}/sitemap_index.xml",
+        f"{BASE}/sitemap-series.xml",
+        f"{BASE}/sitemap-videos.xml",
+    ]
+    ziyaret = set()
+    kuyruk = list(sitemap_adaylari)
+
+    while kuyruk and len(ziyaret) < 15:
+        s_url = kuyruk.pop(0)
+        if s_url in ziyaret:
+            continue
+        ziyaret.add(s_url)
+        xml = getir(s_url)
+        if not xml:
+            continue
+        locs = [u.strip() for u in re.findall(r"<loc>\s*([^<]+?)\s*</loc>", xml, re.I)]
+        for loc in locs:
+            low = loc.lower()
+            if low.endswith(".xml"):
+                if any(k in low for k in ("video", "dizi", "series", "bolum", "show", "2026", "2025")):
+                    kuyruk.append(loc)
+                continue
+            if kok in low or slug in low:
+                if any(k in low for k in ("bolum", "blm", "izle", "video")):
+                    if "fragman" not in low and "ozet" not in low:
+                        bolum_m = re.search(r"(?:bolum|blm)[-_/]?(\d+)|(\d+)[-_](?:bolum|blm)", low)
+                        no = int(next(g for g in bolum_m.groups() if g is not None)) if bolum_m else 0
+                        if no > 0 and (1, no) not in hedef_dict:
+                            hedef_dict[(1, no)] = loc
+
+
+def bolum_linkleri(slug: str) -> list[tuple[int, int, str]]:
+    kok = slug.split("-")[0]
+    bulunan: dict[tuple[int, int], str] = {}
+
     adaylar = [
         f"{BASE}/dizi/tum_bolumler/{slug}",
         f"{BASE}/dizi/tum-bolumler/{slug}",
@@ -73,85 +124,62 @@ def bolum_linkleri(slug: str) -> list[tuple[int, str]]:
         f"{BASE}/dizi/{slug}",
         f"{BASE}/{slug}",
     ]
-    kok = slug.split("-")[0]
-    bulunan: dict[tuple[int, str], str] = {}
 
-    for url in adaylar:
+    # Sayfalı listeler için ilk birkaç sayfa
+    genis_adaylar = list(adaylar)
+    for base_u in adaylar[:4]:
+        for p in (2, 3, 4, 5):
+            genis_adaylar.append(f"{base_u}?page={p}")
+            genis_adaylar.append(f"{base_u}?sayfa={p}")
+
+    for url in genis_adaylar:
         html = getir(url)
         if not html:
             continue
-        temiz = unquote(html.replace("\\/", "/").replace("&quot;", '"'))
-        aday_linkler = re.findall(
-            r"""(?:href|url)["']?\s*[:=]\s*["']([^"']+)["']""", temiz, re.I
+        onceki = len(bulunan)
+        link_cikart(html, kok, slug, bulunan)
+        if len(bulunan) > onceki:
+            print(f"    +{len(bulunan) - onceki} link <- {url}")
+
+    if len(bulunan) < 5:
+        sitemap_bolumleri(slug, kok, bulunan)
+
+    return [(s, n, u) for (s, n), u in sorted(bulunan.items())]
+
+
+def m3u8_bul(html: str, sayfa_url: str) -> str | None:
+    kaynaklar = [html]
+
+    # Sayfa içindeki olası embed/iframe veya player JSON endpoint'leri
+    temiz_ilk = unquote(html.replace("\\/", "/").replace("\\u002F", "/"))
+    for extra_url in re.findall(
+        r"""https?://[^"'<>\s\\]*(?:player|embed|video|stream|config|api)[^"'<>\s\\]*""",
+        temiz_ilk,
+        re.I,
+    )[:3]:
+        if extra_url != sayfa_url and any(ext in extra_url.lower() for ext in ("embed", "player", "config", "json")):
+            ek = getir(extra_url)
+            if ek:
+                kaynaklar.append(ek)
+
+    for ham in kaynaklar:
+        temiz = unquote(ham.replace("\\/", "/").replace("\\u002F", "/"))
+        ciner = re.findall(
+            r"""https?://vmcdn\.ciner\.com\.tr/[^\s"'<>\\]+\.m3u8(?:\?[^\s"'<>\\]+)?""",
+            temiz,
         )
+        if ciner:
+            ciner = [u.rstrip(".,);") for u in ciner]
+            ciner.sort(key=lambda u: ("st=" not in u, "e=" not in u))
+            return ciner[0]
 
-        for raw in aday_linkler:
-            full = urljoin(BASE, raw)
-            low = full.lower()
-            if kok not in low:
-                continue
-            if not any(k in low for k in ("bolum", "fragman", "ozel", "dizi")):
-                continue
-            sezon_m = re.search(r"sezon[-_](\d+)", low)
-            bolum_m = re.search(r"(?:bolum[-_]?(\d+)|(\d+)[-_]?bolum)", low)
-            sezon = int(sezon_m.group(1)) if sezon_m else 1
-            bolum_raw = (bolum_m.group(1) or bolum_m.group(2)) if bolum_m else None
-            if bolum_raw:
-                bulunan[(sezon, int(bolum_raw))] = full
+        adaylar = re.findall(r"""https?://[^\s"'<>\\]+\.m3u8(?:\?[^\s"'<>\\]+)?""", temiz)
+        if adaylar:
+            adaylar = [u.rstrip(".,);") for u in adaylar]
+            adaylar.sort(key=lambda x: ("chunklist" in x, "playlist" not in x and "master" not in x))
+            return adaylar[0]
 
-        if not bulunan:
-            for raw in aday_linkler:
-                full = urljoin(BASE, raw)
-                low = full.lower()
-                if kok in low and ("ilk-bolum" in low or "fragman" in low):
-                    bulunan[(1, 1)] = full
-                    break
-
-        if bulunan:
-            print(f"    Liste tuttu: {url} ({len(bulunan)} link)")
-            break
-
-    if not bulunan:
-        for u in sitemap_adaylari(slug):
-            html = getir(u)
-            if not html:
-                continue
-            temiz = unquote(html.replace("\\/", "/").replace("&quot;", '"'))
-            for raw in re.findall(r"""href=["']([^"']+)["']""", temiz, re.I):
-                full = urljoin(BASE, raw)
-                low = full.lower()
-                if kok in low and "bolum" in low:
-                    bolum_m = re.search(r"(?:bolum[-_]?(\d+)|(\d+)[-_]?bolum)", low)
-                    if bolum_m:
-                        no = int(bolum_m.group(1) or bolum_m.group(2))
-                        bulunan[(1, no)] = full
-            if bulunan:
-                print(f"    Sitemap/dizin tuttu: {u} ({len(bulunan)} link)")
-                break
-
-    return [(k[1], v) for k, v in sorted(bulunan.items())]
-
-
-def m3u8_bul(html: str) -> str | None:
-    temiz = unquote(html.replace("\\/", "/").replace("\\u002F", "/"))
-
-    # 1) Ciner imzalı (.m3u8?e=...&st=...) öncelikli
-    ciner = re.findall(
-        r"""https?://vmcdn\.ciner\.com\.tr/[^\s"'<>\\]+\.m3u8(?:\?[^\s"'<>\\]+)?""",
-        temiz,
-    )
-    if ciner:
-        ciner = [u.rstrip(".,);") for u in ciner]
-        ciner.sort(key=lambda u: ("st=" not in u, "e=" not in u))
-        return ciner[0]
-
-    # 2) Genel .m3u8 fallback
-    adaylar = re.findall(r"""https?://[^\s"'<>\\]+\.m3u8(?:\?[^\s"'<>\\]+)?""", temiz)
-    adaylar = [a.rstrip(".,);") for a in adaylar]
-    if not adaylar:
-        return None
-    adaylar.sort(key=lambda x: ("chunklist" in x, "playlist" not in x and "master" not in x))
-    return adaylar[0]
+    return None
 
 
 def logo_bul(html: str) -> str:
@@ -162,6 +190,20 @@ def logo_bul(html: str) -> str:
         re.I,
     )
     return (m.group(1) or m.group(2)) if m else ""
+
+
+def onceki_kayitlari_oku(dosya: str) -> dict[str, tuple[str, str]]:
+    """Döndürür: {extinf_satiri: (extinf, url)}"""
+    if not os.path.exists(dosya):
+        return {}
+    satirlar = open(dosya, encoding="utf-8", errors="ignore").read().splitlines()
+    kayitlar = {}
+    for i in range(len(satirlar) - 1):
+        if satirlar[i].startswith("#EXTINF") and satirlar[i + 1].startswith("http"):
+            m = re.search(r",(.+)$", satirlar[i])
+            anahtar = m.group(1).strip() if m else satirlar[i]
+            kayitlar[anahtar] = (satirlar[i], satirlar[i + 1].strip())
+    return kayitlar
 
 
 def eski_gruplari_temizle(icerik: str, gruplar: set[str]) -> list[str]:
@@ -185,6 +227,7 @@ def eski_gruplari_temizle(icerik: str, gruplar: set[str]) -> list[str]:
 
 
 def main() -> None:
+    onceki = onceki_kayitlari_oku(CIKTI) if ESKILERI_KORU else {}
     tum = []
     gruplar = set()
 
@@ -199,25 +242,30 @@ def main() -> None:
             continue
 
         gelen = 0
-        for no, link_url in linkler:
+        for sezon, no, link_url in linkler:
+            baslik = f"{ad} - {no}. Bolum" if sezon == 1 else f"{ad} - S{sezon}E{no}"
             html = getir(link_url)
-            stream = m3u8_bul(html) if html else None
-            if not stream:
-                print(f"    {no}. Bölüm m3u8 yok: {link_url}")
-                continue
-            logo = logo_bul(html)
-            tum.append(
-                f'#EXTINF:-1 tvg-id="{slug}.show" tvg-name="{ad}" '
-                f'tvg-logo="{logo}" group-title="{grup}",{ad} - {no}. Bolum\n{stream}'
-            )
-            gelen += 1
-        print(f"    {ad}: {gelen}/{len(linkler)} bölüm yazıldı")
+            stream = m3u8_bul(html, link_url) if html else None
+
+            if stream:
+                logo = logo_bul(html)
+                extinf = (
+                    f'#EXTINF:-1 tvg-id="{slug}.show" tvg-name="{ad}" '
+                    f'tvg-logo="{logo}" group-title="{grup}",{baslik}'
+                )
+                tum.append(f"{extinf}\n{stream}")
+                gelen += 1
+            elif ESKILERI_KORU and baslik in onceki:
+                old_ext, old_url = onceki[baslik]
+                tum.append(f"{old_ext}\n{old_url}")
+                print(f"    {baslik}: yeni m3u8 yok, önceki kayıt korundu")
+            else:
+                print(f"    {baslik}: m3u8 yok ({link_url})")
+
+        print(f"    {ad}: {gelen}/{len(linkler)} yeni bölüm yazıldı")
 
     if not tum:
         print("\nHiç bölüm çıkmadı, dosyalara dokunulmadı.")
-        if not os.path.exists(CIKTI):
-            with open(CIKTI, "w", encoding="utf-8") as f:
-                f.write("#EXTM3U\n")
         return
 
     with open(CIKTI, "w", encoding="utf-8") as f:
@@ -228,7 +276,7 @@ def main() -> None:
     with open(HEDEF, "w", encoding="utf-8") as f:
         f.write("\n".join(temiz) + "\n" + "\n".join(tum) + "\n")
 
-    print(f"\n✅ {CIKTI} + {HEDEF}: toplam {len(tum)} bölüm")
+    print(f"\n✅ {CIKTI} + {HEDEF}: toplam {len(tum)} kayıt")
 
 
 if __name__ == "__main__":
