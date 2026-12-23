@@ -28,6 +28,8 @@ jobs:
     steps:
       - name: Repo cek
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Python kur
         uses: actions/setup-python@v5
@@ -35,7 +37,9 @@ jobs:
           python-version: '3.11'
 
       - name: Paketleri kur
-        run: pip install requests
+        run: |
+          pip install requests playwright
+          playwright install --with-deps chromium
 
       - name: Git ayar
         run: |
@@ -64,8 +68,8 @@ jobs:
             echo "Kanal D degisiklik yok"
           else
             git commit -m "dizikanald guncellendi"
-            git pull --rebase || true
-            git push
+            git pull --rebase origin main || true
+            git push origin HEAD:main
           fi
 
       # 2) STAR
@@ -85,8 +89,8 @@ jobs:
             echo "Star degisiklik yok"
           else
             git commit -m "dizistar guncellendi"
-            git pull --rebase || true
-            git push
+            git pull --rebase origin main || true
+            git push origin HEAD:main
           fi
 
       # 3) SHOW
@@ -106,8 +110,8 @@ jobs:
             echo "Show degisiklik yok"
           else
             git commit -m "dizishow guncellendi"
-            git pull --rebase || true
-            git push
+            git pull --rebase origin main || true
+            git push origin HEAD:main
           fi
 
       # 4) ATV
@@ -127,6 +131,6 @@ jobs:
             echo "ATV degisiklik yok"
           else
             git commit -m "diziatv guncellendi"
-            git pull --rebase || true
-            git push
+            git pull --rebase origin main || true
+            git push origin HEAD:main
           fi
