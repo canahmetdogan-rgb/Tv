@@ -8,7 +8,7 @@ GIRIS = "streams_egitim.txt"
 CIKTI = "egitim.m3u"
 EPG = "egitim_epg.xml"
 HEDEF = "68.m3u"
-GRUP = "📚◆ EĞİTİM | 5. MATEMATİK ⭕"
+GRUP = "📚◆ EĞİTİM | MATEMATİK ⭕"
 CLIENTS = ["android_vr", "ios", "tv", "web", "mweb"]
 
 def temiz_id(ad):
