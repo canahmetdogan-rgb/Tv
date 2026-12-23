@@ -27,10 +27,15 @@ jobs:
         with:
           python-version: '3.12'
 
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
       - name: yt-dlp kur
         run: |
-          pip install -U yt-dlp
+          pip install -U "yt-dlp[default]" bgutil-ytdlp-pot-provider
           yt-dlp --version
+          deno --version
 
       - name: cookies.txt yaz
         env:
