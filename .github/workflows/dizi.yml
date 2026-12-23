@@ -1,0 +1,55 @@
+name: DIZILER
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 */6 * * *'
+  push:
+    paths:
+      - 'dizikanald.py'
+      - '.github/workflows/dizikanald.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dizikanald
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Repo cek
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Paketleri kur
+        run: pip install requests
+
+      - name: dizikanald.py calistir
+        run: python dizikanald.py
+
+      - name: Kontrol et
+        run: |
+          ls -lh dizikanald.m3u
+          grep -c '^#EXTINF' dizikanald.m3u || true
+          head -20 dizikanald.m3u
+
+      - name: Commit ve push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dizikanald.m3u
+          if git diff --cached --quiet; then
+            echo "Degisiklik yok, commit atlandi"
+          else
+            git commit -m "dizikanald.m3u guncellendi"
+            git push
+          fi
