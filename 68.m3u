@@ -339,14 +339,14 @@ https://andro.lordy269.click/checklist/androstreamliveexn7.m3u8
 #MIRTI68-MAHSUN-ID:androstreamliveexn2
 #EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
 https://andro.lordy269.click/checklist/androstreamliveexn2.m3u8
-#EXTINF:-1 tvg-id="Eurosport 2 HD" tvg-name="Euro Sport 2 ᵐ⭕" tvg-logo="https://i.imgur.com/OqdfQmw.png" group-title="🟩◆ SPOR 🏟️" tvg-rec="3",Euro Sport 2 ᵐ⭕
+#EXTINF:-1 tvg-id="Eurosport 2 HD" tvg-logo="https://i.imgur.com/OqdfQmw.png" group-title="🟩◆ SPOR 🏟️",Euro Sport 2 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivees2
-#EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
-https://andro.lordy269.click/checklist/androstreamlivees2.m3u8
-#EXTINF:-1 tvg-id="Eurosport 1 HD" tvg-name="Euro Sport 1 ᵐ⭕" tvg-logo="https://i.imgur.com/OqdfQmw.png" group-title="🟩◆ SPOR 🏟️" tvg-rec="3",Euro Sport 1 ᵐ⭕
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivees2.m3u8
+#EXTINF:-1 tvg-id="Eurosport 1 HD" tvg-logo="https://i.imgur.com/OqdfQmw.png" group-title="🟩◆ SPOR 🏟️",Euro Sport 1 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivees1
-#EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
-https://andro.lordy269.click/checklist/androstreamlivees1.m3u8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivees1.m3u8
 #EXTINF:-1 tvg-id="Smart Spor 2 HD" tvg-name="Smart Sport 2 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunsmart.jpg" group-title="🟩◆ SPOR 🏟️" tvg-rec="3",Smart Sport 2 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivesm2
 #EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
@@ -355,18 +355,22 @@ https://andro.lordy269.click/checklist/androstreamlivesm2.m3u8
 #MIRTI68-MAHSUN-ID:androstreamlivesm1
 #EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
 https://andro.lordy269.click/checklist/androstreamlivesm1.m3u8
-#EXTINF:-1 tvg-name="trtspor.tr" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/59f19761cfef0b221f7da860" group-title="🟩◆ SPOR 🏟️",TRT SPOR
-https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="trtspor" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/59f19761cfef0b221f7da860" group-title="🟩◆ SPOR 🏟️",TRT SPOR
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetrts.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR YILDIZ" tvg-name="trtspor 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9PC5LDX9wIw6VZ_0z3TbHREYf7AjDiCqhNpaemIBZ3JkaXqbNqUmaaQU&s=10" group-title="🟩◆ SPOR 🏟️",TRT SPOR ⭐
 https://tv-trtspor2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-name="aspor" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/591d9004d6f43975c9cf23bf" group-title="🟩◆ SPOR 🏟️",A SPOR
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1 tvg-name="HT Spor" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLbqhksCyoiAOo5ES6EtYnRvjog_dhDxrEUjb-MTk92g&s=10" group-title="🟩◆ SPOR 🏟️",HT SPOR
-https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 tvg-id="aspor" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/591d9004d6f43975c9cf23bf" group-title="🟩◆ SPOR 🏟️",A SPOR
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveas.m3u8
+#EXTINF:-1 tvg-id="htspor" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLbqhksCyoiAOo5ES6EtYnRvjog_dhDxrEUjb-MTk92g&s=10" group-title="🟩◆ SPOR 🏟️",HT SPOR
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveht.m3u8
 #EXTINF:-1 tvg-id="fbtv" tvg-name="fbtv" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/59f19761cfef0b221f7da880" group-title="🟩◆ SPOR 🏟️",FB
 https://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl9rG2-k-az7z6IzeoTZZR21Fl4fa3FtrN9JhsbVOApw&s=10" group-title="🟩◆ SPOR 🏟️",CBC SPORT
-http://ott.teleport.az/server33/hls/cbc_sport.m3u8?st=AzGSZjk1DpXY1SLc1m4OvA&e=1676581573
+#EXTINF:-1 tvg-id="cbcsport" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl9rG2-k-az7z6IzeoTZZR21Fl4fa3FtrN9JhsbVOApw&s=10" group-title="🟩◆ SPOR 🏟️",CBC SPORT
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivecbcs.m3u8
 #EXTINF:-1 tvg-id="taytv" tvg-name="taytv" tvg-logo="https://i.ibb.co/s9wjrBVj/images-2.jpg" group-title="🟩◆ SPOR 🏟️",TJK TV
 https://tjktv-live.tjk.org/tjktv.m3u8
 #EXTINF:-1 tvg-logo="https://kuzeyboruspor.com/wp-content/uploads/2025/07/cropped-logo.png" group-title="🟩◆ SPOR 🏟️",KUZEYBORUSPOR▶️
@@ -375,10 +379,73 @@ https://mirti68.alwaysdata.net/yt/stream.php?c=kuzeyboru
 https://mirti68.alwaysdata.net/yt/stream.php?c=maxipipe
 #EXTINF:-1 tvg-name="beinsports haber.tr" tvg-logo="https://i.imgur.com/t35jTCt.jpeg" group-title="🟩◆ SPOR 🏟️",beIN SPORTS HABER
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:88:CC:0E&stream=988864&extension=ts&play_token=6k77AngOgl
-#EXTINF:-1 tvg-id="beinsports 1.tr" tvg-name="beIN SPORTS 1ᵁᴴᴰ ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 1ᵁᴴᴰ ᵐ⭕
+#EXTINF:-1 tvg-id="smartspor1" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Smart Spor 1
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivesm1.m3u8
+#EXTINF:-1 tvg-id="smartspor2" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Smart Spor 2
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivesm2.m3u8
+#EXTINF:-1 tvg-id="idmantv" tvg-logo="" group-title="🟩◆ SPOR 🏟️",IDMAN TV
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveidm.m3u8
+#EXTINF:-1 tvg-id="trt1" tvg-logo="" group-title="🟩◆ SPOR 🏟️",TRT 1
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetrt1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",TRT Spor Yıldız
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetrtsy.m3u8
+#EXTINF:-1 tvg-id="atv" tvg-logo="" group-title="🟩◆ SPOR 🏟️",ATV
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveatv.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",A2
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivea2.m3u8
+#EXTINF:-1 tvg-id="nbatv" tvg-logo="" group-title="🟩◆ SPOR 🏟️",NBA TV
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivenba.m3u8
+#EXTINF:-1 tvg-id="tv85" tvg-logo="" group-title="🟩◆ SPOR 🏟️",TV8.5
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetv85.m3u8
+#EXTINF:-1 tvg-id="fbtv" tvg-logo="" group-title="🟩◆ SPOR 🏟️",FB TV
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivefb.m3u8
+#EXTINF:-1 tvg-id="gstv" tvg-logo="" group-title="🟩◆ SPOR 🏟️",GS TV
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivegs.m3u8
+#EXTINF:-1 tvg-id="sportstv" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Sports TV
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivesptstv.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 1
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 2
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn2.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 3
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn3.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 4
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn4.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 5
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn5.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 6
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn6.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 7
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn7.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPOR 🏟️",Exxen Sports 8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamliveexn8.m3u8
+#EXTINF:-1 tvg-id="beinsports 1.tr" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 1ᵁᴴᴰ ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamliveexn1
-#EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
-https://andro.lordy269.click/checklist/androstreamliveexn1.m3u8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebs1.m3u8
 #EXTINF:-1 tvg-id="beinsports 1.tr" tvg-name="beIN SPORTS 1ˢᴰᵐ⭕" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 1ˢᴰᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamliveexn
 #EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
@@ -391,30 +458,30 @@ https://andro.lordy269.click/checklist/androstreamlivebs1.m3u8
 #MIRTI68-MAHSUN-ID:androstreamlivebiraz1
 #EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
 https://andro.lordy269.click/checklist/androstreamlivebiraz1.m3u8
-#EXTINF:-1 tvg-id="beinsports 2.tr" tvg-name="beIN SPORTS 2 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 2 ᵐ⭕
+#EXTINF:-1 tvg-id="beinsports 2.tr" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 2 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivebs2
-#EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
-https://andro.lordy269.click/checklist/androstreamlivebs2.m3u8
-#EXTINF:-1 tvg-id="beinsports 3.tr" tvg-name="beIN SPORTS 3 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 3 ᵐ⭕
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebs2.m3u8
+#EXTINF:-1 tvg-id="beinsports 3.tr" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 3 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivebs3
-#EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
-https://andro.lordy269.click/checklist/androstreamlivebs3.m3u8
-#EXTINF:-1 tvg-id="beinsports 4.tr" tvg-name="beIN SPORTS 4 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 4 ᵐ⭕
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebs3.m3u8
+#EXTINF:-1 tvg-id="beinsports 4.tr" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 4 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivebs4
-#EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
-https://andro.lordy269.click/checklist/androstreamlivebs4.m3u8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebs4.m3u8
 #EXTINF:-1 tvg-id="beinsports 5.tr" tvg-name="beIN SPORTS 5 v⭕" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS 5 v⭕
 #MIRTI68-MAHSUN-ID:androstreamlivebs5
 #EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
 https://andro.lordy269.click/checklist/androstreamlivebs5.m3u8
-#EXTINF:-1 tvg-id="beIN SPORTS max 2.tr" tvg-name="beIN SPORTS Max 2 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS Max 2 ᵐ⭕
+#EXTINF:-1 tvg-id="beIN SPORTS max 2.tr" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS Max 2 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivebsm2
-#EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
-https://andro.lordy269.click/checklist/androstreamlivebsm2.m3u8
-#EXTINF:-1 tvg-id="beIN Sports MAX 1.tr" tvg-name="beIN SPORTS Max 1 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥" tvg-rec="3",beIN SPORTS Max 1 ᵐ⭕
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebsm2.m3u8
+#EXTINF:-1 tvg-id="beIN Sports MAX 1.tr" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunbein.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS Max 1 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivebsm1
-#EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
-https://andro.lordy269.click/checklist/androstreamlivebsm1.m3u8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebsm1.m3u8
 #EXTINF:-1 tvg-id="beinsports1" tvg-name="beinsports1" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mirtispor1_final.png" group-title="🟩◆  beIN SPORTS 🖥",GÜNÜN MAÇI
 https://1019.245109.xyz:80/emre46@vip/maltepe.0407@26/453028
 #EXTINF:-1 tvg-id="beinsports1" tvg-name="beinsports1" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mirtispor.png" group-title="🟩◆  beIN SPORTS 🖥" http-referrer="https://ardaspor43.top/" referrer="https://ardaspor43.top/",beIN SPORTS 1
@@ -428,8 +495,9 @@ http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_2/index.m3u8
 http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_3/index.m3u8
 #EXTINF:-1 tvg-id="beinsports4" tvg-name="beinsports4" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mirtispor.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 4ᶠʰᵈ
 http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_4/index.m3u8
-#EXTINF:-1 tvg-id="beinsports5" tvg-name="beinsports5" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mirtispor.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 5ᶠʰᵈ
-http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_5/index.m3u8
+#EXTINF:-1 tvg-id="beinsports5" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mirtispor.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 5ᶠʰᵈ
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivebs5.m3u8
 #EXTINF:-1 tvg-id="beinsports6" tvg-name="beinsports6" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mirtispor.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 6ᶠʰᵈ
 http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_6/index.m3u8
 #EXTINF:-1 tvg-id="beinsports7" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mirtispor.jpg" group-title="🟩◆  beIN SPORTS 🖥",beIN SPORTS 7ᶠʰᵈ
@@ -642,14 +710,14 @@ http://xbyte.lxi.be/vavo.php?ID=4000315601
 http://xbyte.lxi.be/vavo.php?ID=4071474743
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/beinsport2.png" group-title="🟩◆  beIN SPORTS 📡",BEIN SPORTS MAX 2 FHD (1)
 http://xbyte.lxi.be/vavo.php?ID=3407936242
-#EXTINF:-1 tvg-id="ssport" tvg-name="S SPORT ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",S SPORT ᵐ⭕
+#EXTINF:-1 tvg-id="ssport" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamliveexn8
-#EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
-https://andro.lordy269.click/checklist/androstreamliveexn8.m3u8
-#EXTINF:-1 tvg-id="S Sport" tvg-name="S SPORT 2 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",S SPORT 2 ᵐ⭕
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivess1.m3u8
+#EXTINF:-1 tvg-id="S Sport" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT 2 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamliveexn6
-#EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
-https://andro.lordy269.click/checklist/androstreamliveexn6.m3u8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivess2.m3u8
 #EXTINF:-1 tvg-id="S Sport Plus HD" tvg-name="S SPORT + ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",S SPORT + ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamliveexn5
 #EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
@@ -710,14 +778,14 @@ https://andro.lordy269.click/checklist/androstreamlivets3.m3u8
 #MIRTI68-MAHSUN-ID:androstreamlivets2
 #EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
 https://andro.lordy269.click/checklist/androstreamlivets2.m3u8
-#EXTINF:-1 tvg-id="Tivibu Spor 1 HD" tvg-name="Tivibu SPOR 1 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsuntivibu.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",Tivibu SPOR 1 ᵐ⭕
+#EXTINF:-1 tvg-id="Tivibu Spor 1 HD" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsuntivibu.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tivibu SPOR 1 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivets1
-#EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
-https://andro.lordy269.click/checklist/androstreamlivets1.m3u8
-#EXTINF:-1 tvg-id="Tivibu Spor HD" tvg-name="Tivibu SPOR ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsuntivibu.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",Tivibu SPOR ᵐ⭕
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivets1.m3u8
+#EXTINF:-1 tvg-id="Tivibu Spor HD" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsuntivibu.jpg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tivibu SPOR ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivets
-#EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
-https://andro.lordy269.click/checklist/androstreamlivets.m3u8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivets.m3u8
 #EXTINF:-1 tvg-id="S Sport 2 HD" tvg-name="S SPORTS 2 ᵐ⭕" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mahsunssport.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽" tvg-rec="3",S SPORTS 2 ᵐ⭕
 #MIRTI68-MAHSUN-ID:androstreamlivess2
 #EXTVLCOPT:http-referrer=https://mahsunsports18.xyz/
@@ -746,6 +814,45 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=879142&exte
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=879143&extension=ts&play_token=yyY2TJjrQ2
 #EXTINF:-1 tvg-id="tabii.spor" tvg-logo="https://i.imgur.com/ygoD3OK.jpeg" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",TABII SPOR 6
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=879144&extension=ts&play_token=wumuCDaShy
+#EXTINF:-1 tvg-id="ssportplus" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S Sport Plus
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivessplus1.m3u8
+#EXTINF:-1 tvg-id="tivibuspor2" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tivibu Spor 2
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivets2.m3u8
+#EXTINF:-1 tvg-id="tivibuspor3" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tivibu Spor 3
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivets3.m3u8
+#EXTINF:-1 tvg-id="tivibuspor4" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tivibu Spor 4
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivets4.m3u8
+#EXTINF:-1 tvg-id="tabiispor" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabii Spor
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabi Spor 1
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabi Spor 2
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb2.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabi Spor 3
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb3.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabi Spor 4
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb4.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabi Spor 5
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb5.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabi Spor 6
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb6.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabi Spor 7
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb7.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",Tabi Spor 8
+#EXTVLCOPT:http-referrer=https://kralbozguncu.xyz/
+https://andro.fatherhasarrived.site/checklist/androstreamlivetb8.m3u8
 #EXTINF:-1 tvg-id="bein sports 1.tr" tvg-name="bein sports 1.tr" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/mirtispor1_final.png" group-title="🟩◆ GOLLER ⭕",beIN SPORTS 1 Mırtıspor (copy)
 https://mirti-spor-2026.fly.dev/cam0/index.m3u8
 #EXTINF:-1 tvg-name="kontv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfmx0YJL0grB-TZc5hu0LNaF_qszzKZzhscDqVUk7lOw&s" group-title="🟧◆  YEREL 🏘️",▶️ AKSARAY BELEDİYE
