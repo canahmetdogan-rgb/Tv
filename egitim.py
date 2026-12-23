@@ -19,7 +19,7 @@ def link_logo_al(url):
         cmd = ["yt-dlp","-g",
                "-f","18/22/best[height<=720][vcodec!=none][acodec!=none]/best",
                "--print","%(thumbnail)s",
-               "--no-playlist","--no-warnings",
+               "--no-playlist",
                "--cookies","cookies.txt",
                "--remote-components","ejs:github",
                "--extractor-args",f"youtube:player_client={client}",
@@ -38,7 +38,7 @@ def link_logo_al(url):
             if link:
                 print(f"  client={client} oldu")
                 return link, logo
-            print(f"  client={client} olmadi")
+            print(f"  client={client} olmadi: {r.stderr.strip()[-300:]}")
         except Exception as e:
             print(f"  client={client} hata: {e}")
     return None, ""
@@ -84,6 +84,7 @@ for satir in open(GIRIS, encoding="utf-8"):
             kanallar.append((isim, logo, link))
         else:
             print(f"[{isim}] bulunamadı")
+            break
 
 gorulen = {}
 with open(CIKTI, "w", encoding="utf-8") as out:
