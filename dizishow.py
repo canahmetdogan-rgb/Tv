@@ -1,13 +1,21 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-import requests, re, os
-from urllib.parse import urljoin, unquote
+import os
+import re
+from urllib.parse import unquote, urljoin
+import requests
 
 BASE = "https://www.showtv.com.tr"
 HEDEF = "68.m3u"
 CIKTI = "dizishow.m3u"
-H = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36",
-     "Accept-Language": "tr-TR,tr;q=0.9"}
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept-Language": "tr-TR,tr;q=0.9",
+    "Referer": BASE + "/",
+}
 
 DIZILER = [
     ("SEVDAN BIR ATES", "sevdan-bir-ates"),
@@ -16,18 +24,26 @@ DIZILER = [
     ("CEVHER", "cevher"),
 ]
 
-S = requests.Session(); S.headers.update(H)
+SESSION = requests.Session()
+SESSION.headers.update(HEADERS)
 
-def getir(url):
+
+def getir(url: str) -> str:
     try:
-        r = S.get(url, timeout=30)
+        r = SESSION.get(url, timeout=30, allow_redirects=True)
         print(f"    {r.status_code} {len(r.text)} {r.url}")
-        return r.text if r.status_code == 200 else ""
+        if r.status_code != 200:
+            return ""
+        if "cf-mitigation" in r.text or "challenge-platform" in r.text:
+            print("    UYARI: Bot/WAF koruması algılandı")
+            return ""
+        return r.text
     except Exception as e:
-        print(f"    HATA {url} {e}")
+        print(f"    HATA {url}: {e}")
         return ""
 
-def bolum_linkleri(slug):
+
+def bolum_linkleri(slug: str) -> list[tuple[int, str]]:
     adaylar = [
         f"{BASE}/dizi/tum_bolumler/{slug}",
         f"{BASE}/dizi/tum-bolumler/{slug}",
@@ -36,95 +52,123 @@ def bolum_linkleri(slug):
         f"{BASE}/dizi/{slug}",
         f"{BASE}/{slug}",
     ]
-    bulunan = {}  # bolum_no -> url
+    kok = slug.split("-")[0]
+    bulunan: dict[tuple[int, str], str] = {}
+
     for url in adaylar:
         html = getir(url)
         if not html:
             continue
-        html2 = html.replace("\\/", "/").replace("&quot;", '"')
-        # href icinde bolum gecen linkler
-        for href in re.findall(r'href="([^"]+)"', html2):
-            if slug.split("-")[0] not in href:
-                continue
-            m = re.search(r"bolum[-_](\d+)", href)
-            if m and ("tum_bolumler" in href or "bolum" in href):
-                bulunan[int(m.group(1))] = urljoin(BASE, href)
-        # ilk bolum / fragman ozel durumu
-        if not bulunan:
-            for href in re.findall(r'href="([^"]+)"', html2):
-                if slug.split("-")[0] in href and ("ilk-bolum" in href or "fragman" in href):
-                    bulunan[1] = urljoin(BASE, href)
-                    break
-        if bulunan:
-            print(f"    Liste tuttu: {url}")
-            break
-    return bulunan
+        temiz = unquote(html.replace("\\/", "/").replace("&quot;", '"'))
+        aday_linkler = re.findall(r"""(?:href|url)["']?\s*[:=]\s*["']([^"']+)["']""", temiz, re.I)
 
-def m3u8_bul(html):
-    html2 = unquote(html.replace("\\/", "/").replace("\\u002F", "/"))
-    adaylar = re.findall(r'https?://[^\s"\'<>\\]+\.m3u8[^\s"\'<>\\]*', html2)
-    adaylar = [a.rstrip(".,)") for a in adaylar]
+        for raw in aday_linkler:
+            full = urljoin(BASE, raw)
+            if kok not in full.lower():
+                continue
+            if not any(k in full.lower() for k in ("bolum", "fragman", "ozel", "dizi")):
+                continue
+            sezon_m = re.search(r"sezon[-_](\d+)", full, re.I)
+            bolum_m = re.search(r"(?:bolum[-_]?(\d+)|(\d+)[-_]?bolum)", full, re.I)
+            sezon = int(sezon_m.group(1)) if sezon_m else 1
+            bolum_raw = (bolum_m.group(1) or bolum_m.group(2)) if bolum_m else None
+            if bolum_raw:
+                bulunan[(sezon, int(bolum_raw))] = full
+
+        if bulunan:
+            print(f"    Liste tuttu: {url} ({len(bulunan)} link)")
+            break
+
+    return [(k[1], v) for k, v in sorted(bulunan.items())]
+
+
+def m3u8_bul(html: str) -> str | None:
+    temiz = unquote(html.replace("\\/", "/").replace("\\u002F", "/"))
+    adaylar = re.findall(r"""https?://[^\s"'<>\\]+\.m3u8[^\s"'<>\\]*""", temiz)
+    adaylar = [a.rstrip(".,);") for a in adaylar]
     if not adaylar:
         return None
-    # playlist/master olanlari one al, chunklist en sona
     adaylar.sort(key=lambda x: ("chunklist" in x, "playlist" not in x and "master" not in x))
     return adaylar[0]
 
-def logo_bul(html):
-    m = re.search(r'property="og:image"\s+content="([^"]+)"', html)
-    return m.group(1) if m else ""
 
-def main():
-    tum, gruplar = [], []
+def logo_bul(html: str) -> str:
+    m = re.search(
+        r"""<meta[^>]+(?:property|name)=["']og:image["'][^>]+content=["']([^"']+)["']"""
+        r"""|<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']og:image["']""",
+        html,
+        re.I,
+    )
+    return (m.group(1) or m.group(2)) if m else ""
+
+
+def eski_gruplari_temizle(icerik: str, gruplar: set[str]) -> list[str]:
+    satirlar = icerik.splitlines()
+    cikti = []
+    i = 0
+    while i < len(satirlar):
+        s = satirlar[i]
+        if s.startswith("#EXTINF") and any(f'group-title="{g}"' in s for g in gruplar):
+            i += 1
+            while i < len(satirlar) and not satirlar[i].startswith("#EXTINF"):
+                i += 1
+            continue
+        cikti.append(s)
+        i += 1
+
+    while cikti and not cikti[-1].strip():
+        cikti.pop()
+    if not cikti or not cikti[0].startswith("#EXTM3U"):
+        cikti.insert(0, "#EXTM3U")
+    return cikti
+
+
+def main() -> None:
+    tum = []
+    gruplar = set()
+
     for ad, slug in DIZILER:
         grup = f"🔳◆ DİZİ | {ad} ⭕"
-        gruplar.append(grup)
+        gruplar.add(grup)
         print(f"\n{ad} - {slug}")
+
         linkler = bolum_linkleri(slug)
-        print(f"    Liste: {sorted(linkler)[:5]} ... {sorted(linkler)[-5:] if linkler else []}")
         if not linkler:
-            print(f"    {ad} hic bolum gelmedi, grup yazilmadi")
+            print(f"    {ad}: bölüm linki bulunamadı")
             continue
+
         gelen = 0
-        for no in sorted(linkler):
-            html = getir(linkler[no])
-            link = m3u8_bul(html) if html else None
-            if not link:
-                print(f"    {no}. Bolum m3u8 yok: {linkler[no]}")
+        for no, link_url in linkler:
+            html = getir(link_url)
+            stream = m3u8_bul(html) if html else None
+            if not stream:
+                print(f"    {no}. Bölüm m3u8 yok: {link_url}")
                 continue
+            logo = logo_bul(html)
             tum.append(
                 f'#EXTINF:-1 tvg-id="{slug}.show" tvg-name="{ad}" '
-                f'tvg-logo="{logo_bul(html)}" group-title="{grup}",{ad} - {no}. Bolum\n{link}'
+                f'tvg-logo="{logo}" group-title="{grup}",{ad} - {no}. Bolum\n{stream}'
             )
             gelen += 1
-        print(f"    {ad}: {gelen}/{len(linkler)} bolum yazildi")
+        print(f"    {ad}: {gelen}/{len(linkler)} bölüm yazıldı")
 
     if not tum:
-        print("\nHic bolum yok, dosyalara dokunulmadi")
-        # commit adimi patlamasin diye bos dosya birak
+        print("\nHiç bölüm çıkmadı, dosyalar güncellenmedi.")
         if not os.path.exists(CIKTI):
-            open(CIKTI, "w", encoding="utf-8").write("#EXTM3U\n")
+            with open(CIKTI, "w", encoding="utf-8") as f:
+                f.write("#EXTM3U\n")
         return
 
-    open(CIKTI, "w", encoding="utf-8").write("#EXTM3U\n" + "\n".join(tum) + "\n")
+    with open(CIKTI, "w", encoding="utf-8") as f:
+        f.write("#EXTM3U\n" + "\n".join(tum) + "\n")
 
     eski = open(HEDEF, encoding="utf-8", errors="ignore").read() if os.path.exists(HEDEF) else "#EXTM3U\n"
-    temiz, atla = [], False
-    for s in eski.splitlines():
-        if s.startswith("#EXTINF"):
-            atla = any(f'group-title="{g}"' in s for g in gruplar)
-            if atla:
-                continue
-        if atla and s.startswith("http"):
-            atla = False
-            continue
-        temiz.append(s)
-    while temiz and not temiz[-1].strip():
-        temiz.pop()
-    if not temiz or not temiz[0].startswith("#EXTM3U"):
-        temiz.insert(0, "#EXTM3U")
-    open(HEDEF, "w", encoding="utf-8").write("\n".join(temiz) + "\n" + "\n".join(tum) + "\n")
-    print(f"\n✅ {CIKTI} + {HEDEF} toplam {len(tum)} bolum")
+    temiz = eski_gruplari_temizle(eski, gruplar)
+    with open(HEDEF, "w", encoding="utf-8") as f:
+        f.write("\n".join(temiz) + "\n" + "\n".join(tum) + "\n")
+
+    print(f"\n✅ {CIKTI} + {HEDEF}: toplam {len(tum)} bölüm")
+
 
 if __name__ == "__main__":
     main()
