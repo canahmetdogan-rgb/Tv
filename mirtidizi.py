@@ -30,13 +30,14 @@ KAYNAKLAR = [
 JSON_KAYNAKLAR = [
     ("yerli",   "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/yerli.json"),
     ("yabanci", "https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/yabanci.json"),
+    ("yerli",   "https://raw.githubusercontent.com/braveheart1983/atakseries/20401a471693e72287594bfa58f1cc249cba7b14/tum_diziler.json"),
 ]
 
 HEDEF = "mirtidizi.m3u"
 BILGI = "mirtidizi_bilgi.txt"
 LOG = "gruplama_log.txt"
 ONBELLEK = "dizi_onbellek.json"
-DIZI_KLASOR = "dizi"          # dizi/ç/çukur.m3u
+DIZI_KLASOR = "dizi"
 EN_AZ_BOLUM = 5
 LINK_KONTROL = True
 PARALEL = 30
@@ -55,7 +56,7 @@ KARA_LISTE = [
 ]
 
 ATILACAK = [
-    "ATV", "SHOW TV", "SHOWTV", "STAR TV", "STARTV", "KANAL D", "KANALD",
+    "【entity-ATV¦canonical_name=ATV】", "【entity-SHOW TV¦canonical_name=SHOW TV】", "SHOWTV", "【entity-STAR TV¦canonical_name=STAR TV】", "STARTV", "【entity-KANAL D¦canonical_name=KANAL D】", "KANALD",
     "NOW TV", "NOWTV", "FOX TV", "TRT 1", "TRT1", "TRT", "TV8", "TV 8",
     "KANAL 7", "KANAL7", "TABII", "TABİİ", "GAIN", "GAİN", "EXXEN",
     "NETFLIX", "DISNEY", "AMAZON", "BLUTV", "PUHU", "TOD", "BEIN",
@@ -95,7 +96,7 @@ TR_TUR = [
 
 # ---------- YARDIMCILAR ----------
 def buyuk(s):
-    s = html.unescape(s or "").strip()
+    s = html.unescape(str(s or "")).strip()
     s = re.sub(r"\s+", " ", s)
     return s.replace("i", "İ").replace("ı", "I").upper()
 
@@ -109,7 +110,6 @@ def anahtar(ad):
     return re.sub(r"[^A-Z0-9]", "", sade(ad))
 
 def slug(ad):
-    # ÇUKUR -> çukur | ARKA SOKAKLAR -> arka-sokaklar
     s = ad.replace("İ", "i").replace("I", "ı").lower()
     s = re.sub(r"[^a-zçğışöü0-9]+", "-", s).strip("-")
     return s or "dizi"
@@ -138,6 +138,7 @@ def temiz_ad(grup, isim=""):
     return parca_temizle(ad)
 
 def bolum_no(isim, sira):
+    isim = str(isim or "")
     m = re.search(r"[Ss](\d{1,2})\s*[Ee](\d{1,3})", isim)
     if m:
         return int(m.group(1)), int(m.group(2))
@@ -157,38 +158,113 @@ def bayrak_bul(yer):
     return "🇹🇷" if yer == "yerli" else "🌍" if yer == "yabanci" else "❓"
 
 def tr_tur_cevir(turler):
-    metin = sade(" ".join(turler or []))
+    if isinstance(turler, str):
+        turler = re.split(r"[,/|]", turler)
+    metin = sade(" ".join(str(t) for t in (turler or [])))
     for tur, kelimeler in TR_TUR:
         if any(k in metin for k in kelimeler):
             return tur
     return "drama"
 
-# ---------- JSON ARSIVI (yerli.json + yabanci.json) ----------
+# ---------- JSON ARSIVI (esnek okuyucu) ----------
+def alan(d, *adlar):
+    for a in adlar:
+        if isinstance(d, dict) and d.get(a) not in (None, "", [], {}):
+            return d[a]
+    return ""
+
+def dizi_listesi(veri):
+    if isinstance(veri, list):
+        return veri
+    if isinstance(veri, dict):
+        for a in ("diziler", "series", "data", "items", "results", "tum_diziler"):
+            if isinstance(veri.get(a), list):
+                return veri[a]
+        # {"Çukur": {...}, "Ezel": {...}} seklindeyse
+        degerler = [v for v in veri.values() if isinstance(v, dict)]
+        if degerler:
+            return [dict(v, isim=v.get("isim") or k)
+                    for k, v in veri.items() if isinstance(v, dict)]
+    return []
+
 JSON_BILGI = {}
+JSON_BOLUMLER = []   # (dizi_adi, sezon, bolum, logo, url)
+
 for yer, url in JSON_KAYNAKLAR:
     try:
         veri = requests.get(url, headers=HEADERS, timeout=30).json()
-        for d in veri.get("diziler", []):
+        liste = dizi_listesi(veri)
+        print("JSON:", url.rsplit("/", 1)[-1], len(liste), "dizi")
+        for d in liste:
+            if not isinstance(d, dict):
+                continue
+            isim = alan(d, "isim", "name", "title", "baslik", "dizi_adi", "dizi")
+            if not isim:
+                continue
+            turler = alan(d, "turler", "tur", "genres", "genre", "kategori", "kategoriler")
+            if isinstance(turler, str):
+                turler = [t.strip() for t in re.split(r"[,/|]", turler) if t.strip()]
+            yil = str(alan(d, "ilk_yayin_yili", "yil", "year", "yayin_yili",
+                           "baslangic_yili", "premiered") or "")[:4]
+            ulke = str(alan(d, "ulke", "country") or "")
+            gercek_yer = yer
+            if ulke and sade(ulke) not in ("TR", "TURKIYE", "TURKEY"):
+                gercek_yer = "yabanci"
+            poster = alan(d, "poster", "poster_url", "resim", "afis", "image",
+                          "img", "logo", "kapak", "thumbnail")
+            if isinstance(poster, dict):
+                poster = poster.get("original") or poster.get("medium") or ""
             bilgi = {
-                "poster": "", "tur": tr_tur_cevir(d.get("turler")),
-                "turler": ", ".join(d.get("turler") or []),
-                "yer": yer,
-                "ulke": "TR" if yer == "yerli" else (d.get("ulke") or ""),
-                "yil": str(d.get("ilk_yayin_yili") or ""), "puan": "",
-                "ozet": "", "eslesen": d.get("isim") or "",
-                "kaynak": "json-" + yer,
+                "poster": str(poster or ""),
+                "tur": tr_tur_cevir(turler),
+                "turler": ", ".join(str(t) for t in (turler or [])),
+                "yer": gercek_yer,
+                "ulke": ulke or ("TR" if gercek_yer == "yerli" else ""),
+                "yil": yil if yil.isdigit() else "",
+                "puan": alan(d, "puan", "rating", "imdb", "imdb_puani") or "",
+                "ozet": str(alan(d, "ozet", "aciklama", "summary", "description",
+                                 "konu") or "")[:300],
+                "eslesen": isim,
+                "kaynak": "json-" + url.rsplit("/", 1)[-1].replace(".json", ""),
             }
-            for ad in (d.get("isim"), d.get("orijinal_adi")):
+            for ad in (isim, alan(d, "orijinal_adi", "original_name", "orjinal_adi")):
                 if not ad:
                     continue
                 k = anahtar(ad)
                 eski = JSON_BILGI.get(k)
-                # Ayni isimde yenisi kazanir: Ask-i Memnu 1975 yerine 2008
-                if not eski or (bilgi["yil"] or "0") >= (eski["yil"] or "0"):
+                # Poster/ozet/puan dolu olan ve yenisi kazanir
+                yeni_puan = (bool(bilgi["poster"]) + bool(bilgi["ozet"])
+                             + bool(bilgi["puan"]), bilgi["yil"] or "0")
+                eski_puan = ((bool(eski["poster"]) + bool(eski["ozet"])
+                              + bool(eski["puan"]), eski["yil"] or "0")
+                             if eski else (-1, "0"))
+                if yeni_puan >= eski_puan:
                     JSON_BILGI[k] = bilgi
+
+            # Bolum linkleri varsa topla
+            bolumler = alan(d, "bolumler", "episodes", "bolum_listesi", "links")
+            if isinstance(bolumler, list):
+                for sira, b in enumerate(bolumler, 1):
+                    if isinstance(b, str):
+                        b_url, b_isim = b, ""
+                    elif isinstance(b, dict):
+                        b_url = alan(b, "url", "link", "video_url", "m3u8",
+                                     "stream", "kaynak", "file")
+                        b_isim = alan(b, "isim", "name", "title", "baslik",
+                                      "bolum_adi")
+                        sezon = alan(b, "sezon", "season")
+                        bolum = alan(b, "bolum", "episode", "bolum_no", "no")
+                        if sezon and bolum:
+                            b_isim = f"S{int(sezon):02d}E{int(bolum):02d}"
+                    else:
+                        continue
+                    if isinstance(b_url, str) and b_url.startswith("http"):
+                        s_, b_ = bolum_no(b_isim, sira)
+                        JSON_BOLUMLER.append(
+                            (buyuk(isim), s_, b_, bilgi["poster"], b_url))
     except Exception as e:
         print("JSON HATA:", url, e)
-print("JSON arsiv:", len(JSON_BILGI), "isim")
+print("JSON arsiv:", len(JSON_BILGI), "isim | JSON bolum:", len(JSON_BOLUMLER))
 
 def json_ara(ad):
     k = anahtar(ad)
@@ -202,7 +278,7 @@ def json_ara(ad):
         return JSON_BILGI[puanlar[0][1]]
     return None
 
-# ---------- TVMAZE (JSON'da yoksa) ----------
+# ---------- TVMAZE ----------
 onbellek = {}
 if os.path.exists(ONBELLEK):
     try:
@@ -235,8 +311,8 @@ def tvmaze_ara(ad):
         return None
     j = en_iyi
     ulke = ""
-    for alan in ("network", "webChannel"):
-        ulke = ((j.get(alan) or {}).get("country") or {}).get("code", "") or ulke
+    for alan_ in ("network", "webChannel"):
+        ulke = ((j.get(alan_) or {}).get("country") or {}).get("code", "") or ulke
     tur = next((TVMAZE_TUR[g] for g in j.get("genres") or []
                 if g in TVMAZE_TUR), "drama")
     ozet = re.sub(r"<[^>]+>", "", j.get("summary") or "")
@@ -252,7 +328,7 @@ def tvmaze_ara(ad):
     }
 
 def bilgi_bul(ad):
-    bilgi = json_ara(ad)          # once JSON: tur + yil + yerli/yabanci
+    bilgi = json_ara(ad)
     if bilgi:
         return bilgi
     k = anahtar(ad)
@@ -309,9 +385,20 @@ for kaynak in KAYNAKLAR:
         gorulen_url.add(url)
         d["bolumler"][(sezon, bolum)] = (logo, url)
 
+# JSON'dan gelen bolumler
+for ad, sezon, bolum, logo, url in JSON_BOLUMLER:
+    if url in gorulen_url or any(k in sade(ad) for k in KARA_LISTE):
+        continue
+    k = anahtar(ad)
+    d = diziler.setdefault(k, {"ad": ad, "bolumler": {}, "ham_gruplar": set()})
+    d["ham_gruplar"].add("JSON")
+    if (sezon, bolum) in d["bolumler"]:
+        continue
+    gorulen_url.add(url)
+    d["bolumler"][(sezon, bolum)] = (logo, url)
+
 print(f"\nToplanan: {len(diziler)}")
 
-# Benzer isimleri birlestir
 anahtarlar = list(diziler.keys())
 for i, k1 in enumerate(anahtarlar):
     if k1 not in diziler:
@@ -337,7 +424,6 @@ for v in diziler.values():
     log_satirlari.append(
         f"'{v['ad']}' ({len(v['bolumler'])} bolum) <- {sorted(v['ham_gruplar'])[:3]}")
 
-# ---------- BILGI (paralel) ----------
 bilgiler = {}
 with ThreadPoolExecutor(max_workers=10) as ex:
     isler = {ex.submit(bilgi_bul, v["ad"]): v["ad"] for v in diziler.values()}
@@ -364,7 +450,10 @@ for v in diziler.values():
     logo = logo or bilgi["poster"]
     yer_sira = 0 if bilgi["yer"] == "yerli" else 1 if bilgi["yer"] == "yabanci" else 2
     yil = int(bilgi["yil"]) if str(bilgi["yil"]).isdigit() else 0
-    puan = float(bilgi["puan"]) if bilgi["puan"] else 0
+    try:
+        puan = float(bilgi["puan"])
+    except (TypeError, ValueError):
+        puan = 0
     hazir.append(((yer_sira, TUR_SIRA[bilgi["tur"]], -yil, -puan),
                   ad, bilgi, logo, bolumler))
 
@@ -372,7 +461,6 @@ print(f"Dizi: {len(hazir)} | ❓ {len(soru_isareti)}")
 for ad in soru_isareti:
     print("  ❓", ad)
 
-# ---------- LINK KONTROL ----------
 if LINK_KONTROL:
     tum_url = [lu[1] for *_, bolumler in hazir for _, lu in bolumler]
     print(f"Link kontrol: {len(tum_url)}")
@@ -390,9 +478,8 @@ if LINK_KONTROL:
 
 hazir.sort(key=lambda x: x[0])
 
-# ---------- YAZ: toplu + dizi/ç/çukur.m3u ----------
 if os.path.isdir(DIZI_KLASOR):
-    shutil.rmtree(DIZI_KLASOR)   # eski dosyalar kalmasin
+    shutil.rmtree(DIZI_KLASOR)
 
 with open(HEDEF, "w", encoding="utf-8") as f, \
      open(BILGI, "w", encoding="utf-8") as bf:
