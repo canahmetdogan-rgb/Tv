@@ -68,6 +68,7 @@ jobs:
         if: always()
         run: |
           git add -A -- "*.m3u" "*.txt" "*.json" || true
+          git add -A dizi/ || true
           if git diff --cached --quiet; then
             echo "mirtidizi degisiklik yok"
           else
