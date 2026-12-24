@@ -1,0 +1,43 @@
+name: MIRTI68 YERLİ DİZİLER M3U
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */6 * * *"
+  push:
+    paths:
+      - dizi.py
+      - .github/workflows/dizi.yml
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gereksinimleri yükle
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests beautifulsoup4
+
+      - name: Yerli dizileri oluştur
+        run: |
+          python dizi.py
+
+      - name: M3U dosyasını kaydet
+        run: |
+          git config user.name "MIRTI68 Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -f YerliDiziler.m3u
+          git diff --cached --quiet || git commit -m "MIRTI68 Yerli Diziler Güncellendi"
+          git push
