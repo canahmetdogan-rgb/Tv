@@ -111,6 +111,7 @@ def series_for(post, category_names):
 
 
 def extract_media_from_text(text, base_url):
+    """Metin/JS içindeki açık medya URL'lerini bulur."""
     found = []
     text = html.unescape(text or "").replace("\\/", "/")
     for raw in re.findall(r'''https?://[^\s"'<>\\]+''', text, re.I):
@@ -125,7 +126,7 @@ def extract_media_from_text(text, base_url):
 
 
 def page_streams(page_url):
-    """Sayfada açıkça bulunan doğrudan HLS/MP4 bağlantılarını toplar."""
+    """Medya URL'siyle birlikte oynatıcıda kullanılacak gerçek referer sayfasını döndürür."""
     try:
         page_html = request(page_url)
     except Exception as exc:
@@ -135,17 +136,20 @@ def page_streams(page_url):
     soup = BeautifulSoup(page_html, "html.parser")
     found = []
 
+    def add(media_url, referer):
+        media_url = html.unescape(media_url.strip())
+        if MEDIA_RE.search(media_url):
+            found.append((media_url, referer))
+
     for tag in soup.find_all(["video", "source"]):
         src = tag.get("src") or tag.get("data-src")
         if src:
-            url = urljoin(page_url, html.unescape(src.strip()))
-            if MEDIA_RE.search(url):
-                found.append(url)
+            add(urljoin(page_url, src), page_url)
 
-    # Sayfanın HTML/JS kodunda açıkça yazılmış medya adresleri
-    found.extend(extract_media_from_text(page_html, page_url))
+    for media in extract_media_from_text(page_html, page_url):
+        add(media, page_url)
 
-    # Embed sayfalarında yalnızca doğrudan medya adresi bulunursa ekle.
+    # Iframe içinden çıkan yayınlarda referer olarak iframe/embed adresini kullan.
     for frame in soup.find_all("iframe"):
         src = frame.get("src") or frame.get("data-src")
         if not src:
@@ -153,18 +157,17 @@ def page_streams(page_url):
         embed_url = urljoin(page_url, html.unescape(src.strip()))
         try:
             embed_html = request(embed_url)
-            found.extend(extract_media_from_text(embed_html, embed_url))
+            for media in extract_media_from_text(embed_html, embed_url):
+                add(media, embed_url)
             embed_soup = BeautifulSoup(embed_html, "html.parser")
             for tag in embed_soup.find_all(["video", "source"]):
                 media = tag.get("src") or tag.get("data-src")
                 if media:
-                    media = urljoin(embed_url, html.unescape(media.strip()))
-                    if MEDIA_RE.search(media):
-                        found.append(media)
+                    add(urljoin(embed_url, html.unescape(media.strip())), embed_url)
         except Exception:
             continue
 
-    # Sıralamayı koruyarak tekrarları kaldır.
+    # Aynı medya + referer ikilisini bir kez tut.
     return list(dict.fromkeys(found))
 
 
@@ -201,9 +204,9 @@ def main():
         if streams:
             group_key = series.strip()
             groups.setdefault(group_key, [])
-            for index, stream in enumerate(streams, 1):
+            for index, (stream, referer) in enumerate(streams, 1):
                 name = title if len(streams) == 1 else f"{title} - Kaynak {index}"
-                groups[group_key].append((name, stream))
+                groups[group_key].append((name, stream, referer))
         print(f"[TARAMA] {series} | {title} | {len(streams)} doğrudan yayın")
         time.sleep(DELAY)
 
@@ -214,15 +217,19 @@ def main():
             # Aynı dizi grubunda aynı bölüm/yayın tekrar etmesin.
             unique = []
             seen = set()
-            for name, url in groups[series]:
-                key = (slug_key(name), url)
+            for name, url, referer in groups[series]:
+                key = (slug_key(name), url, referer)
                 if key not in seen:
                     seen.add(key)
-                    unique.append((name, url))
+                    unique.append((name, url, referer))
             group_title = f"🟪◆ {series.upper()} 📺⭕"
-            for name, url in unique:
+            for name, url, referer in unique:
                 safe_name = name.replace("\r", " ").replace("\n", " ").replace(",", " -")
+                safe_referer = referer.replace("\r", "").replace("\n", "")
                 file.write(f'#EXTINF:-1 tvg-name="{safe_name}" group-title="{group_title}",{safe_name}\n')
+                # Televizo/VLC uyumlu kanal bazlı HTTP başlıkları.
+                file.write(f"#EXTVLCOPT:http-user-agent={UA}\n")
+                file.write(f"#EXTVLCOPT:http-referrer={safe_referer}\n")
                 file.write(url + "\n")
                 total += 1
 
