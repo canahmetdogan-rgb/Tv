@@ -4,7 +4,7 @@ ATLANDI (adsiz) grup='AILE' isim='14. Bölüm'
 'FATMAGÜL ÜN SUÇU NE' (79 bolum) <- ["Fatmagül'ün Suçu Ne?"]
 'YAPRAK DÖKÜMÜ' (118 bolum) <- ['Yaprak Dökümü']
 'KAVAK YELLERİ' (113 bolum) <- ['Kavak Yelleri']
-'SİHİRLİ ANNEM' (119 bolum) <- ['STARTV Dizileri', 'Sihirli Annem']
+'SİHİRLİ ANNEM' (119 bolum) <- ['Sihirli Annem']
 'BİNBİR GECE' (88 bolum) <- ['Binbir Gece']
 'GALİP DERVİŞ' (56 bolum) <- ['Galip Derviş']
 'GÜLLERİN SAVAŞI' (68 bolum) <- ['Güllerin Savaşı']
