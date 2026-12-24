@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/161622cc4f868adc5ac230df.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 SIRAT (1997)",S01E01
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30605&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/13ca3fd742e484a857cd890e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 SIRAT (1997)",S01E02
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30623&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/abd3ff50438aa46ba867d61c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 SIRAT (1997)",S01E03
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30642&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/72019c4e40f28f575df6cdfe.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 SIRAT (1997)",S01E04
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30662&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/a1bded1e411cace34013405e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 SIRAT (1997)",S01E05
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30683&SecretKey=NtvApiSecret2014*&.m3u8

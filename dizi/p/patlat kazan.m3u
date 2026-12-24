@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/patlat-kazan (2).jpg" group-title="🔳◆ DİZİ ❓ | ❓ PATLAT KAZAN",S01E01
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6537c209f7378a107c1f6166&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/patlat-kazan (2).jpg" group-title="🔳◆ DİZİ ❓ | ❓ PATLAT KAZAN",S01E02
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6537c20af7378a107c1f6168&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/patlat-kazan (2).jpg" group-title="🔳◆ DİZİ ❓ | ❓ PATLAT KAZAN",S01E03
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6537c20cf7378a107c1f616a&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/patlat-kazan (2).jpg" group-title="🔳◆ DİZİ ❓ | ❓ PATLAT KAZAN",S01E05
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6537c20ff7378a107c1f616e&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/patlat-kazan (2).jpg" group-title="🔳◆ DİZİ ❓ | ❓ PATLAT KAZAN",S01E06
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6537c210f7378a107c1f6170&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/patlat-kazan (2).jpg" group-title="🔳◆ DİZİ ❓ | ❓ PATLAT KAZAN",S01E07
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6537c212f7378a107c1f6172&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/patlat-kazan (2).jpg" group-title="🔳◆ DİZİ ❓ | ❓ PATLAT KAZAN",S01E08
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6537c214f7378a107c1f6174&SecretKey=NtvApiSecret2014*&.m3u8

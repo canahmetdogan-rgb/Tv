@@ -1,0 +1,23 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f102cf45af1064b732cd.jpg" group-title="🔳◆ DİZİ ❓ | ❓ URFALIYAM EZELDEN",S01E01
+https://kanaldvod.duhnet.tv/S8/HLS_VOD/56125_cca5/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f102cf45af1064b732d1.jpg" group-title="🔳◆ DİZİ ❓ | ❓ URFALIYAM EZELDEN",S01E02
+https://kanaldvod.duhnet.tv/S8/HLS_VOD/56874_23b7/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f102cf45af1064b732d5.jpg" group-title="🔳◆ DİZİ ❓ | ❓ URFALIYAM EZELDEN",S01E03
+https://kanaldvod.duhnet.tv/S8/HLS_VOD/57556_8a2c/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f103cf45af1064b732d8.jpg" group-title="🔳◆ DİZİ ❓ | ❓ URFALIYAM EZELDEN",S01E04
+https://kanaldvod.duhnet.tv/S8/HLS_VOD/58081_fb3f/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f103cf45af1064b732db.jpg" group-title="🔳◆ DİZİ ❓ | ❓ URFALIYAM EZELDEN",S01E05
+https://kanaldvod.duhnet.tv/S8/HLS_VOD/58680_2209/index.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/11bbf94b4cdeb2410ca1b50c.jpg" group-title="🔳◆ DİZİ ❓ | ❓ URFALIYAM EZELDEN",S01E06
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52657&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/0d37a97a44fa8d73fb8d1601.jpg" group-title="🔳◆ DİZİ ❓ | ❓ URFALIYAM EZELDEN",S01E07
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52814&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/d552828349c9b0d792161700.jpg" group-title="🔳◆ DİZİ ❓ | ❓ URFALIYAM EZELDEN",S01E08
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52966&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/7ffccf284589af236eec714a.jpg" group-title="🔳◆ DİZİ ❓ | ❓ URFALIYAM EZELDEN",S01E09
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53093&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/88b6b0b3463ba681a790fa41.jpg" group-title="🔳◆ DİZİ ❓ | ❓ URFALIYAM EZELDEN",S01E10
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53267&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/c61d46214f9ebbb1c3d5e757.jpg" group-title="🔳◆ DİZİ ❓ | ❓ URFALIYAM EZELDEN",S01E11
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_53393&SecretKey=NtvApiSecret2014*&.m3u8

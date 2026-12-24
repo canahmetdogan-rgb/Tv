@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/ca3ca55241e4bb80072d146f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BENİM HAYATIM (2021)",S01E01
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_87931&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/26f15492420ba2f834afb99f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BENİM HAYATIM (2021)",S01E02
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88008&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/f0cfed984278893f82aa4acf.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BENİM HAYATIM (2021)",S01E03
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88080&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/1cf8a2c242179016506955f4.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BENİM HAYATIM (2021)",S01E04
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88202&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/90b61b804f83beedc19892e4.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BENİM HAYATIM (2021)",S01E05
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88279&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/5f1db5024243a8622b9afc70.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BENİM HAYATIM (2021)",S01E06
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88366&SecretKey=NtvApiSecret2014*&.m3u8

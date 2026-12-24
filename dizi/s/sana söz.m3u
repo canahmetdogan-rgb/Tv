@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/bfb7f7ab4401aacf2c77b5b4.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SANA SÖZ (2021)",S01E01
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_87956&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/67162c0b4160a1891151a446.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SANA SÖZ (2021)",S01E02
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88025&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/598eef91415faf134315eaef.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SANA SÖZ (2021)",S01E03
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88100&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/8f39e5904f02bfef54b4a089.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SANA SÖZ (2021)",S01E04
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88167&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/fb9f681443099b8a7ee90853.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SANA SÖZ (2021)",S01E05
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88242&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/e6555e31438dad29b55faa04.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SANA SÖZ (2021)",S01E06
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88329&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/7c9719d448a5be74e19845ee.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SANA SÖZ (2021)",S01E07
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88431&SecretKey=NtvApiSecret2014*&.m3u8

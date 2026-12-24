@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/sen-aglama-bolum.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SEN AĞLAMA İSTANBUL (2024)",S01E01
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6757ed4851737279d2f40281&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/sen-agmala-bolum-2.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SEN AĞLAMA İSTANBUL (2024)",S01E02
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_676114267700a3320902fe59&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/sen-aglama-3.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SEN AĞLAMA İSTANBUL (2024)",S01E03
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_676a54527700a332090302ae&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/111111(2).jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SEN AĞLAMA İSTANBUL (2024)",S01E04
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_677cfa047700a332090307bb&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/sa-5.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SEN AĞLAMA İSTANBUL (2024)",S01E05
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6785f7fd7700a33209030ae1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/thumb-sen.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SEN AĞLAMA İSTANBUL (2024)",S01E06
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_678f31307700a33209030ebb&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/sen-aglama-thumb.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SEN AĞLAMA İSTANBUL (2024)",S01E07
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_67a1c2aa7700a33209031526&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/1920(18).jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SEN AĞLAMA İSTANBUL (2024)",S01E08
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_67af1a23bd61ecd520fff8af&SecretKey=NtvApiSecret2014*&.m3u8

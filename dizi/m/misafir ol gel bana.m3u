@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/c15aea514214b10465dbffef.jpg" group-title="🔳◆ DİZİ ❓ | ❓ MİSAFİR OL GEL BANA",S01E01
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_57997&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/c15aea514214b10465dbffef.jpg" group-title="🔳◆ DİZİ ❓ | ❓ MİSAFİR OL GEL BANA",S01E02
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58111&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/c15aea514214b10465dbffef.jpg" group-title="🔳◆ DİZİ ❓ | ❓ MİSAFİR OL GEL BANA",S01E03
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58385&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/c15aea514214b10465dbffef.jpg" group-title="🔳◆ DİZİ ❓ | ❓ MİSAFİR OL GEL BANA",S01E04
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58386&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/c15aea514214b10465dbffef.jpg" group-title="🔳◆ DİZİ ❓ | ❓ MİSAFİR OL GEL BANA",S01E05
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58518&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/c15aea514214b10465dbffef.jpg" group-title="🔳◆ DİZİ ❓ | ❓ MİSAFİR OL GEL BANA",S01E06
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_58698&SecretKey=NtvApiSecret2014*&.m3u8

@@ -1,0 +1,23 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/kapak(47).jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇİRKİN (2026)",S01E01
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_69c7edd6c51e175df4aee164&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/cirkin1920.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇİRKİN (2026)",S01E02
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_69ce6a38c51e175df4aee2df&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/199irkin.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇİRKİN (2026)",S01E03
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_69da1826ca7813cfbb2bfba9&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/1920(43).jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇİRKİN (2026)",S01E04
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_69e34be5f761bdbde600632d&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/231irkin(4).jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇİRKİN (2026)",S01E05
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_69ec9404f761bdbde6006679&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/19200(3).jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇİRKİN (2026)",S01E06
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_69f46139f761bdbde6006908&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/231irkin-1920.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇİRKİN (2026)",S01E07
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6a0077df5c4541d52e367f23&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/1920(48).jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇİRKİN (2026)",S01E08
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6a071bc95c4541d52e3681f3&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/129(2).jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇİRKİN (2026)",S01E09
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6aad19aa3b7c898dfad933b1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/asd(7).jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇİRKİN (2026)",S01E10
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6ab60867d3270c47b7873bd9&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/231iko-b246l252.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇİRKİN (2026)",S01E11
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6abf918fd3270c47b7874197&SecretKey=NtvApiSecret2014*&.m3u8

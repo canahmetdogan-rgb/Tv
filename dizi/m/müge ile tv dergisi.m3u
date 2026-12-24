@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/poster (2).jpg" group-title="🔳◆ DİZİ ❓ | ❓ MÜGE İLE TV DERGİSİ",S01E01
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65e9b9e0a835fd1480cf9a72&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/poster (2).jpg" group-title="🔳◆ DİZİ ❓ | ❓ MÜGE İLE TV DERGİSİ",S01E02
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65f42bcd0f741160cd8f5308&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/poster (2).jpg" group-title="🔳◆ DİZİ ❓ | ❓ MÜGE İLE TV DERGİSİ",S01E03
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65fd2a99c71b00fa38ab6bb9&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/poster (2).jpg" group-title="🔳◆ DİZİ ❓ | ❓ MÜGE İLE TV DERGİSİ",S01E04
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6606a2232426c931c8eaa49e&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/poster (2).jpg" group-title="🔳◆ DİZİ ❓ | ❓ MÜGE İLE TV DERGİSİ",S01E05
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_66100af9c96b7443cbc6137c&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/poster (2).jpg" group-title="🔳◆ DİZİ ❓ | ❓ MÜGE İLE TV DERGİSİ",S01E06
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_661508dec96b7443cbc61498&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/poster (2).jpg" group-title="🔳◆ DİZİ ❓ | ❓ MÜGE İLE TV DERGİSİ",S01E07
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6622283bc96b7443cbc61cd5&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/poster (2).jpg" group-title="🔳◆ DİZİ ❓ | ❓ MÜGE İLE TV DERGİSİ",S01E08
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_662b7726c96b7443cbc61fe0&SecretKey=NtvApiSecret2014*&.m3u8
