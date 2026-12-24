@@ -43,19 +43,19 @@ PARALEL = 30
 HEADERS = {"User-Agent": "Mozilla/5.0 MIRTI68/1.0"}
 
 ELLE_TUR = {"ASI": "drama", "KUZEY GÜNEY": "drama",
-            "【entity-ARKA SOKAKLAR¦canonical_name=ARKA SOKAKLAR】": "aksiyon", "【entity-ÇUKUR¦canonical_name=ÇUKUR】": "aksiyon"}
+            "ARKA SOKAKLAR": "aksiyon", "ÇUKUR": "aksiyon"}
 ELLE_YER = {}
 
 KARA_LISTE = [
-    "HABER", "SPOR", "MAC", "MAÇ", "YARISMA", "YARIŞMA", "【entity-SURVIVOR¦canonical_name=SURVIVOR】",
+    "HABER", "SPOR", "MAC", "MAÇ", "YARISMA", "YARIŞMA",
     "MASTERCHEF", "PROGRAM", "BELGESEL", "FILM", "FİLM", "SINEMA",
     "SİNEMA", "CANLI YAYIN", "ANA HABER", "HAVA DURUMU", "MAGAZIN",
-    "MAGAZİN", "MÜGE ANLI", "【entity-ESRA EROL¦canonical_name=ESRA EROL】", "YEMEK", "TALK SHOW",
+    "MAGAZİN", "YEMEK", "TALK SHOW",
     "FRAGMAN", "TANITIM", "OZET", "ÖZET",
 ]
 
 ATILACAK = [
-    "【entity-ATV¦canonical_name=ATV】", "【entity-SHOW TV¦canonical_name=SHOW TV】", "SHOWTV", "STAR TV", "STARTV", "KANAL D", "KANALD",
+    "ATV", "SHOW TV", "SHOWTV", "STAR TV", "STARTV", "KANAL D", "KANALD",
     "NOW TV", "NOWTV", "FOX TV", "TRT 1", "TRT1", "TRT", "TV8", "TV 8",
     "KANAL 7", "KANAL7", "TABII", "TABİİ", "GAIN", "GAİN", "EXXEN",
     "NETFLIX", "DISNEY", "AMAZON", "BLUTV", "PUHU", "TOD", "BEIN",
