@@ -62,7 +62,7 @@ jobs:
           kaydet() {
             git add -A
             if git diff --cached --quiet; then
-              echo "⚠️ $1: DEGISIKLIK YOK"
+              echo "⚠ $1: DEGISIKLIK YOK"
             else
               git diff --cached --stat
               git commit -m "$1 guncelle"
@@ -87,6 +87,7 @@ jobs:
           calistir aktar    aktar.py
           calistir tube     tube.py
           calistir selcuk   selcuk.py
+          calistir muge     mugeanli.py
 
           python /tmp/izle.py "EN SON"
           git log --oneline -10
