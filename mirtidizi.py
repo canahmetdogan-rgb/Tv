@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# mirtidizi.py -> mirtidizi.m3u + dizi/ç/çukur.m3u + mirtidizi_bilgi.txt
+# mirtidizi.py -> mirtidizi.m3u + dizi/a/arka sokaklar.m3u + mirtidizi_bilgi.txt
 
 import re
 import html
@@ -37,7 +37,7 @@ HEDEF = "mirtidizi.m3u"
 BILGI = "mirtidizi_bilgi.txt"
 LOG = "gruplama_log.txt"
 ONBELLEK = "dizi_onbellek.json"
-DIZI_KLASOR = "dizi"
+DIZI_KLASOR = "dizi"          # dizi/a/arka sokaklar.m3u
 EN_AZ_BOLUM = 5
 LINK_KONTROL = True
 PARALEL = 30
@@ -56,7 +56,7 @@ KARA_LISTE = [
 ]
 
 ATILACAK = [
-    "【entity-ATV¦canonical_name=ATV】", "【entity-SHOW TV¦canonical_name=SHOW TV】", "SHOWTV", "【entity-STAR TV¦canonical_name=STAR TV】", "STARTV", "【entity-KANAL D¦canonical_name=KANAL D】", "KANALD",
+    "ATV", "SHOW TV", "SHOWTV", "STAR TV", "STARTV", "KANAL D", "KANALD",
     "NOW TV", "NOWTV", "FOX TV", "TRT 1", "TRT1", "TRT", "TV8", "TV 8",
     "KANAL 7", "KANAL7", "TABII", "TABİİ", "GAIN", "GAİN", "EXXEN",
     "NETFLIX", "DISNEY", "AMAZON", "BLUTV", "PUHU", "TOD", "BEIN",
@@ -110,8 +110,10 @@ def anahtar(ad):
     return re.sub(r"[^A-Z0-9]", "", sade(ad))
 
 def slug(ad):
+    # ARKA SOKAKLAR -> arka sokaklar | ÇUKUR -> çukur
     s = ad.replace("İ", "i").replace("I", "ı").lower()
-    s = re.sub(r"[^a-zçğışöü0-9]+", "-", s).strip("-")
+    s = re.sub(r"[^a-zçğışöü0-9]+", " ", s).strip()
+    s = re.sub(r"\s+", " ", s)
     return s or "dizi"
 
 def parca_temizle(ad):
@@ -180,7 +182,6 @@ def dizi_listesi(veri):
         for a in ("diziler", "series", "data", "items", "results", "tum_diziler"):
             if isinstance(veri.get(a), list):
                 return veri[a]
-        # {"Çukur": {...}, "Ezel": {...}} seklindeyse
         degerler = [v for v in veri.values() if isinstance(v, dict)]
         if degerler:
             return [dict(v, isim=v.get("isim") or k)
@@ -188,7 +189,7 @@ def dizi_listesi(veri):
     return []
 
 JSON_BILGI = {}
-JSON_BOLUMLER = []   # (dizi_adi, sezon, bolum, logo, url)
+JSON_BOLUMLER = []
 
 for yer, url in JSON_KAYNAKLAR:
     try:
@@ -232,7 +233,6 @@ for yer, url in JSON_KAYNAKLAR:
                     continue
                 k = anahtar(ad)
                 eski = JSON_BILGI.get(k)
-                # Poster/ozet/puan dolu olan ve yenisi kazanir
                 yeni_puan = (bool(bilgi["poster"]) + bool(bilgi["ozet"])
                              + bool(bilgi["puan"]), bilgi["yil"] or "0")
                 eski_puan = ((bool(eski["poster"]) + bool(eski["ozet"])
@@ -241,7 +241,6 @@ for yer, url in JSON_KAYNAKLAR:
                 if yeni_puan >= eski_puan:
                     JSON_BILGI[k] = bilgi
 
-            # Bolum linkleri varsa topla
             bolumler = alan(d, "bolumler", "episodes", "bolum_listesi", "links")
             if isinstance(bolumler, list):
                 for sira, b in enumerate(bolumler, 1):
@@ -385,7 +384,6 @@ for kaynak in KAYNAKLAR:
         gorulen_url.add(url)
         d["bolumler"][(sezon, bolum)] = (logo, url)
 
-# JSON'dan gelen bolumler
 for ad, sezon, bolum, logo, url in JSON_BOLUMLER:
     if url in gorulen_url or any(k in sade(ad) for k in KARA_LISTE):
         continue
@@ -399,12 +397,17 @@ for ad, sezon, bolum, logo, url in JSON_BOLUMLER:
 
 print(f"\nToplanan: {len(diziler)}")
 
-anahtarlar = list(diziler.keys())
+diziler = {k: v for k, v in diziler.items() if len(v["bolumler"]) >= 3}
+print(f"3+ bolum: {len(diziler)}")
+
+anahtarlar = sorted(diziler.keys())
 for i, k1 in enumerate(anahtarlar):
     if k1 not in diziler:
         continue
-    for k2 in anahtarlar[i + 1:]:
+    for k2 in anahtarlar[i + 1:i + 40]:
         if k2 not in diziler:
+            continue
+        if abs(len(k1) - len(k2)) > 2:
             continue
         if difflib.SequenceMatcher(None, k1, k2).ratio() >= 0.92:
             buyuk_k, kucuk_k = (k1, k2) if len(diziler["bolumler"]) >= \
@@ -415,6 +418,8 @@ for i, k1 in enumerate(anahtarlar):
             log_satirlari.append(
                 f"BIRLESTI '{diziler[kucuk_k]['ad']}' -> '{diziler[buyuk_k]['ad']}'")
             del diziler[kucuk_k]
+            if buyuk_k != k1:
+                break
 
 diziler = {k: v for k, v in diziler.items()
            if len(v["bolumler"]) >= EN_AZ_BOLUM}
@@ -478,9 +483,11 @@ if LINK_KONTROL:
 
 hazir.sort(key=lambda x: x[0])
 
+# ---------- YAZ: toplu + dizi/a/arka sokaklar.m3u ----------
 if os.path.isdir(DIZI_KLASOR):
     shutil.rmtree(DIZI_KLASOR)
 
+dosya_sayisi = 0
 with open(HEDEF, "w", encoding="utf-8") as f, \
      open(BILGI, "w", encoding="utf-8") as bf:
     f.write("#EXTM3U\n")
@@ -510,9 +517,10 @@ with open(HEDEF, "w", encoding="utf-8") as f, \
         with open(tek_yol, "w", encoding="utf-8") as tf:
             tf.write("#EXTM3U\n")
             tf.writelines(satirlar)
+        dosya_sayisi += 1
 
 with open(LOG, "w", encoding="utf-8") as f:
     f.write("\n".join(log_satirlari))
 
-print("Yazildi:", HEDEF, "|", DIZI_KLASOR + "/", "|", BILGI,
-      "|", LOG, "| Dizi:", len(hazir))
+print("Yazildi:", HEDEF, "|", DIZI_KLASOR + "/", dosya_sayisi, "dosya |",
+      BILGI, "|", LOG, "| Dizi:", len(hazir))
