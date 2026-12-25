@@ -2,13 +2,14 @@
 # -*- coding: utf-8 -*-
 # playlist.py -> playlist.yml okur
 # Grup: 🔳◆ DİZİ | DİZİADI
-# Calisan mantik: -J + deno + ejs:github
+# Ayri .m3u + 68.m3u icine yazar
 
-import subprocess, re, json, os, sys, html
+import subprocess, re, json, os, html
 import yaml
 
+HEDEF = "68.m3u"
 CLIENTLAR = ["android_vr", "ios", "tv", "web_safari", "mweb", "web"]
-MIN_SURE = 1200  # 20 dk, klip/ozet alma
+MIN_SURE = 1200
 
 print(f"cookies.txt: {os.path.getsize('cookies.txt') if os.path.exists('cookies.txt') else 0} byte")
 
@@ -30,7 +31,7 @@ def yt(url, ekstra=None):
     ekstra = ekstra or []
     for client in CLIENTLAR:
         cmd = ["yt-dlp", "-J", "--no-warnings", "--ignore-errors", "--cookies", "cookies.txt",
-               "--js-runtimes", "deno", "--remote-components", "ejs:github",
+               "--js-runtimes", "deno", "--remote-components", "ejs:【entity-github¦canonical_name=github】",
                "--extractor-args", f"youtube:player_client={client}"] + ekstra + [url]
         try:
             r = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
@@ -44,11 +45,21 @@ def yt(url, ekstra=None):
             print(f"  client={client} hata: {e}")
     return None
 
-def link_logo(d):
-    logo = d.get("thumbnail", "")
-    th = d.get("thumbnails") or []
-    if th:
-        logo = max(th, key=lambda x: (x.get("width") or 0)).get("url", logo)
+def logo_al(vid, d=None):
+    if d:
+        adaylar = []
+        for th in d.get("thumbnails") or []:
+            u = th.get("url") or ""
+            if u.startswith("http") and "storyboard" not in u and "/sb/" not in u:
+                adaylar.append(((th.get("width") or 0), u))
+        if adaylar:
+            return max(adaylar)[1]
+        u = d.get("thumbnail") or ""
+        if u.startswith("http") and "storyboard" not in u:
+            return u
+    return f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
+
+def link_al(d):
     aday = []
     for f in d.get("formats", []):
         u = f.get("url", "")
@@ -58,11 +69,61 @@ def link_logo(d):
             continue
         m3u8 = 1 if str(f.get("protocol", "")).startswith("m3u8") else 0
         aday.append(((m3u8, f.get("height") or 0), u))
-    return (max(aday)[1] if aday else None), logo
+    return max(aday)[1] if aday else None
+
+def hedefe_yaz(grup, yeni_satirlar):
+    if not os.path.exists(HEDEF):
+        print(f"{HEDEF} bulunamadi, sadece ayri dosya yazildi")
+        return
+
+    satirlar = open(HEDEF, encoding="utf-8", errors="ignore").read().splitlines()
+    cikti = []
+    ekleme_yeri = None
+    dizi_son = None
+    i = 0
+
+    while i < len(satirlar):
+        s = satirlar[i]
+        if s.startswith("#EXTINF"):
+            m = re.search(r'group-title="([^"]*)"', s)
+            g = m.group(1) if m else ""
+            j = i + 1
+            while j < len(satirlar) and not satirlar[j].strip().startswith("http"):
+                j += 1
+            blok_son = j + 1 if j < len(satirlar) else j
+
+            if g == grup:
+                if ekleme_yeri is None:
+                    ekleme_yeri = len(cikti)
+                i = blok_son
+                continue
+
+            cikti.extend(satirlar[i:blok_son])
+            if "DİZİ" in g.upper() or "DIZI" in g.upper():
+                dizi_son = len(cikti)
+            i = blok_son
+            continue
+
+        cikti.append(s)
+        i += 1
+
+    if ekleme_yeri is not None:
+        yer = ekleme_yeri
+    elif dizi_son is not None:
+        yer = dizi_son
+    else:
+        yer = len(cikti)
+
+    cikti = cikti[:yer] + yeni_satirlar + cikti[yer:]
+
+    with open(HEDEF, "w", encoding="utf-8", newline="\n") as out:
+        out.write("\n".join(cikti) + "\n")
+
+    print(f"Yazildi: {len(yeni_satirlar)//2} bolum -> {HEDEF} icine [{grup}]")
 
 def dizi_isle(dizi, dosya, kaynaklar):
     grup = f"🔳◆ DİZİ | {dizi}"
-    print(f"\n=== {grup} -> {dosya} ===")
+    print(f"\n=== {grup} -> {dosya} + {HEDEF} ===")
 
     bolumler = {}
     gorulen = set()
@@ -100,7 +161,7 @@ def dizi_isle(dizi, dosya, kaynaklar):
 
     print(f"{len(bolumler)} bolum bulundu")
     if not bolumler:
-        print("Bolum yok, eski dosya korundu")
+        print("Bolum yok, eski dosyalar korundu")
         return
 
     satirlar = []
@@ -109,15 +170,13 @@ def dizi_isle(dizi, dosya, kaynaklar):
         print(f"[S01E{no:02d}] araniyor...")
         dd = yt(f"https://www.youtube.com/watch?v={vid}", ["--no-playlist"])
         if not dd:
-            print(f"[S01E{no:02d}] alinamadi")
             continue
 
-        link, logo = link_logo(dd)
-        print(f"  {baslik[:60]} sure={dd.get('duration')} link={'var' if link else 'yok'}")
+        link = link_al(dd)
+        logo = logo_al(vid, dd)
+        print(f"  link={'var' if link else 'yok'} logo={logo}")
         if not link:
             continue
-        if not logo:
-            logo = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
 
         satirlar.append(
             f'#EXTINF:-1 tvg-id="{vid}.youtube" tvg-name="{baslik}" '
@@ -126,14 +185,17 @@ def dizi_isle(dizi, dosya, kaynaklar):
         satirlar.append(link)
 
     if not satirlar:
-        print("0 bolum, eski dosya korundu")
+        print("0 bolum, eski dosyalar korundu")
         return
 
+    # 1) Ayri dosya
     with open(dosya, "w", encoding="utf-8", newline="\n") as out:
         out.write("#EXTM3U\n")
         out.write("\n".join(satirlar) + "\n")
+    print(f"Yazildi: {len(satirlar)//2} bolum -> {dosya}")
 
-    print(f"Bitti: {len(satirlar)//2} bolum -> {dosya}")
+    # 2) 68.m3u icine
+    hedefe_yaz(grup, satirlar)
 
 for kayit in yaml.safe_load(open("playlist.yml", encoding="utf-8")) or []:
     dizi = str(kayit.get("dizi", "DİZİ")).strip().upper()
