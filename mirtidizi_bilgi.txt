@@ -268,7 +268,7 @@ In a border village, Güzelyurt, where life flows calmly, in the town's largest 
 🇹🇷 SON BAHAR (2008) | Drama, Romance | 12 bolum |  | dizi/s/son bahar.m3u
 
 
-🇹🇷 FRİNGE (2008) | Bilim Kurgu & Fantazi, Dram, Gizem | 53 bolum | json-tum_diziler | dizi/f/fringe.m3u
+🇹🇷 FRİNGE (2008) | Bilim Kurgu & Fantazi, Dram, Gizem | 70 bolum | json-tum_diziler | dizi/f/fringe.m3u
 
 
 🇹🇷 ASİ (2007) | Drama, Family, Romance | 71 bolum |  | dizi/a/asi.m3u
