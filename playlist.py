@@ -135,7 +135,7 @@ def dizi_isle(dizi, dosya, kaynaklar):
     print(f"Bitti: {dosya} - {len(bolumler)} bölüm, {len(digerler)} diğer")
 
 def main():
-    with open("kaynak.yml", encoding="utf-8") as f:
+    with open("playlist.yml", encoding="utf-8") as f:
         liste = yaml.safe_load(f) or []
 
     for kayit in liste:
