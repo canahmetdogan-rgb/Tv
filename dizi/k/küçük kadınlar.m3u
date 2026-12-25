@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b58b5f493ba176857f840.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E01
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/3e67_338/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b58f3f493ba176857f846.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E02
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/4d18_341/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b594ff493ba176857f84e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E03
@@ -97,16 +95,12 @@ https://kanaldvod.duhnet.tv/S5/HLS_VOD/33167_65ba/index.m3u8
 https://kanaldvod.duhnet.tv/S5/HLS_VOD/33169_b05e/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c522ef493b8058c8906a2.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E49
 https://kanaldvod.duhnet.tv/S5/HLS_VOD/33170_da81/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c5257f493b8058c8906a9.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E50
-https://kanaldvod.duhnet.tv/S5/HLS_VOD/33172_2b67/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c58a0f493b8058c890778.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E51
 https://kanaldvod.duhnet.tv/S5/HLS_VOD/33171_7823/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c529df493b8058c8906af.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E52
 https://kanaldvod.duhnet.tv/S5/HLS_VOD/33173_7ca7/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c52d9f493b8058c8906b7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E53
 https://kanaldvod.duhnet.tv/S5/HLS_VOD/33324_6547/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c5397f493b8058c8906bf.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E54
-https://kanaldvod.duhnet.tv/S5/HLS_VOD/33323_dfa8/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c53c8f493b8058c8906c7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E55
 https://kanaldvod.duhnet.tv/S5/HLS_VOD/33322_25c2/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c53f4f493b8058c8906cf.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E56
@@ -133,8 +127,6 @@ https://kanaldvod.duhnet.tv/S5/HLS_VOD/33334_5894/index.m3u8
 https://kanaldvod.duhnet.tv/S5/HLS_VOD/33336_a1ab/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c5857f493b8058c890772.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E67
 https://kanaldvod.duhnet.tv/S5/HLS_VOD/33337_1593/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c5638f493b8058c890725.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E68
-https://kanaldvod.duhnet.tv/S5/HLS_VOD/33335_b823/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c5661f493b8058c89072c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E69
 https://kanaldvod.duhnet.tv/S5/HLS_VOD/33338_5f36/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c5692f493b8058c890733.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E70
@@ -145,8 +137,6 @@ https://kanaldvod.duhnet.tv/S5/HLS_VOD/33491_6596/index.m3u8
 https://kanaldvod.duhnet.tv/S5/HLS_VOD/33489_386f/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c5732f493b8058c890744.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E73
 https://kanaldvod.duhnet.tv/S5/HLS_VOD/33492_65b5/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c575af493b8058c89074b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E74
-https://kanaldvod.duhnet.tv/S5/HLS_VOD/33490_ad86/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c5783f493b8058c890754.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E75
 https://kanaldvod.duhnet.tv/S5/HLS_VOD/33493_689a/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c57acf493b8058c89075c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK KADINLAR (2008)",S01E76

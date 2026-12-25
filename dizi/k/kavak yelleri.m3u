@@ -1,20 +1,12 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dbe6af493b8081893cf56.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E01
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e873_275/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dc646f493b8081893d075.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E02
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/9c18_276/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dc686f493b8081893d07f.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E03
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/7eba_279/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dc6abf493b8081893d087.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E04
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/fb3a_286/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dc6d6f493b8081893d091.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E05
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/3efd_298/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dc88bf493b8081893d129.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E07
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/72b8_417/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dc8abf493b8081893d13c.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E08
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/1f95_771/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dc8e4f493b8081893d15c.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E09
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/4e56_774/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dc95bf493b8081893d19d.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E10
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/3dfe_429/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dc93ff493b8081893d18b.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E11
@@ -57,20 +49,14 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/fb0e_960/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e542_961/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dce84f493b8081893d2c0.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E30
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/6f7a_962/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dcec4f493b8081893d2c9.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E31
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/90fd_1411/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dcf1ff493b8081893d2d2.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E32
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/cec3_1413/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dcf55f493b8081893d2d7.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E33
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/c0eb_1416/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dcf92f493b8081893d2ea.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E34
 https://kanaldvod.duhnet.tv/S11/HLS_VOD/249073_2779/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dcfe1f493b8081893d31e.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E35
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/df8a_1422/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de833f493b8081893d650.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E36
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e8e5_1424/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de892f493b8081893d65d.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E37
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/d1b8_1427/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de920f493b8081893d66f.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E38
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/8515_1430/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de95cf493b8081893d67b.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E39
@@ -79,8 +65,6 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/2173_1432/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/096b_1435/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de9dff493b8081893d699.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E41
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/d023_1660/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f1dcdf493b82fa470ff3b.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E42
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/6783_1661/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f2155f493b82fa470ff63.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E43
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/bed0_1662/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f2186f493b82fa470ff67.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E44
@@ -89,10 +73,6 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/9ed0_1663/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/7c45_1664/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f21d7f493b82fa470ff7b.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E46
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/935c_1665/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f2205f493b82fa470ff82.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E47
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/6248_1970/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f222cf493b82fa470ff86.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E48
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/d43e_1667/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f2253f493b82fa470ff8b.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E49
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/2b98_1668/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f2280f493b82fa470ff8f.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E50
@@ -107,8 +87,6 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/60ad_1673/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/5731_1674/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3823f493b82fa4710172.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E55
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e264_1675/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3870f493b82fa4710178.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E56
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/4bab_1775/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f38a4f493b82fa471017c.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E57
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/883a_1770/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f38cef493b82fa4710180.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E58
@@ -117,18 +95,10 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/dab3_1771/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/464d_1772/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f392af493b82fa471018a.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E60
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/7fc6_1773/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3963f493b82fa471018d.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E61
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/63f5_1777/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f398ef493b82fa4710190.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E62
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/0a5a_1776/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f39b7f493b82fa4710196.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E63
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/c2a8_1781/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f39e1f493b82fa4710199.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E64
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/8138_1779/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3a03f493b82fa47101a3.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E65
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/e66f_1780/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3b25f493b82fa47101b6.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E66
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/3ee0_1784/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3b51f493b82fa47101be.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E67
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/09c5_1787/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3b73f493b82fa47101c4.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E68
@@ -157,8 +127,6 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/358b_2087/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/5920_2088/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3f43f493b82fa4710243.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E80
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e444_2090/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3f68f493b82fa4710248.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E81
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/3f0c_2091/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3f91f493b82fa471024e.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E82
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/7fdf_2092/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3fcef493b82fa4710256.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E83
@@ -215,8 +183,6 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/caff_2372/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/0a70_2375/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f5270f493b82fa4710359.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E109
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/aeb9_2377/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f52a5f493b82fa471035e.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E110
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/2470_2380/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f52d2f493b82fa4710361.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E111
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/110c_2513/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f5305f493b82fa4710366.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E112

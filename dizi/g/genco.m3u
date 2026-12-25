@@ -1,12 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492b346f493b81bbc2e0d7c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GENCO (2007)",S01E01
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/5754_343/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492b392f493b81bbc2e0d88.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GENCO (2007)",S01E02
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/b11b_344/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492b3ddf493b81bbc2e0d9a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GENCO (2007)",S01E03
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/707d_346/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492b426f493b81bbc2e0da2.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GENCO (2007)",S01E04
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/36eb_386/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492b47cf493b81bbc2e0da7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GENCO (2007)",S01E05
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/819b_388/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492b4e9f493b81bbc2e0db9.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GENCO (2007)",S01E06
@@ -81,8 +77,6 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/ff31_1572/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/38bb_1577/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492cc06f493b81bbc2e0e63.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GENCO (2007)",S01E41
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/1818_1582/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492cc58f493b81bbc2e0e69.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GENCO (2007)",S01E42
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/44ce_1587/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492cde3f493b81bbc2e0e7b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GENCO (2007)",S01E43
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/548a_1591/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492ce48f493b81bbc2e0e81.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GENCO (2007)",S01E44
@@ -95,8 +89,6 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/9715_1604/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/14bb_1605/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492d0f1f493b81bbc2e0eaf.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GENCO (2007)",S01E48
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/d92e_1612/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492d182f493b81bbc2e0eb9.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GENCO (2007)",S01E49
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/1d04_1615/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492d208f493b81bbc2e0ebe.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GENCO (2007)",S01E50
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/fd0f_1617/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492d438f493b81bbc2e0f3d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GENCO (2007)",S01E51
