@@ -7,9 +7,19 @@ import subprocess, re, os, html
 import yaml
 
 COOKIES = ["--cookies", "cookies.txt"] if os.path.exists("cookies.txt") else []
-CLIENT = ["--extractor-args", "youtube:player_client=tv,ios,web"]
+
+# Sirasiyla denenecek istemciler, cookies web'de calisir
+ISTEMCILER = [
+    "web",
+    "mweb",
+    "web_safari",
+    "tv,ios,web",
+    "android_vr",
+]
 
 print("cookies.txt var" if COOKIES else "cookies.txt YOK")
+if COOKIES:
+    print(f"cookies boyutu: {os.path.getsize('cookies.txt')} byte")
 
 def temizle(metin):
     metin = html.unescape(str(metin or ""))
@@ -26,48 +36,61 @@ def bolum_no(baslik):
     return None
 
 def link_logo_al(url):
-    cmd = ["yt-dlp", "-g",
-           "-f", "best[protocol^=m3u8]/best[ext=mp4][acodec!=none][vcodec!=none]/best",
-           "--print", "%(thumbnail)s",
-           "--no-playlist", "--no-warnings",
-           ] + COOKIES + CLIENT + [url]
-    link = None
-    logo = ""
-    try:
-        r = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
-        for s in r.stdout.strip().splitlines():
-            s = s.strip()
-            if not s.startswith("http"):
-                continue
-            if "googlevideo" in s:
-                link = link or s
-            elif not logo:
-                logo = s
-        if not link:
-            print(r.stderr[-400:])
-    except Exception as e:
-        print(e)
-    return link, logo
+    for istemci in ISTEMCILER:
+        cmd = ["yt-dlp", "-g",
+               "-f", "best[protocol^=m3u8]/best[ext=mp4][acodec!=none][vcodec!=none]/best",
+               "--print", "%(thumbnail)s",
+               "--no-playlist", "--no-warnings",
+               "--extractor-args", f"youtube:player_client={istemci}",
+               ] + COOKIES + [url]
+        link = None
+        logo = ""
+        try:
+            r = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
+            for s in r.stdout.strip().splitlines():
+                s = s.strip()
+                if not s.startswith("http"):
+                    continue
+                if "googlevideo" in s:
+                    link = link or s
+                elif not logo:
+                    logo = s
+            if link:
+                print(f"  istemci={istemci} OK")
+                return link, logo
+            else:
+                print(f"  istemci={istemci} olmadi")
+        except Exception as e:
+            print(f"  istemci={istemci} hata: {e}")
+
+    return None, ""
 
 def bolumleri_listele(url):
     if "/@" in url and "/videos" not in url and "playlist" not in url:
         url = url.rstrip("/") + "/videos"
 
     cmd = ["yt-dlp", "--flat-playlist", "--no-warnings",
-           "--print", "%(id)s|%(title)s",
-           ] + COOKIES + CLIENT + [url]
+           "--print", "%(id)s|%(duration)s|%(title)s",
+           "--extractor-args", "youtube:player_client=tv,ios,web",
+           ] + COOKIES + [url]
 
     liste = []
     try:
         r = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
         for s in r.stdout.strip().splitlines():
-            if "|" not in s:
+            p = s.split("|", 2)
+            if len(p) < 3:
                 continue
-            vid, baslik = s.split("|", 1)
-            vid = vid.strip()
-            baslik = temizle(baslik)
+            vid, sure, baslik = p[0].strip(), p[1].strip(), temizle(p[2])
             if not vid or not baslik:
                 continue
+
+            # 20 dakikadan kisa ise klip/ozet, alma
+            try:
+                if float(sure) < 1200:
+                    continue
+            except Exception:
+                pass
 
             b = baslik.lower()
             if any(x in b for x in ["fragman", "trailer", "tanıtım", "tanitim",
@@ -119,7 +142,7 @@ def dizi_isle(dizi, dosya, kaynaklar):
         if not logo:
             logo = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
 
-        print(f"[S01E{no:02d}] OK logo={'var' if logo else 'yok'}")
+        print(f"[S01E{no:02d}] OK")
         satirlar.append(
             f'#EXTINF:-1 tvg-id="{vid}.youtube" tvg-name="{baslik}" '
             f'tvg-logo="{logo}" group-title="{grup}",S01E{no:02d}\n{link}\n'
@@ -128,6 +151,7 @@ def dizi_isle(dizi, dosya, kaynaklar):
 
     if basarili == 0:
         print("Hic link alinamadi, eski dosya korundu")
+        print("Cookies eski olabilir, yenisini secret'a yapistir")
         return
 
     with open(dosya, "w", encoding="utf-8") as out:
