@@ -20,10 +20,17 @@ concurrency:
 jobs:
   playlist:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+
+      - name: Guncel listeyi cek
+        run: |
+          git config user.name "MIRTI68 Bot"
+          git config user.email "bot@mirti68.local"
+          git pull --rebase
 
       - uses: actions/setup-python@v5
         with:
@@ -57,10 +64,21 @@ jobs:
 
       - name: Commit at
         run: |
-          git config user.name "MIRTI68 Bot"
-          git config user.email "bot@mirti68.local"
+          rm -f cookies.txt
           git add -A -- '*.m3u'
-          git diff --cached --quiet && echo "Degisiklik yok" && exit 0
+          if git diff --cached --quiet; then
+            echo "Degisiklik yok"
+            exit 0
+          fi
+          git status --short
           git commit -m "Playlist guncellendi"
-          git pull --rebase
-          git push
+          for i in 1 2 3; do
+            if git push; then
+              echo "Push tamam"
+              exit 0
+            fi
+            echo "Push olmadi, rebase yapip tekrar deniyorum: $i"
+            git pull --rebase
+          done
+          echo "Push 3 denemede de olmadi"
+          exit 1
