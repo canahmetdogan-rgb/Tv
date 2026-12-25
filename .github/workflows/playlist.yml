@@ -30,7 +30,22 @@ jobs:
           python-version: '3.11'
 
       - name: Kur
-        run: pip install -U yt-dlp pyyaml
+        run: |
+          pip install -U yt-dlp pyyaml
+          yt-dlp --version
+
+      - name: Cookies yaz
+        env:
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+        run: |
+          if [ -n "$YT_COOKIES" ]; then
+            printf '%s' "$YT_COOKIES" > cookies.txt
+            echo "Cookies secret'tan yazildi: $(wc -c < cookies.txt) byte"
+          elif [ -f cookies.txt ]; then
+            echo "Repo'daki cookies.txt kullanilacak: $(wc -c < cookies.txt) byte"
+          else
+            echo "UYARI: cookies yok"
+          fi
 
       - name: Playlist oluştur
         run: python playlist.py
