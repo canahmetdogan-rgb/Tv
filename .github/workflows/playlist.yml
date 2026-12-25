@@ -1,0 +1,46 @@
+name: Playlist
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'playlist.yml'
+      - 'playlist.py'
+      - '.github/workflows/playlist.yml'
+  schedule:
+    - cron: '15 */4 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: playlist
+  cancel-in-progress: false
+
+jobs:
+  playlist:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Kur
+        run: pip install -U yt-dlp pyyaml
+
+      - name: Playlist oluştur
+        run: python playlist.py
+
+      - name: Commit at
+        run: |
+          git config user.name "MIRTI68 Bot"
+          git config user.email "bot@mirti68.local"
+          git add -A -- '*.m3u'
+          git diff --cached --quiet && echo "Degisiklik yok" && exit 0
+          git commit -m "Playlist guncellendi"
+          git pull --rebase
+          git push
