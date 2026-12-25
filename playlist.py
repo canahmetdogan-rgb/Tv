@@ -31,7 +31,7 @@ def yt(url, ekstra=None):
     ekstra = ekstra or []
     for client in CLIENTLAR:
         cmd = ["yt-dlp", "-J", "--no-warnings", "--ignore-errors", "--cookies", "cookies.txt",
-               "--js-runtimes", "deno", "--remote-components", "ejs:【entity-github¦canonical_name=github】",
+               "--js-runtimes", "deno", "--remote-components", "ejs:github",
                "--extractor-args", f"youtube:player_client={client}"] + ekstra + [url]
         try:
             r = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
@@ -188,13 +188,11 @@ def dizi_isle(dizi, dosya, kaynaklar):
         print("0 bolum, eski dosyalar korundu")
         return
 
-    # 1) Ayri dosya
     with open(dosya, "w", encoding="utf-8", newline="\n") as out:
         out.write("#EXTM3U\n")
         out.write("\n".join(satirlar) + "\n")
     print(f"Yazildi: {len(satirlar)//2} bolum -> {dosya}")
 
-    # 2) 68.m3u icine
     hedefe_yaz(grup, satirlar)
 
 for kayit in yaml.safe_load(open("playlist.yml", encoding="utf-8")) or []:
