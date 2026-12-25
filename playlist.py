@@ -1,25 +1,16 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-# playlist.py -> playlist.yml okur, her diziyi ayri .m3u yapar
+# playlist.py -> playlist.yml okur
 # Grup: 🔳◆ DİZİ | DİZİADI
+# Calisan mantik: -J + deno + ejs:github
 
-import subprocess, re, os, html
+import subprocess, re, json, os, sys, html
 import yaml
 
-COOKIES = ["--cookies", "cookies.txt"] if os.path.exists("cookies.txt") else []
+CLIENTLAR = ["android_vr", "ios", "tv", "web_safari", "mweb", "web"]
+MIN_SURE = 1200  # 20 dk, klip/ozet alma
 
-# Sirasiyla denenecek istemciler, cookies web'de calisir
-ISTEMCILER = [
-    "web",
-    "mweb",
-    "web_safari",
-    "tv,ios,web",
-    "android_vr",
-]
-
-print("cookies.txt var" if COOKIES else "cookies.txt YOK")
-if COOKIES:
-    print(f"cookies boyutu: {os.path.getsize('cookies.txt')} byte")
+print(f"cookies.txt: {os.path.getsize('cookies.txt') if os.path.exists('cookies.txt') else 0} byte")
 
 def temizle(metin):
     metin = html.unescape(str(metin or ""))
@@ -35,62 +26,64 @@ def bolum_no(baslik):
         return int(m.group(1))
     return None
 
-def link_logo_al(url):
-    for istemci in ISTEMCILER:
-        cmd = ["yt-dlp", "-g",
-               "-f", "best[protocol^=m3u8]/best[ext=mp4][acodec!=none][vcodec!=none]/best",
-               "--print", "%(thumbnail)s",
-               "--no-playlist", "--no-warnings",
-               "--extractor-args", f"youtube:player_client={istemci}",
-               ] + COOKIES + [url]
-        link = None
-        logo = ""
+def yt(url, ekstra=None):
+    ekstra = ekstra or []
+    for client in CLIENTLAR:
+        cmd = ["yt-dlp", "-J", "--no-warnings", "--ignore-errors", "--cookies", "cookies.txt",
+               "--js-runtimes", "deno", "--remote-components", "ejs:github",
+               "--extractor-args", f"youtube:player_client={client}"] + ekstra + [url]
         try:
-            r = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
-            for s in r.stdout.strip().splitlines():
-                s = s.strip()
-                if not s.startswith("http"):
-                    continue
-                if "googlevideo" in s:
-                    link = link or s
-                elif not logo:
-                    logo = s
-            if link:
-                print(f"  istemci={istemci} OK")
-                return link, logo
-            else:
-                print(f"  istemci={istemci} olmadi")
+            r = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
+            if r.returncode == 0 and r.stdout.strip():
+                d = json.loads(r.stdout)
+                if "--flat-playlist" in ekstra or d.get("formats") or d.get("entries"):
+                    print(f"  client={client} OK")
+                    return d
+            print(f"  client={client} olmadi")
         except Exception as e:
-            print(f"  istemci={istemci} hata: {e}")
+            print(f"  client={client} hata: {e}")
+    return None
 
-    return None, ""
+def link_logo(d):
+    logo = d.get("thumbnail", "")
+    th = d.get("thumbnails") or []
+    if th:
+        logo = max(th, key=lambda x: (x.get("width") or 0)).get("url", logo)
+    aday = []
+    for f in d.get("formats", []):
+        u = f.get("url", "")
+        if "googlevideo" not in u:
+            continue
+        if f.get("acodec") in (None, "none") or f.get("vcodec") in (None, "none"):
+            continue
+        m3u8 = 1 if str(f.get("protocol", "")).startswith("m3u8") else 0
+        aday.append(((m3u8, f.get("height") or 0), u))
+    return (max(aday)[1] if aday else None), logo
 
-def bolumleri_listele(url):
-    if "/@" in url and "/videos" not in url and "playlist" not in url:
-        url = url.rstrip("/") + "/videos"
+def dizi_isle(dizi, dosya, kaynaklar):
+    grup = f"🔳◆ DİZİ | {dizi}"
+    print(f"\n=== {grup} -> {dosya} ===")
 
-    cmd = ["yt-dlp", "--flat-playlist", "--no-warnings",
-           "--print", "%(id)s|%(duration)s|%(title)s",
-           "--extractor-args", "youtube:player_client=tv,ios,web",
-           ] + COOKIES + [url]
+    bolumler = {}
+    gorulen = set()
 
-    liste = []
-    try:
-        r = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
-        for s in r.stdout.strip().splitlines():
-            p = s.split("|", 2)
-            if len(p) < 3:
+    for url in kaynaklar:
+        url = str(url).strip()
+        if "/@" in url and "/videos" not in url and "playlist" not in url:
+            url = url.rstrip("/") + "/videos"
+
+        print(f"Cekiliyor: {url}")
+        d = yt(url, ["--flat-playlist", "--playlist-items", "1:100"])
+        if not d:
+            continue
+
+        for e in d.get("entries") or []:
+            vid = e.get("id")
+            baslik = temizle(e.get("title"))
+            if not vid or not baslik or vid in gorulen:
                 continue
-            vid, sure, baslik = p[0].strip(), p[1].strip(), temizle(p[2])
-            if not vid or not baslik:
+            if (e.get("duration") or 0) < MIN_SURE:
                 continue
-
-            # 20 dakikadan kisa ise klip/ozet, alma
-            try:
-                if float(sure) < 1200:
-                    continue
-            except Exception:
-                pass
 
             b = baslik.lower()
             if any(x in b for x in ["fragman", "trailer", "tanıtım", "tanitim",
@@ -101,63 +94,46 @@ def bolumleri_listele(url):
             if no is None:
                 continue
 
-            liste.append((no, baslik, vid))
-
-        if not liste:
-            print(r.stderr[-400:])
-    except Exception as e:
-        print(e)
-
-    print(f"  {len(liste)} bolum bulundu")
-    return liste
-
-def dizi_isle(dizi, dosya, kaynaklar):
-    grup = f"🔳◆ DİZİ | {dizi}"
-    print(f"\n=== {grup} -> {dosya} ===")
-
-    bolumler = {}
-    for url in kaynaklar:
-        url = str(url).strip()
-        print(f"Cekiliyor: {url}")
-        for no, baslik, vid in bolumleri_listele(url):
+            gorulen.add(vid)
             if no not in bolumler:
                 bolumler[no] = (baslik, vid)
 
+    print(f"{len(bolumler)} bolum bulundu")
     if not bolumler:
-        print("Bolum bulunamadi, dosya yazilmadi")
+        print("Bolum yok, eski dosya korundu")
         return
 
-    satirlar = ["#EXTM3U\n"]
-    basarili = 0
-
+    satirlar = []
     for no in sorted(bolumler):
         baslik, vid = bolumler[no]
-        print(f"[S01E{no:02d}] aranıyor...")
-        link, logo = link_logo_al(f"https://www.youtube.com/watch?v={vid}")
-
-        if not link:
-            print(f"[S01E{no:02d}] link alinamadi")
+        print(f"[S01E{no:02d}] araniyor...")
+        dd = yt(f"https://www.youtube.com/watch?v={vid}", ["--no-playlist"])
+        if not dd:
+            print(f"[S01E{no:02d}] alinamadi")
             continue
 
+        link, logo = link_logo(dd)
+        print(f"  {baslik[:60]} sure={dd.get('duration')} link={'var' if link else 'yok'}")
+        if not link:
+            continue
         if not logo:
             logo = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
 
-        print(f"[S01E{no:02d}] OK")
         satirlar.append(
             f'#EXTINF:-1 tvg-id="{vid}.youtube" tvg-name="{baslik}" '
-            f'tvg-logo="{logo}" group-title="{grup}",S01E{no:02d}\n{link}\n'
+            f'tvg-logo="{logo}" group-title="{grup}",S01E{no:02d}'
         )
-        basarili += 1
+        satirlar.append(link)
 
-    if basarili == 0:
-        print("Hic link alinamadi, eski dosya korundu")
-        print("Cookies eski olabilir, yenisini secret'a yapistir")
+    if not satirlar:
+        print("0 bolum, eski dosya korundu")
         return
 
-    with open(dosya, "w", encoding="utf-8") as out:
-        out.writelines(satirlar)
+    with open(dosya, "w", encoding="utf-8", newline="\n") as out:
+        out.write("#EXTM3U\n")
+        out.write("\n".join(satirlar) + "\n")
 
-    print(f"Bitti: {basarili}/{len(bolumler)} bolum -> {dosya}")
+    print(f"Bitti: {len(satirlar)//2} bolum -> {dosya}")
 
 for kayit in yaml.safe_load(open("playlist.yml", encoding="utf-8")) or []:
     dizi = str(kayit.get("dizi", "DİZİ")).strip().upper()
