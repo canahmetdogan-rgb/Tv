@@ -1,0 +1,11 @@
+- dizi: "GÜNEŞLİ GÜNLER"
+  dosya: "gunesli.m3u"
+  kaynaklar:
+    - "https://www.youtube.com/playlist?list=PLINMt9l8k2WI"
+    - "https://www.youtube.com/@güneşligünlertrt/videos"
+
+# Yeni dizi:
+# - dizi: "DİZİ ADI"
+#   dosya: "diziadi.m3u"
+#   kaynaklar:
+#     - "https://www.youtube.com/playlist?list=XXXX"
