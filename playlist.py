@@ -7,6 +7,7 @@
 import subprocess, re, json, os, sys, html
 import yaml
 
+HEDEF = "68.m3u"
 CLIENTLAR = ["android_vr", "ios", "tv", "web_safari", "mweb", "web"]
 MIN_SURE = 1200  # 20 dk, klip/ozet alma
 
@@ -60,9 +61,55 @@ def link_logo(d):
         aday.append(((m3u8, f.get("height") or 0), u))
     return (max(aday)[1] if aday else None), logo
 
+def hedefe_yaz(grup, yeni_satirlar):
+    if not os.path.exists(HEDEF):
+        print(f"{HEDEF} bulunamadi, sadece ayri dosya yazildi")
+        return
+
+    satirlar = open(HEDEF, encoding="utf-8", errors="ignore").read().splitlines()
+    cikti = []
+    ekleme_yeri = None
+    dizi_son = None
+    i = 0
+
+    while i < len(satirlar):
+        s = satirlar[i]
+        if s.startswith("#EXTINF"):
+            m = re.search(r'group-title="([^"]*)"', s)
+            g = m.group(1) if m else ""
+            j = i + 1
+            while j < len(satirlar) and not satirlar[j].strip().startswith("http"):
+                j += 1
+            blok_son = j + 1 if j < len(satirlar) else j
+
+            if g == grup:
+                if ekleme_yeri is None:
+                    ekleme_yeri = len(cikti)
+                i = blok_son
+                continue
+
+            cikti.extend(satirlar[i:blok_son])
+            if "DİZİ" in g.upper() or "DIZI" in g.upper():
+                dizi_son = len(cikti)
+            i = blok_son
+            continue
+
+        cikti.append(s)
+        i += 1
+
+    yer = ekleme_yeri if ekleme_yeri is not None else (
+        dizi_son if dizi_son is not None else len(cikti))
+
+    cikti = cikti[:yer] + yeni_satirlar + cikti[yer:]
+
+    with open(HEDEF, "w", encoding="utf-8", newline="\n") as out:
+        out.write("\n".join(cikti) + "\n")
+
+    print(f"Yazildi: {len(yeni_satirlar)//2} bolum -> {HEDEF} icine [{grup}]")
+
 def dizi_isle(dizi, dosya, kaynaklar):
     grup = f"🔳◆ DİZİ | {dizi}"
-    print(f"\n=== {grup} -> {dosya} ===")
+    print(f"\n=== {grup} -> {dosya} + {HEDEF} ===")
 
     bolumler = {}
     gorulen = set()
@@ -134,6 +181,7 @@ def dizi_isle(dizi, dosya, kaynaklar):
         out.write("\n".join(satirlar) + "\n")
 
     print(f"Bitti: {len(satirlar)//2} bolum -> {dosya}")
+    hedefe_yaz(grup, satirlar)
 
 for kayit in yaml.safe_load(open("playlist.yml", encoding="utf-8")) or []:
     dizi = str(kayit.get("dizi", "DİZİ")).strip().upper()
