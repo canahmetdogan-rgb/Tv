@@ -268,7 +268,7 @@ In a border village, Güzelyurt, where life flows calmly, in the town's largest 
 🇹🇷 SON BAHAR (2008) | Drama, Romance | 12 bolum |  | dizi/s/son bahar.m3u
 
 
-🇹🇷 FRİNGE (2008) | Bilim Kurgu & Fantazi, Dram, Gizem | 70 bolum | json-tum_diziler | dizi/f/fringe.m3u
+🇹🇷 FRİNGE (2008) | Bilim Kurgu & Fantazi, Dram, Gizem | 50 bolum | json-tum_diziler | dizi/f/fringe.m3u
 
 
 🇹🇷 ASİ (2007) | Drama, Family, Romance | 71 bolum |  | dizi/a/asi.m3u
@@ -619,7 +619,7 @@ On her 16th birthday, Ayşegül finds out that she is part of a witch family. Wh
 🇹🇷 GECESESLERI | Dram, Aile, Komedi | 26 bolum | json-tum_diziler | dizi/g/geceseslerı.m3u
 
 
-🇹🇷 SEVDİĞİM SENSİN (2026) | Aile, Dram | 29 bolum | json-tum_diziler | dizi/s/sevdiğim sensin.m3u
+🇹🇷 SEVDİĞİM SENSİN (2026) | Aile, Dram | 30 bolum | json-tum_diziler | dizi/s/sevdiğim sensin.m3u
 
 
 🇹🇷 SEN AĞLAMA İSTANBUL (2024) | Aile, Dram | 8 bolum | json-tum_diziler | dizi/s/sen ağlama istanbul.m3u

@@ -57,3 +57,5 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b192912d048d568da677937&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/sev-bolum.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SEVDİĞİM SENSİN (2026)",S01E29
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b237242bd2a1d5e0ac32e18&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/s-30.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 SEVDİĞİM SENSİN (2026)",S01E30
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b2ce517bd2a1d5e0ac330d9&SecretKey=NtvApiSecret2014*&.m3u8

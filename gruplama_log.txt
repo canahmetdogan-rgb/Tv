@@ -266,7 +266,7 @@ ATLANDI (adsiz) grup='AILE' isim='14. Bölüm'
 'SAHİPSİZLER' (51 bolum) <- ['Sahipsizler']
 'KRAL KAYBEDERSE' (30 bolum) <- ['Kral Kaybederse']
 'ÇARPINTI' (13 bolum) <- ['Çarpıntı']
-'SEVDİĞİM SENSİN' (29 bolum) <- ['STARTV Dizileri', 'Sevdiğim Sensin']
+'SEVDİĞİM SENSİN' (30 bolum) <- ['STARTV Dizileri', 'Sevdiğim Sensin']
 'BAŞKALARININ HAYATI' (11 bolum) <- ['Başkalarının Hayatı', 'STARTV Dizileri']
 'ÇİRKİN' (11 bolum) <- ['STARTV Dizileri']
 '100 DAYS OF DECEPTİON' (16 bolum) <- ['💥 100 Days of Deception']
