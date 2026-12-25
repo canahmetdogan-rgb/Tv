@@ -21736,72 +21736,6 @@ https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798155302/ei/
 >>>>>>> fbb32d7 (dizishow guncellendi)
 #EXTINF:-1 tvg-id="menekse.show" tvg-name="MENEKSE 1. Bolum" tvg-logo="https://mo.ciner.com.tr/video/2026/12/06/ver1796656163/DC6E5C21D989741667A545D45EC48258_630x314.jpg" group-title="🔳◆ DİZİ | MENEKSE ⭕",MENEKSE - 1. Bolum
 https://vmcdn.ciner.com.tr/ht/2026/12/06/DC6E5C21D989741667A545D45EC48258.m3u8
-#EXTINF:-1 tvg-id="tuzlu-kahve.star" tvg-name="TUZLU KAHVE" tvg-logo="https://media.startv.com.tr/star-tv/images/banner(2).jpg" group-title="🔳◆ DİZİ | TUZLU KAHVE ⭕",TUZLU KAHVE - 1. Bolum
-https://startv-p3.mncdn.com/smil:tuzlu_kahve_s1b01_dd_smil.smil/playlist.m3u8?st=qTRr8Gj7a4Pf3v6VN5VA0A&e=1798237954&r=16
-#EXTINF:-1 tvg-id="tuzlu-kahve.star" tvg-name="TUZLU KAHVE" tvg-logo="https://media.startv.com.tr/star-tv/images/banner(2).jpg" group-title="🔳◆ DİZİ | TUZLU KAHVE ⭕",TUZLU KAHVE - 2. Bolum
-https://startv-p3.mncdn.com/smil:tuzlu_kahve_s1b02_smil.smil/playlist.m3u8?st=dTID9Yl80OSj9uQ6zeG3fw&e=1798237958&r=16
-#EXTINF:-1 tvg-id="tuzlu-kahve.star" tvg-name="TUZLU KAHVE" tvg-logo="https://media.startv.com.tr/star-tv/images/banner(2).jpg" group-title="🔳◆ DİZİ | TUZLU KAHVE ⭕",TUZLU KAHVE - 3. Bolum
-https://startv-p3.mncdn.com/smil:tuzlukahve_bolum3_star_smil.smil/playlist.m3u8?st=Zx9klSOLlfPulyWKjS47SA&e=1798237960
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 1. Bolum
-https://startv-p3.mncdn.com/smil:star_sevdigim_sensin_s1b01_25011998ks_DD_smil.smil/playlist.m3u8?st=LqYzxvD_eR5zWxdT2DVBLQ&e=1798237962&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 2. Bolum
-https://startv-p3.mncdn.com/smil:star_sevdigim_sensin_s1b02_dd_smil.smil/playlist.m3u8?st=7bhRTeFmHCMWt2fbP9dQwA&e=1798237964&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 3. Bolum
-https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b03_star_dd_smil.smil/playlist.m3u8?st=ugFcPVd-Rp6jxs60sBa2Cg&e=1798237967&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 4. Bolum
-https://startv-p3.mncdn.com/smil:sevdigimsensin_bolum4_star_1907_smil.smil/playlist.m3u8?st=kbIQiCvvb4UtPvPBUQn_mw&e=1798237969&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 5. Bolum
-https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b05_star_dd_smil.smil/playlist.m3u8?st=9_SGsT9Vtl6V-kUNfzbjjQ&e=1798237971&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 6. Bolum
-https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b06_25011998ks_dd_smil.smil/playlist.m3u8?st=foHJhP4M7WtGJ9YaT18VLg&e=1798237973&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 7. Bolum
-https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b07_star_dd_smil.smil/playlist.m3u8?st=BcNajrgi44kLswDnR9na5Q&e=1798237975&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 8. Bolum
-https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b08_star_dd_smil.smil/playlist.m3u8?st=4P5qfx3NMoaaYJb_xWr7Ig&e=1798237977&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 9. Bolum
-https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b09_star_dd_smil.smil/playlist.m3u8?st=b770CZEHyW96OCPFs2edOQ&e=1798237979&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 10. Bolum
-https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b10_ks199825_star_dd_smil.smil/playlist.m3u8?st=6WQXIqYAEgzCv92DjE4-Tw&e=1798237981&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 11. Bolum
-https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b11_star_dd_smil.smil/playlist.m3u8?st=VTqQl_5dB9zQXZ6XXl-Jag&e=1798237984&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 12. Bolum
-https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b12_star_dd_smil.smil/playlist.m3u8?st=fkgsSJOTcrMdkTK6jnWXdA&e=1798237986&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 13. Bolum
-https://startv-p3.mncdn.com/smil:sevdigimsensin_s1b13_star_dd_smil.smil/playlist.m3u8?st=aYsN2-EN4eA-V0UDHQMLDA&e=1798237988&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 14. Bolum
-https://startv-p3.mncdn.com/smil:sevdigimsensin_s1b14_star_dd_smil.smil/playlist.m3u8?st=JovI1Bdydrki65Qi7iVyOA&e=1798237990&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 15. Bolum
-https://startv-p3.mncdn.com/smil:sevdigimsensin_s1b15_star_dd_smil.smil/playlist.m3u8?st=jn4raqBLtbYA8l_ZS9A36A&e=1798237991&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 16. Bolum
-https://startv-p3.mncdn.com/smil:sevdigimsensin_16blm_dd_smil.smil/playlist.m3u8?st=ZBPTVg7m08REgzJfuyJQtA&e=1798237994
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 17. Bolum
-https://startv-p3.mncdn.com/smil:sevdigimsensin_s2b17_star_ks1998_REV_dd_smil.smil/playlist.m3u8?st=t-Fqde6x9yoRhRL86BYJpg&e=1798237996&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 18. Bolum
-https://startv-p3.mncdn.com/smil:sevdigimsensin_bolum18_STAR1907_smil.smil/playlist.m3u8?st=cfR4BfMgWxqp03uTR6aOZw&e=1798237998&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 19. Bolum
-https://startv-p3.mncdn.com/smil:sevdigimsensin_blm19_star_smil.smil/playlist.m3u8?st=cflau-uEscRGCnmW2qTe4w&e=1798238000&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 20. Bolum
-https://startv-p3.mncdn.com/smil:sevsigimsensin_bolum20_star_smil.smil/playlist.m3u8?st=DQqpKZ17ceaJktv6FTM3xw&e=1798238002
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 21. Bolum
-https://startv-p3.mncdn.com/smil:sevdigimsensin_blm21_star_smil.smil/playlist.m3u8?st=u6rgjDz6z6huqk926zdbNw&e=1798238005&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 22. Bolum
-https://startv-p3.mncdn.com/smil:sevdigimsensin_blm22_star_smil.smil/playlist.m3u8?st=v_NDG_8L9Wh-oSJvVFgCMw&e=1798238007&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 23. Bolum
-https://startv-p3.mncdn.com/smil:sevdigimsensin_blm23_star_smil.smil/playlist.m3u8?st=Xqfx78xnX_NHtndF-K0KHw&e=1798238009&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 24. Bolum
-https://startv-p3.mncdn.com/smil:sevdigimsensin_blm24_star_smil.smil/playlist.m3u8?st=VQ6PRdY7hMnI7SUEIWtKVg&e=1798238011&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 25. Bolum
-https://startv-p3.mncdn.com/smil:sevdigimsensin_blm25_star_smil.smil/playlist.m3u8?st=8MxnOCe0dT_skdBfZ5wPwQ&e=1798238013&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 26. Bolum
-https://startv-p3.mncdn.com/smil:star_sevdigim_sensin_ks199825_s2b26_dd_smil.smil/playlist.m3u8?st=FcTIwDVvsVTnFoEEfiqj-g&e=1798238015&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 27. Bolum
-https://startv-p3.mncdn.com/smil:star_sevdigim_sensin_s2b27_gs1905_dd_smil.smil/playlist.m3u8?st=CxMF2m8EVbfmyRYaeA1NdQ&e=1798238017&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 28. Bolum
-https://startv-p3.mncdn.com/smil:SS_bolum28_star_1907_smil.smil/playlist.m3u8?st=wUREpuW59sCS3cDHulzbgQ&e=1798238020&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 29. Bolum
-https://startv-p3.mncdn.com/smil:sevdigimsensin_blm29_star_smil.smil/playlist.m3u8?st=DJ92UVdoi1aAf9OQVw8puA&e=1798238021&r=2
-#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 30. Bolum
-https://startv-p3.mncdn.com/smil:sevdigimsensin_blm30_star_smil.smil/playlist.m3u8?st=GwMy1UxyzvKflbkpnVacMw&e=1798238023&r=2
 #EXTINF:-1 tvg-id="alti-ustu-istanbul.atv" tvg-name="ALTI USTU ISTANBUL 1. Bolum" tvg-logo="" group-title="🔳◆ DİZİ | ALTI USTU ISTANBUL ⭕",ALTI USTU ISTANBUL - 1. Bolum
 https://httxxkbiqd.erbvr.com/vms/c/8c/65/c8c65e4b-900b-4e68-976f-c46b1af6db16/c8c65e4b-900b-4e68-976f-c46b1af6db16_1080p_3000k.mp4
 #EXTINF:-1 tvg-id="alti-ustu-istanbul.atv" tvg-name="ALTI USTU ISTANBUL 2. Bolum" tvg-logo="" group-title="🔳◆ DİZİ | ALTI USTU ISTANBUL ⭕",ALTI USTU ISTANBUL - 2. Bolum
@@ -24448,3 +24382,69 @@ https://kanaldvod.duhnet.tv/hls/K/m5/doy_bolum28/doy_bolum28.smil/playlist.m3u8
 https://kanaldvod.duhnet.tv/hls/n/gI/d17_bolum_29_rev/d17_bolum_29_rev.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="daha-17.kanald" tvg-name="DAHA 17 30. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a0b708b6857e013a393b8de.jpg" group-title="🔳◆ DİZİ | DAHA 17 ⭕",DAHA 17 - 30. Bolum
 https://kanaldvod.duhnet.tv/hls/D/Du/doy_30blm_altbantli/doy_30blm_altbantli.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="tuzlu-kahve.star" tvg-name="TUZLU KAHVE" tvg-logo="https://media.startv.com.tr/star-tv/images/banner(2).jpg" group-title="🔳◆ DİZİ | TUZLU KAHVE ⭕",TUZLU KAHVE - 1. Bolum
+https://startv-p3.mncdn.com/smil:tuzlu_kahve_s1b01_dd_smil.smil/playlist.m3u8?st=xIl8t9vPiu2L_mWSrNL3DA&e=1798259813&r=16
+#EXTINF:-1 tvg-id="tuzlu-kahve.star" tvg-name="TUZLU KAHVE" tvg-logo="https://media.startv.com.tr/star-tv/images/banner(2).jpg" group-title="🔳◆ DİZİ | TUZLU KAHVE ⭕",TUZLU KAHVE - 2. Bolum
+https://startv-p3.mncdn.com/smil:tuzlu_kahve_s1b02_smil.smil/playlist.m3u8?st=PmYmWtA9_XglDd6ZPyZn4w&e=1798259815&r=16
+#EXTINF:-1 tvg-id="tuzlu-kahve.star" tvg-name="TUZLU KAHVE" tvg-logo="https://media.startv.com.tr/star-tv/images/banner(2).jpg" group-title="🔳◆ DİZİ | TUZLU KAHVE ⭕",TUZLU KAHVE - 3. Bolum
+https://startv-p3.mncdn.com/smil:tuzlukahve_bolum3_star_smil.smil/playlist.m3u8?st=DYvXfmuqBK23BhOV_OqqOQ&e=1798259816
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 1. Bolum
+https://startv-p3.mncdn.com/smil:star_sevdigim_sensin_s1b01_25011998ks_DD_smil.smil/playlist.m3u8?st=JwvFvE2mswLOCMxEN7Aupg&e=1798259818&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 2. Bolum
+https://startv-p3.mncdn.com/smil:star_sevdigim_sensin_s1b02_dd_smil.smil/playlist.m3u8?st=JpXn8jQqtlDtWTgs_KGrNA&e=1798259819&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 3. Bolum
+https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b03_star_dd_smil.smil/playlist.m3u8?st=g_LS2TELZvG72ZIuXtE_2Q&e=1798259820&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 4. Bolum
+https://startv-p3.mncdn.com/smil:sevdigimsensin_bolum4_star_1907_smil.smil/playlist.m3u8?st=7UAJ3cqAFm1NtthfbZM8cw&e=1798259822&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 5. Bolum
+https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b05_star_dd_smil.smil/playlist.m3u8?st=iqK6KqhE0ES8_k2rBgHxWQ&e=1798259823&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 6. Bolum
+https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b06_25011998ks_dd_smil.smil/playlist.m3u8?st=bHeVS-ujPTN7tTf0VO86qw&e=1798259825&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 7. Bolum
+https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b07_star_dd_smil.smil/playlist.m3u8?st=afCI7lWvpjM9YS1FsO0QDg&e=1798259826&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 8. Bolum
+https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b08_star_dd_smil.smil/playlist.m3u8?st=RMwDp7Aoufzlj9fBaDGfUA&e=1798259827&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 9. Bolum
+https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b09_star_dd_smil.smil/playlist.m3u8?st=qNrW_kb2O4z8lmmBzPcgOw&e=1798259829&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 10. Bolum
+https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b10_ks199825_star_dd_smil.smil/playlist.m3u8?st=Ip6u0PcbGfet9zKAZrHB4w&e=1798259830&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 11. Bolum
+https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b11_star_dd_smil.smil/playlist.m3u8?st=sfyegFKP2oIoQntfOfJZCw&e=1798259832&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 12. Bolum
+https://startv-p3.mncdn.com/smil:sevdigim_sensin_s1b12_star_dd_smil.smil/playlist.m3u8?st=13g2oNoY-y4VPouJRBII0g&e=1798259833&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 13. Bolum
+https://startv-p3.mncdn.com/smil:sevdigimsensin_s1b13_star_dd_smil.smil/playlist.m3u8?st=55Dg-D3hHvJLIs_iaZZTTg&e=1798259835&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 14. Bolum
+https://startv-p3.mncdn.com/smil:sevdigimsensin_s1b14_star_dd_smil.smil/playlist.m3u8?st=JBNiTyjUs9ZMNjLQcrzzrw&e=1798259836&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 15. Bolum
+https://startv-p3.mncdn.com/smil:sevdigimsensin_s1b15_star_dd_smil.smil/playlist.m3u8?st=5RQtKz6HEx8N8ORNKgDMMA&e=1798259838&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 16. Bolum
+https://startv-p3.mncdn.com/smil:sevdigimsensin_16blm_dd_smil.smil/playlist.m3u8?st=QxvbyuhxqeKMYupOqotOPw&e=1798259839
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 17. Bolum
+https://startv-p3.mncdn.com/smil:sevdigimsensin_s2b17_star_ks1998_REV_dd_smil.smil/playlist.m3u8?st=-0NNsdJ6Hsa1P8fDYUe89A&e=1798259841&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 18. Bolum
+https://startv-p3.mncdn.com/smil:sevdigimsensin_bolum18_STAR1907_smil.smil/playlist.m3u8?st=rBan0cRZ11L2iqpcILyaag&e=1798259842&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 19. Bolum
+https://startv-p3.mncdn.com/smil:sevdigimsensin_blm19_star_smil.smil/playlist.m3u8?st=auVZg76qGzERCQSFi30T_Q&e=1798259843&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 20. Bolum
+https://startv-p3.mncdn.com/smil:sevsigimsensin_bolum20_star_smil.smil/playlist.m3u8?st=o9VZkHEbEanR468niFze9Q&e=1798259845
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 21. Bolum
+https://startv-p3.mncdn.com/smil:sevdigimsensin_blm21_star_smil.smil/playlist.m3u8?st=9Z4qpNECsLcxUjO7TSSayQ&e=1798259849&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 22. Bolum
+https://startv-p3.mncdn.com/smil:sevdigimsensin_blm22_star_smil.smil/playlist.m3u8?st=99lG24drOjS1uB1rN13BrA&e=1798259851&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 23. Bolum
+https://startv-p3.mncdn.com/smil:sevdigimsensin_blm23_star_smil.smil/playlist.m3u8?st=9kYwDbueSStm5WzmfPeVHw&e=1798259852&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 24. Bolum
+https://startv-p3.mncdn.com/smil:sevdigimsensin_blm24_star_smil.smil/playlist.m3u8?st=K7NWNldxzQP6uSwAN7z7yw&e=1798259853&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 25. Bolum
+https://startv-p3.mncdn.com/smil:sevdigimsensin_blm25_star_smil.smil/playlist.m3u8?st=12aCRId3lMbtCCgUhjLkZg&e=1798259854&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 26. Bolum
+https://startv-p3.mncdn.com/smil:star_sevdigim_sensin_ks199825_s2b26_dd_smil.smil/playlist.m3u8?st=8e_OCxNhkNuZynuSolSEMQ&e=1798259856&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 27. Bolum
+https://startv-p3.mncdn.com/smil:star_sevdigim_sensin_s2b27_gs1905_dd_smil.smil/playlist.m3u8?st=wcYFe2g-oEuOr7kcQx3ZWA&e=1798259858&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 28. Bolum
+https://startv-p3.mncdn.com/smil:SS_bolum28_star_1907_smil.smil/playlist.m3u8?st=9EFQMhPyCrlNaDtMW-mJeg&e=1798259859&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 29. Bolum
+https://startv-p3.mncdn.com/smil:sevdigimsensin_blm29_star_smil.smil/playlist.m3u8?st=rYQBp6n8UPJC4zT7nvSQEw&e=1798259860&r=2
+#EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 30. Bolum
+https://startv-p3.mncdn.com/smil:sevdigimsensin_blm30_star_smil.smil/playlist.m3u8?st=slVjFU3vwwSedBC0a6Uk2A&e=1798259861&r=2
