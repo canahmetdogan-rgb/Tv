@@ -1,4 +1,4 @@
-name: HEPSI BIR ARADA
+name: YouTube HEPSI BIR ARADA
 
 on:
   workflow_dispatch:
