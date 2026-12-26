@@ -1,3 +1,85 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv>
+<channel id="yedinumara.youtube"><display-name>YEDİ NUMARA YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="yedinumara.youtube"><title>YEDİ NUMARA Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="emretkomutanim.youtube"><display-name>EMRET KOMUTANIM YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="emretkomutanim.youtube"><title>EMRET KOMUTANIM Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="seksenler.youtube"><display-name>SEKSENLER YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="seksenler.youtube"><title>SEKSENLER Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="gonuldagi.youtube"><display-name>GÖNÜL DAĞI YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="gonuldagi.youtube"><title>GÖNÜL DAĞI Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="avrupayakasi.youtube"><display-name>AVRUPA YAKASI YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="avrupayakasi.youtube"><title>AVRUPA YAKASI Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="kurtlarvadisi.youtube"><display-name>KURTLAR VADİSİ YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="kurtlarvadisi.youtube"><title>KURTLAR VADİSİ Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="kurtlarvadisi2.youtube"><display-name>KURTLAR VADİSİ 2 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="kurtlarvadisi2.youtube"><title>KURTLAR VADİSİ 2 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="mucizedoktor.youtube"><display-name>MUCİZE DOKTOR YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="mucizedoktor.youtube"><title>MUCİZE DOKTOR Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="hayatbilgisi.youtube"><display-name>HAYAT BİLGİSİ YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="hayatbilgisi.youtube"><title>HAYAT BİLGİSİ Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="sakaryafirat.youtube"><display-name>SAKARYA FIRAT YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="sakaryafirat.youtube"><title>SAKARYA FIRAT Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="doktorlar.youtube"><display-name>DOKTORLAR YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="doktorlar.youtube"><title>DOKTORLAR Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="trt1.youtube"><display-name>TRT 1 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="trt1.youtube"><title>TRT 1 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="trt2.youtube"><display-name>TRT 2 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="trt2.youtube"><title>TRT 2 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="cokluhaber.youtube"><display-name>ÇOKLU HABER YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="cokluhaber.youtube"><title>ÇOKLU HABER Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo1.youtube"><display-name>RADYO 1 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo1.youtube"><title>RADYO 1 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo2.youtube"><display-name>RADYO 2 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo2.youtube"><title>RADYO 2 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo3.youtube"><display-name>RADYO 3 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo3.youtube"><title>RADYO 3 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo4.youtube"><display-name>RADYO 4 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo4.youtube"><title>RADYO 4 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo5.youtube"><display-name>RADYO 5 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo5.youtube"><title>RADYO 5 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo21.youtube"><display-name>RADYO 2 1 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo21.youtube"><title>RADYO 2 1 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo22.youtube"><display-name>RADYO 2 2 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo22.youtube"><title>RADYO 2 2 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo23.youtube"><display-name>RADYO 2 3 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo23.youtube"><title>RADYO 2 3 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="jaz1.youtube"><display-name>JAZ 1 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="jaz1.youtube"><title>JAZ 1 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="jaz2.youtube"><display-name>JAZ 2 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="jaz2.youtube"><title>JAZ 2 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="jaz3.youtube"><display-name>JAZ 3 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="jaz3.youtube"><title>JAZ 3 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="jaz4.youtube"><display-name>JAZ 4 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="jaz4.youtube"><title>JAZ 4 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="jaz5.youtube"><display-name>JAZ 5 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="jaz5.youtube"><title>JAZ 5 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="jaz6.youtube"><display-name>JAZ 6 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="jaz6.youtube"><title>JAZ 6 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo71.youtube"><display-name>RADYO 7 1 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo71.youtube"><title>RADYO 7 1 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo72.youtube"><display-name>RADYO 7 2 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo72.youtube"><title>RADYO 7 2 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="ilahi1.youtube"><display-name>İLAHİ 1 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="ilahi1.youtube"><title>İLAHİ 1 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="ilahi2.youtube"><display-name>İLAHİ 2 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="ilahi2.youtube"><title>İLAHİ 2 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo12.youtube"><display-name>RADYO 1 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo12.youtube"><title>RADYO 1 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo22.youtube"><display-name>RADYO 2 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo22.youtube"><title>RADYO 2 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo32.youtube"><display-name>RADYO 3 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo32.youtube"><title>RADYO 3 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo42.youtube"><display-name>RADYO 4 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo42.youtube"><title>RADYO 4 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo52.youtube"><display-name>RADYO 5 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo52.youtube"><title>RADYO 5 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo6.youtube"><display-name>RADYO 6 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo6.youtube"><title>RADYO 6 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo7.youtube"><display-name>RADYO 7 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo7.youtube"><title>RADYO 7 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo8.youtube"><display-name>RADYO 8 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo8.youtube"><title>RADYO 8 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
+<channel id="radyo9.youtube"><display-name>RADYO 9 YouTube</display-name></channel>
+<programme start="20261226125830 +0000" stop="20991231235959 +0000" channel="radyo9.youtube"><title>RADYO 9 Canlı</title><desc>Yayın YouTube üzerinden gelmektedir, kanalın açılması gecikebilir.</desc></programme>
 </tv>
