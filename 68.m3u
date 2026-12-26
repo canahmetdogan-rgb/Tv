@@ -342,6 +342,7 @@ http://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2307/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TR:Show TV HD" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/04fb743d-4a72-4907-8c54-f53b72c3600a.png" group-title="🟨◆ ULUSALᴴᴰ⭕",SHOW TV ⭕
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
 #EXTINF:0 group-title="🟨◆ ULUSALᴴᴰ⭕" tvg-id="9801" tvg-logo="http://epg.one/img2/9801.png" tvg-rec="3",NOW FHD ⭕
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2309/index.m3u8
 #EXTINF:0 group-title="🟨◆ ULUSALᴴᴰ⭕" tvg-id="9801" tvg-logo="http://epg.one/img2/9801.png" tvg-rec="0",NOW HD ⭕
@@ -552,26 +553,26 @@ https://arda.kfsdgksdgstr1.help//bm1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BEIN SPORTS MAX 2" tvg-name="BEIN SPORTS MAX 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bein-sports-max-2-tr.png" group-title="🟩◆  beIN SPORTS 🖥",BEIN SPORTS MAX 2Ⓐ
 https://arda.kfsdgksdgstr1.help//bm2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="🟩◆  beIN SPORTS 🖥" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/bein.png",TR:beIN Sport 1 HD-Mahsun 3⃣⭕
-#EXTVLCOPT:http-referrer=https://mahsunsports24.xyz/
-https://andro.lordy271.click/checklist/androstreamlivebiraz1.m3u8
+#EXTVLCOPT:http-referrer=https://mahsunsports15.xyz/
+https://andro.lordy269.click/checklist/androstreamlivebiraz1.m3u8
 #EXTINF:-1 group-title="🟩◆  beIN SPORTS 🖥" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/bein.png",TR:beIN Sport 2 HD-Mahsun 3⃣⭕
-#EXTVLCOPT:http-referrer=https://mahsunsports24.xyz/
-https://andro.lordy271.click/checklist/androstreamlivebs2.m3u8
+#EXTVLCOPT:http-referrer=https://mahsunsports15.xyz/
+https://andro.lordy269.click/checklist/androstreamlivebs2.m3u8
 #EXTINF:-1 group-title="🟩◆  beIN SPORTS 🖥" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/bein.png",TR:beIN Sport 3 HD-Mahsun 3⃣⭕
-#EXTVLCOPT:http-referrer=https://mahsunsports24.xyz/
-https://andro.lordy271.click/checklist/androstreamlivebs3.m3u8
+#EXTVLCOPT:http-referrer=https://mahsunsports15.xyz/
+https://andro.lordy269.click/checklist/androstreamlivebs3.m3u8
 #EXTINF:-1 group-title="🟩◆  beIN SPORTS 🖥" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/bein.png",TR:beIN Sport 4 HD-Mahsun 3⃣⭕
-#EXTVLCOPT:http-referrer=https://mahsunsports24.xyz/
-https://andro.lordy271.click/checklist/androstreamlivebs4.m3u8
+#EXTVLCOPT:http-referrer=https://mahsunsports15.xyz/
+https://andro.lordy269.click/checklist/androstreamlivebs4.m3u8
 #EXTINF:-1 group-title="🟩◆  beIN SPORTS 🖥" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/bein.png",TR:beIN Sport 5 HD-Mahsun 3⃣⭕
-#EXTVLCOPT:http-referrer=https://mahsunsports24.xyz/
-https://andro.lordy271.click/checklist/androstreamlivebs5.m3u8
+#EXTVLCOPT:http-referrer=https://mahsunsports15.xyz/
+https://andro.lordy269.click/checklist/androstreamlivebs5.m3u8
 #EXTINF:-1 group-title="🟩◆  beIN SPORTS 🖥" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/bein.png",TR:beIN Sport Max 1 HD-Mahsun 3⃣⭕
-#EXTVLCOPT:http-referrer=https://mahsunsports24.xyz/
-https://andro.lordy271.click/checklist/androstreamlivebsm1.m3u8
+#EXTVLCOPT:http-referrer=https://mahsunsports15.xyz/
+https://andro.lordy269.click/checklist/androstreamlivebsm1.m3u8
 #EXTINF:-1 group-title="🟩◆  beIN SPORTS 🖥" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/refs/heads/main/bein.png",TR:beIN Sport Max 2 HD-Mahsun 3⃣⭕
-#EXTVLCOPT:http-referrer=https://mahsunsports24.xyz/
-https://andro.lordy271.click/checklist/androstreamlivebsm2.m3u8
+#EXTVLCOPT:http-referrer=https://mahsunsports15.xyz/
+https://andro.lordy269.click/checklist/androstreamlivebsm2.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports1.png" group-title="🟩◆  beIN SPORTS 🖥",beIN Sports 1 4⃣⭕
 https://b.xaomi.workers.dev/beinsports1
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports2.png" group-title="🟩◆  beIN SPORTS 🖥",beIN Sports 2 4⃣⭕
