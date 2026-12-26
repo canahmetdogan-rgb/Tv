@@ -6422,7 +6422,18 @@
   "eslesen": "Phony",
   "kaynak": "tvmaze"
  },
- "BUILDING": null,
+ "BUILDING": {
+  "poster": "https://static.tvmaze.com/uploads/images/original_untouched/341/852897.jpg",
+  "tur": "drama",
+  "turler": "DIY",
+  "yer": "yabanci",
+  "ulke": "US",
+  "yil": "2014",
+  "puan": "",
+  "ozet": "It's the most rugged construction show ever built. Each week, Paulie and Tuffy - the Cabin Kings - meet a new client with a wild piece of property and a dream of building the perfect wilderness getaway. The Cabin Kings have just one week to conquer the elements and unveil this new backwoods paradise",
+  "eslesen": "Building Wild",
+  "kaynak": "tvmaze"
+ },
  "STICK": {
   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/646/1615054.jpg",
   "tur": "komedi",
