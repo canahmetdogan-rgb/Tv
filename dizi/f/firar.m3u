@@ -3,8 +3,8 @@
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31002_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/78b7771b4d06a60495af0fd3.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FİRAR (1997)",S01E02
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31011_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/994a6a66499ba6ed59ad0381.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FİRAR (1997)",S01E03
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30937&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/f5790af744a982f5a1650bf6.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FİRAR (1997)",S01E03
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31042_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/ad86402a4e5f9ae60e7bf066.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FİRAR (1997)",S01E04
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31060_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/e4e4a5da47d0bdadab508a2b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FİRAR (1997)",S01E05
@@ -21,8 +21,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31202_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/bf28aa85404db8b72575aef0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FİRAR (1997)",S01E11
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31225_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/135673d34fdd8a6232b3d375.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FİRAR (1997)",S01E12
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31142&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/dbc23ace46a0895a906e7edd.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FİRAR (1997)",S01E12
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31242_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/16c5d00a456c8b7268f4135d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FİRAR (1997)",S01E13
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31273_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/3d7b6634460ca43954051f44.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FİRAR (1997)",S01E14
@@ -69,3 +69,7 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36290_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/92abdb654a7b9246726edd09.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FİRAR (1997)",S01E35
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36521_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/994a6a66499ba6ed59ad0381.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FİRAR (1997)",S01E37
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30937&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/135673d34fdd8a6232b3d375.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FİRAR (1997)",S01E38
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31142&SecretKey=NtvApiSecret2014*&.m3u8

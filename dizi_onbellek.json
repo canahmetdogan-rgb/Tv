@@ -6383,7 +6383,18 @@
   "eslesen": "Brooklyn Nine-Nine",
   "kaynak": "tvmaze"
  },
- "ALLS": null,
+ "ALLS": {
+  "poster": "https://static.tvmaze.com/uploads/images/original_untouched/298/746626.jpg",
+  "tur": "drama",
+  "turler": "Drama, Science-Fiction",
+  "yer": "yabanci",
+  "ulke": "",
+  "yil": "2021",
+  "puan": 6,
+  "ozet": "Calls is a groundbreaking immersive television experience that masterfully uses only audio and minimal abstract visuals to tell bone-chilling snackable stories. Launching in a binge model worldwide, all nine 12-minute episodes are told through a series of phone calls that use sharp writing, compelli",
+  "eslesen": "Calls",
+  "kaynak": "tvmaze"
+ },
  "MONKEY": {
   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/33/83432.jpg",
   "tur": "komedi",
@@ -6408,7 +6419,18 @@
   "eslesen": "Blue",
   "kaynak": "tvmaze"
  },
- "ALICIAS": null,
+ "ALICIAS": {
+  "poster": "https://static.tvmaze.com/uploads/images/original_untouched/283/708546.jpg",
+  "tur": "drama",
+  "turler": "Drama, Crime, Thriller",
+  "yer": "yabanci",
+  "ulke": "AR",
+  "yil": "2015",
+  "puan": "",
+  "ozet": "50-year-old Daniel Parodi an ex police officer and criminologist - is after the murderers of his daughter. Diana Quarante, a lawyer, is in debt with him so helps him find clues to achieve his goal. While investigating, they come across several crimes related to what Parodi calls \"new social sins\": h",
+  "eslesen": "Malicia",
+  "kaynak": "tvmaze"
+ },
  "TABLE": null,
  "PHONY": {
   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/646/1617071.jpg",
