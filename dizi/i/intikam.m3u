@@ -1,8 +1,18 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc1cf45af1064b71e1a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E01
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/82c3_1610/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc1cf45af1064b71e1d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E02
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/65e0_2191/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc1cf45af1064b71e20.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E03
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/8443_2926/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc1cf45af1064b71e23.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E04
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/3423_3178/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc2cf45af1064b71e26.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E05
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/dc52_3524/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc3cf45af1064b71e29.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E06
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/0f99_3748/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc3cf45af1064b71e2c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E07
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/4011_1155/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc3cf45af1064b71e2f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E08
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/4295_42c1/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc4cf45af1064b71e32.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E09
@@ -17,6 +27,8 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/5851_cd5f/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/6101_fa0e/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc5cf45af1064b71e41.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E14
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/6326_b029/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc5cf45af1064b71e44.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E15
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/6545_8927/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc5cf45af1064b71e47.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E16
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/6807_833e/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc6cf45af1064b71e4a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E17
@@ -43,18 +55,28 @@ https://kanaldvod.duhnet.tv/S3/HLS_VOD/15415_88a5/index.m3u8
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/15987_5ed9/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc9cf45af1064b71e6b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E28
 https://kanaldvod.duhnet.tv/S4/HLS_VOD/16739_1c51/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc9cf45af1064b71e6e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E29
+https://kanaldvod.duhnet.tv/S4/HLS_VOD/17243_6ba0/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efcacf45af1064b71e71.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E30
 https://kanaldvod.duhnet.tv/S4/HLS_VOD/17860_dcb9/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efcacf45af1064b71e74.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E31
+https://kanaldvod.duhnet.tv/S4/HLS_VOD/18715_9543/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efcacf45af1064b71e77.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E32
 https://kanaldvod.duhnet.tv/S4/HLS_VOD/19709_ae0b/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efcacf45af1064b71e7a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E33
+https://kanaldvod.duhnet.tv/S4/HLS_VOD/20498_670d/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efcacf45af1064b71e7d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E34
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/21360_af04/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efcacf45af1064b71e80.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E35
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/24607_319a/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efcbcf45af1064b71e83.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E36
+https://kanaldvod.duhnet.tv/S3/HLS_VOD/25442_b34f/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efcbcf45af1064b71e86.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E37
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/27732_ba36/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efcbcf45af1064b71e89.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E38
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/28910_0eed/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efcbcf45af1064b71e8c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E39
+https://kanaldvod.duhnet.tv/S5/HLS_VOD/29981_1a7a/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efcbcf45af1064b71e8f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E40
 https://kanaldvod.duhnet.tv/S5/HLS_VOD/30774_6700/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efcbcf45af1064b71e92.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E41

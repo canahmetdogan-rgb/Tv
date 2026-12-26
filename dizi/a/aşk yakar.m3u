@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54940dc6f493b80f4c2c1941.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 AŞK YAKAR (2008)",S01E01
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/4373_2936/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54940e4bf493b80f4c2c1948.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 AŞK YAKAR (2008)",S01E02
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/6662_2821/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54940ebef493b80f4c2c1955.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 AŞK YAKAR (2008)",S01E03
@@ -11,6 +13,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/34e8_2833/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/31de_2835/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5494110cf493b80f4c2c1970.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 AŞK YAKAR (2008)",S01E07
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e07a_2837/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54941168f493b80f4c2c1977.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 AŞK YAKAR (2008)",S01E08
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/692b_2839/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5494123ff493b80f4c2c197d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 AŞK YAKAR (2008)",S01E09
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/ac2d_2841/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/549412c4f493b80f4c2c198b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 AŞK YAKAR (2008)",S01E10
@@ -29,6 +33,8 @@ https://kanaldvod.duhnet.tv/S3/HLS_VOD/15375_4970/index.m3u8
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/15376_cc7e/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54941938f493b80f4c2c19b7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 AŞK YAKAR (2008)",S01E17
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/15383_dac9/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54941a15f493b80f4c2c19bd.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 AŞK YAKAR (2008)",S01E18
+https://kanaldvod.duhnet.tv/S3/HLS_VOD/15384_1f60/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54941a80f493b80f4c2c19cc.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 AŞK YAKAR (2008)",S01E19
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/15382_69b1/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54941ae0f493b80f4c2c19d1.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 AŞK YAKAR (2008)",S01E20

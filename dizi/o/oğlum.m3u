@@ -1,12 +1,20 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/02/14/AD0E384D5D48939F47C6C3F390E9E112_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 OĞLUM",S01E01
 https://vmcdn.ciner.com.tr/ht/2022/02/14/AD0E384D5D48939F47C6C3F390E9E112.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/02/16/DC64D03CEFBF3FB97EFBA73E3EBEF86D_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 OĞLUM",S01E02
+https://vmcdn.ciner.com.tr/ht/2022/02/16/DC64D03CEFBF3FB97EFBA73E3EBEF86D.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/02/23/B80863104037938EE660548F3CC8E1BE_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 OĞLUM",S01E03
 https://vmcdn.ciner.com.tr/ht/2022/02/23/B80863104037938EE660548F3CC8E1BE.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/03/02/C077E9B3CFB9FCBA537EF535524B2126_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 OĞLUM",S01E04
 https://vmcdn.ciner.com.tr/ht/2022/03/02/C077E9B3CFB9FCBA537EF535524B2126.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/03/09/A30DBDB4D56D13470F120889EFEEDD86_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 OĞLUM",S01E05
+https://vmcdn.ciner.com.tr/ht/2022/03/09/A30DBDB4D56D13470F120889EFEEDD86.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/03/16/CCA0FB4C8EEFB8636451F631C3EB40AF_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 OĞLUM",S01E06
 https://vmcdn.ciner.com.tr/ht/2022/03/16/CCA0FB4C8EEFB8636451F631C3EB40AF.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/03/23/02F3825B22F67FF8BC341F0B3733DD59_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 OĞLUM",S01E07
+https://vmcdn.ciner.com.tr/ht/2022/03/23/02F3825B22F67FF8BC341F0B3733DD59.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/03/30/E161B0FEDBF2B42EE4E99F7C2B5D80C0_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 OĞLUM",S01E08
+https://vmcdn.ciner.com.tr/ht/2022/03/30/E161B0FEDBF2B42EE4E99F7C2B5D80C0.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/04/06/29861E6F8BBAF4FC9D95CC032BF831F9_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 OĞLUM",S01E09
 https://vmcdn.ciner.com.tr/ht/2022/04/06/29861E6F8BBAF4FC9D95CC032BF831F9.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/04/13/5557FC9CCF1407855EE1DAFB4E8BC5FB_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 OĞLUM",S01E10
@@ -19,3 +27,5 @@ https://vmcdn.ciner.com.tr/ht/2022/04/27/8871AAC431F479CE95C499FF9D816A22.m3u8
 https://vmcdn.ciner.com.tr/ht/2022/05/11/0AFD4741027E8186AEFB2B158716BEE0.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/05/18/B34F22DC21BA41DDC8179E933969B100_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 OĞLUM",S01E14
 https://vmcdn.ciner.com.tr/ht/2022/05/18/B34F22DC21BA41DDC8179E933969B100.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/05/25/413EB89B8AC36472454A6CAB10C50EFA_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 OĞLUM",S01E15
+https://vmcdn.ciner.com.tr/ht/2022/05/25/413EB89B8AC36472454A6CAB10C50EFA.m3u8

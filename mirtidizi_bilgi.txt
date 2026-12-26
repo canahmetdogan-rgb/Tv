@@ -1,10 +1,10 @@
-🇹🇷 AİLE (2023) | Aksiyon & Macera, Suç, Dram | 24 bolum | json-tum_diziler | dizi/a/aile.m3u
+🇹🇷 AİLE (2023) | Aksiyon & Macera, Suç, Dram | 30 bolum | json-tum_diziler | dizi/a/aile.m3u
 
 
-🇹🇷 ARIZA (2020) | Suç | 19 bolum | json-tum_diziler | dizi/a/arıza.m3u
+🇹🇷 ARIZA (2020) | Suç | 30 bolum | json-tum_diziler | dizi/a/arıza.m3u
 
 
-🇹🇷 ÇARPIŞMA (2018) | Aksiyon & Macera, Dram | 19 bolum | json-tum_diziler | dizi/ç/çarpışma.m3u
+🇹🇷 ÇARPIŞMA (2018) | Aksiyon & Macera, Dram | 24 bolum | json-tum_diziler | dizi/ç/çarpışma.m3u
 
 
 🇹🇷 KALBİMİN SULTANI (2018) | Komedi, Savaş & Politik | 8 bolum | json-tum_diziler | dizi/k/kalbimin sultanı.m3u
@@ -16,13 +16,13 @@
 🇹🇷 BÖRÜ (2018) | Aksiyon & Macera, Savaş & Politik | 5 bolum | json-tum_diziler | dizi/b/börü.m3u
 
 
-🇹🇷 ÇUKUR (2017) | Suç, Aksiyon & Macera, Dram | 98 bolum | json-tum_diziler | dizi/ç/çukur.m3u
+🇹🇷 ÇUKUR (2017) | Suç, Aksiyon & Macera, Dram | 131 bolum | json-tum_diziler | dizi/ç/çukur.m3u
 
 
 🇹🇷 SÖZ (2017) | Savaş & Politik, Dram, Aksiyon & Macera | 61 bolum | json-tum_diziler | dizi/s/söz.m3u
 
 
-🇹🇷 GALİP DERVİŞ (2013) | Komedi, Suç, Dram | 43 bolum | json-tum_diziler | dizi/g/galip derviş.m3u
+🇹🇷 GALİP DERVİŞ (2013) | Komedi, Suç, Dram | 56 bolum | json-tum_diziler | dizi/g/galip derviş.m3u
 
 
 🇹🇷 AŞKIN BEDELİ (2026) | Yerli Yapım | 418 bolum | json-tum_diziler | dizi/a/aşkın bedeli.m3u
@@ -61,10 +61,10 @@ The series follows Meryem, who holds onto life with nothing but good intentions,
 🇹🇷 SAHİPSİZLER (2024) | Dram | 51 bolum | json-tum_diziler | dizi/s/sahipsizler.m3u
 
 
-🇹🇷 DEHA (2024) | Pembe Dizi | 21 bolum | json-tum_diziler | dizi/d/deha.m3u
+🇹🇷 DEHA (2024) | Pembe Dizi | 31 bolum | json-tum_diziler | dizi/d/deha.m3u
 
 
-🇹🇷 SULTAN (2023) | Drama, History | 16 bolum |  | dizi/s/sultan.m3u
+🇹🇷 SULTAN (2023) | Drama, History | 20 bolum |  | dizi/s/sultan.m3u
 Abdulkadir Geylani and Esref, who met during their journey, will set off for Baghdad together. Returning from his seclusion, Abdulkadir Geylani sees the chaos of the city and enters the struggle for the truth.
 
 🇹🇷 SAKLA BENİ (2023) | Dram | 26 bolum | json-tum_diziler | dizi/s/sakla beni.m3u
@@ -73,7 +73,7 @@ Abdulkadir Geylani and Esref, who met during their journey, will set off for Bag
 🇹🇷 YÜZ YILLIK MUCİZE (2023) | Dram | 13 bolum | json-tum_diziler | dizi/y/yüz yıllık mucize.m3u
 
 
-🇹🇷 BABA (2022) | Dram | 24 bolum | json-tum_diziler | dizi/b/baba.m3u
+🇹🇷 BABA (2022) | Dram | 30 bolum | json-tum_diziler | dizi/b/baba.m3u
 
 
 🇹🇷 ÇÖP ADAM (2022) | Dram | 30 bolum | json-tum_diziler | dizi/ç/çöp adam.m3u
@@ -97,7 +97,7 @@ Abdulkadir Geylani and Esref, who met during their journey, will set off for Bag
 🇹🇷 SENİ ÇOK BEKLEDİM (2021) | Dram | 13 bolum | json-tum_diziler | dizi/s/seni çok bekledim.m3u
 
 
-🇹🇷 ALEV ALEV (2020) | Dram | 23 bolum | json-tum_diziler | dizi/a/alev alev.m3u
+🇹🇷 ALEV ALEV (2020) | Dram | 28 bolum | json-tum_diziler | dizi/a/alev alev.m3u
 
 
 🇹🇷 AKREP (2020) | Dram | 26 bolum | json-tum_diziler | dizi/a/akrep.m3u
@@ -109,10 +109,10 @@ Abdulkadir Geylani and Esref, who met during their journey, will set off for Bag
 🇹🇷 BABİL (2020) | Dram | 20 bolum | json-tum_diziler | dizi/b/babil.m3u
 
 
-🇹🇷 YARALI KUŞLAR (2019) | Drama | 12 bolum |  | dizi/y/yaralı kuşlar.m3u
+🇹🇷 YARALI KUŞLAR (2019) | Drama | 13 bolum |  | dizi/y/yaralı kuşlar.m3u
 Our story is about the effort of little Ömer, who was separated from his family years ago and forced to live a completely different life, to hold on to life with his sister, Meryem. However, as a result of Ömer's encounter with his own father, the cards will be redistributed and no one's life will b
 
-🇹🇷 KUZEY YILDIZI İLK AŞK (2019) | Dram | 48 bolum | json-tum_diziler | dizi/k/kuzey yıldızı ilk aşk.m3u
+🇹🇷 KUZEY YILDIZI İLK AŞK (2019) | Dram | 64 bolum | json-tum_diziler | dizi/k/kuzey yıldızı ilk aşk.m3u
 
 
 🇹🇷 SEFİRİN KIZI (2019) | Dram | 52 bolum | json-tum_diziler | dizi/s/sefirin kızı.m3u
@@ -151,19 +151,19 @@ Our story is about the effort of little Ömer, who was separated from his family
 🇹🇷 HATIRLA GÖNÜL (2015) | Dram | 13 bolum | json-tum_diziler | dizi/h/hatırla gönül.m3u
 
 
-🇹🇷 GÜLLERİN SAVAŞI (2014) | Drama, Family, Romance | 59 bolum |  | dizi/g/güllerin savaşı.m3u
+🇹🇷 GÜLLERİN SAVAŞI (2014) | Drama, Family, Romance | 68 bolum |  | dizi/g/güllerin savaşı.m3u
 A young girl named Gulru, admiring her inspiration Gulfem Sipahi and trying to be like her, ends up in a painful life adventure full of revenges and intrigues.
 
-🇹🇷 ULAN İSTANBUL (2014) | Drama, Comedy, Crime | 34 bolum |  | dizi/u/ulan istanbul.m3u
+🇹🇷 ULAN İSTANBUL (2014) | Drama, Comedy, Crime | 38 bolum |  | dizi/u/ulan istanbul.m3u
 The patriarch of a family is imprisoned for con-artistry. In a corner and hoping to release their father, the rest of the family is forced to follow in his steps and scam "bad" people to raise enough money.
 
-🇹🇷 KÜÇÜK AĞA (2014) | Drama, Comedy, Romance | 41 bolum |  | dizi/k/küçük ağa.m3u
+🇹🇷 KÜÇÜK AĞA (2014) | Drama, Comedy, Romance | 50 bolum |  | dizi/k/küçük ağa.m3u
 A young kid, whose mother and father are constantly fighting, he tries everything in his power to get them together.
 
-🇹🇷 BENİM ADIM GÜLTEPE (2014) | Drama | 6 bolum |  | dizi/b/benim adım gültepe.m3u
+🇹🇷 BENİM ADIM GÜLTEPE (2014) | Drama | 8 bolum |  | dizi/b/benim adım gültepe.m3u
 
 
-🇹🇷 ZEYTİN TEPESİ (2014) | Drama, Romance | 6 bolum |  | dizi/z/zeytin tepesi.m3u
+🇹🇷 ZEYTİN TEPESİ (2014) | Drama, Romance | 7 bolum |  | dizi/z/zeytin tepesi.m3u
 The story of "Olive Hill" passes through a rich seaside town where olives are abundant. Throughout the series, a young girl will challenge a world ruled by bloody men who do not hesitate to do any evil that comes to mind for money, power, and deadly ambition. She will fight a great struggle against 
 
 🇹🇷 CİNAYET (2014) | Drama, Crime, Mystery | 5 bolum |  | dizi/c/cinayet.m3u
@@ -172,28 +172,31 @@ The story of "Olive Hill" passes through a rich seaside town where olives are ab
 🇹🇷 GÜNEŞİ BEKLERKEN (2013) ⭐7 | Drama, Family | 10 bolum |  | dizi/g/güneşi beklerken.m3u
 Demet is Zeynep's mother who live in Golyazi, close Bursa. Job in Demet's shop is bad so and they lose everything what they have. In that moment, one friend from Istanbul will help her, her friend from childhood Zale. Zale is director of one of the best university, Sayer. In spite of everything, mot
 
-🇹🇷 KAYIP (2013) | Drama, Action, Crime | 16 bolum |  | dizi/k/kayıp.m3u
+🇹🇷 KAYIP (2013) | Drama, Action, Crime | 18 bolum |  | dizi/k/kayıp.m3u
 "Kayip" (Lost) is a Turkish television series that has achieved a first in the history and made the middle 14 minutes 41 seconds preview 3 days prior to the first part of a directory. This is the first place in the rating list has found its place in the front display. The first 2 episodes of the ser
 
-🇹🇷 MERHAMET (2013) | Drama, Crime | 36 bolum |  | dizi/m/merhamet.m3u
+🇹🇷 MERHAMET (2013) | Drama, Crime | 44 bolum |  | dizi/m/merhamet.m3u
 A successful lawyer meets her lost childhood love after 13 years of deserting her poor hometown and abusive family. That encounter forces her to reconcile with her traumatic past and search for her lost family and their tragic fate.
 
-🇹🇷 İNTİKAM (2013) | Drama, Romance | 33 bolum |  | dizi/i/intikam.m3u
+🇹🇷 İNTİKAM (2013) | Drama, Romance | 44 bolum |  | dizi/i/intikam.m3u
 Intikam is the Turkish version of the ABC TV series Revenge. Yagmur Ozden moves to a yali (Bosphorus mansion) at a rich neighborhood on the shore of the Bosphorus in Istanbul. Her real name is Derin Celik. Her father, Adil was framed for a crime he didn't commit and sent to prison. Derin was sent to
 
-🇹🇷 ÇALIKUŞU (2013) | Drama, Romance | 28 bolum |  | dizi/ç/çalıkuşu.m3u
+🇹🇷 İNADINA YAŞAMAK (2013) | Drama | 6 bolum |  | dizi/i/inadına yaşamak.m3u
+The fascinating story of the series begins with the suicide of Sedef. Sedef is married to Emir but commits suicide by skipping from skies by saying that she is in love with Ali. Upon this Emir Atasoylu will take revenge. He swears that Ali will take away everything he owns and loves.
+
+🇹🇷 ÇALIKUŞU (2013) | Drama, Romance | 30 bolum |  | dizi/ç/çalıkuşu.m3u
 The show brings a new perspective to the classic Turkish book, Calikusu. Feride, the main character has been orphaned as a young girl, and is forced to attend a boarding school while also visiting her aunt during breaks, and holidays. During this time she has fallen in love with her charming older c
 
-🇹🇷 AŞK (2013) | Drama, Romance | 12 bolum |  | dizi/a/aşk.m3u
+🇹🇷 AŞK (2013) | Drama, Romance | 13 bolum |  | dizi/a/aşk.m3u
 Azra and Kerem is a couple who meets Sebnem, however Sebnem doesn't know they're together. Sebnem has cancer, the doctor said she will die soon. Sebnem is in love with Kerem. Kerem and Azra decides to get Kerem in a relationship with Sebnem.
 
 🇹🇷 BENİM HALA UMUDUM VAR (2013) | Dram | 25 bolum | json-tum_diziler | dizi/b/benim hala umudum var.m3u
 
 
-🇹🇷 YALAN DÜNYA (2012) | Drama, Family | 74 bolum |  | dizi/y/yalan dünya.m3u
+🇹🇷 YALAN DÜNYA (2012) | Drama, Family | 90 bolum |  | dizi/y/yalan dünya.m3u
 Humorous way of life with three different family having diversified lifestyle habits.
 
-🇹🇷 KÖTÜ YOL (2012) | Drama | 10 bolum |  | dizi/k/kötü yol.m3u
+🇹🇷 KÖTÜ YOL (2012) | Drama | 13 bolum |  | dizi/k/kötü yol.m3u
 
 
 🇹🇷 AĞIR ROMAN YENİ DÜNYA (2012) | Dram | 10 bolum | json-tum_diziler | dizi/a/ağır roman yeni dünya.m3u
@@ -211,13 +214,13 @@ Acayip Hikayeler is a TV show which is adapted from Galip Tekin's comics.Hayko C
 🇹🇷 ANNELER İLE KIZLARI (2012) | Drama | 13 bolum |  | dizi/a/anneler ile kızları.m3u
 
 
-🇹🇷 KUZEY GÜNEY (2011) ⭐7.8 | Drama | 69 bolum |  | dizi/k/kuzey güney.m3u
+🇹🇷 KUZEY GÜNEY (2011) ⭐7.8 | Drama | 80 bolum |  | dizi/k/kuzey güney.m3u
 Kuzey Güney is a story of two brothers Kuzey and Güney. Kuzey is bold, fearless, and spontaneous. Güney is the exact opposite of Kuzey. He's calm, patient, doesn't act without thinking, and is great in school. The only thing this brothers have in common is their love for Cemre. Cemre is a girl who m
 
-🇹🇷 ÜSKÜDAR A GİDERKEN (2011) | Drama, Comedy | 12 bolum |  | dizi/ü/üsküdar a giderken.m3u
+🇹🇷 ÜSKÜDAR A GİDERKEN (2011) | Drama, Comedy | 13 bolum |  | dizi/ü/üsküdar a giderken.m3u
 A housewife who devoted mother, father and their occasional sweet dreamer, a cook, sometimes boring life conflicts between two grown children.
 
-🇹🇷 UMUTSUZ EV KADINLARI (2011) | Drama, Romance, Mystery | 50 bolum |  | dizi/u/umutsuz ev kadınları.m3u
+🇹🇷 UMUTSUZ EV KADINLARI (2011) | Drama, Romance, Mystery | 53 bolum |  | dizi/u/umutsuz ev kadınları.m3u
 The lives of five homemakers, including their relationships with one another, their families, and--mostly--their neighbors.
 
 🇹🇷 BENİ AFFET (2011) | Drama | 981 bolum |  | dizi/b/beni affet.m3u
@@ -232,34 +235,34 @@ Story of love, passion and revenge... The young and beautiful Iffet lives with h
 🇹🇷 AY TUTULMASI (2011) | Drama | 13 bolum |  | dizi/a/ay tutulması.m3u
 
 
-🇹🇷 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2 | Drama | 59 bolum |  | dizi/f/fatmagül ün suçu ne.m3u
+🇹🇷 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2 | Drama | 79 bolum |  | dizi/f/fatmagül ün suçu ne.m3u
 Fatmagul Sucu Ne (What is Fatmagul's Fault?) is a story based on novel. The series revolves around Fatmagul (Beren) and Kerim (Engin) who are the lead characters. Fatmagul who is a small town girl is raped one night by 3 guys under the influence of alcohol and drugs. Kerim who is friends with Erdoga
 
 🇹🇷 KÜÇÜK SIRLAR (2010) | Drama, Family, Romance | 55 bolum |  | dizi/k/küçük sırlar.m3u
 The story evolves around a group of school friends revealing school sterotypical girls and guys. The story is then taken to a next level after those students graduate and start experiencing real life with its problems and the daily routine of it to learn later how to keep up with life.
 
-🇹🇷 ÖYLE BİR GEÇER ZAMAN Kİ (2010) | Drama | 105 bolum |  | dizi/ö/öyle bir geçer zaman ki.m3u
+🇹🇷 ÖYLE BİR GEÇER ZAMAN Kİ (2010) | Drama | 119 bolum |  | dizi/ö/öyle bir geçer zaman ki.m3u
 Set in the 1960, the series follows the dramatic changes to the lives of the Akarsu family after the patriarch's extra marital affair.
 
 🇹🇷 İHANET (2010) | Drama, Action, Romance | 7 bolum |  | dizi/i/ihanet.m3u
 
 
-🇹🇷 HANIMIN ÇİFTLİĞİ (2009) | Drama, History | 68 bolum |  | dizi/h/hanımın çiftliği.m3u
+🇹🇷 HANIMIN ÇİFTLİĞİ (2009) | Drama, History | 69 bolum |  | dizi/h/hanımın çiftliği.m3u
 
 
-🇹🇷 BİR BULUT OLSAM (2009) | Drama, Romance | 24 bolum |  | dizi/b/bir bulut olsam.m3u
+🇹🇷 BİR BULUT OLSAM (2009) | Drama, Romance | 25 bolum |  | dizi/b/bir bulut olsam.m3u
 In a border village, Güzelyurt, where life flows calmly, in the town's largest and most magnificent mansion, the unrequited sick and passionate love which is observed is freezing the blood of those who witness it... As Mayor Aslan Bulut Ünal and his family live in the order they established on their
 
-🇹🇷 DENİZ YILDIZI (2009) | Dram | 220 bolum | json-tum_diziler | dizi/d/deniz yıldızı.m3u
+🇹🇷 DENİZ YILDIZI (2009) | Dram | 231 bolum | json-tum_diziler | dizi/d/deniz yıldızı.m3u
 
 
-🇹🇷 KÜÇÜK KADINLAR (2008) | Drama, Family, Romance | 107 bolum |  | dizi/k/küçük kadınlar.m3u
+🇹🇷 KÜÇÜK KADINLAR (2008) | Drama, Family, Romance | 112 bolum |  | dizi/k/küçük kadınlar.m3u
 
 
-🇹🇷 AŞK YAKAR (2008) |  | 18 bolum |  | dizi/a/aşk yakar.m3u
+🇹🇷 AŞK YAKAR (2008) |  | 21 bolum |  | dizi/a/aşk yakar.m3u
 
 
-🇹🇷 GECE GÜNDÜZ (2008) | Drama | 23 bolum |  | dizi/g/gece gündüz.m3u
+🇹🇷 GECE GÜNDÜZ (2008) | Drama | 29 bolum |  | dizi/g/gece gündüz.m3u
 
 
 🇹🇷 SON BAHAR (2008) | Drama, Romance | 12 bolum |  | dizi/s/son bahar.m3u
@@ -268,37 +271,37 @@ In a border village, Güzelyurt, where life flows calmly, in the town's largest 
 🇹🇷 FRİNGE (2008) | Bilim Kurgu & Fantazi, Dram, Gizem | 54 bolum | json-tum_diziler | dizi/f/fringe.m3u
 
 
-🇹🇷 ASİ (2007) | Drama, Family, Romance | 48 bolum |  | dizi/a/asi.m3u
+🇹🇷 ASİ (2007) | Drama, Family, Romance | 71 bolum |  | dizi/a/asi.m3u
 Asi tells the love story of Asiye 'Asi' Kozcuoglu and Demir Dogan, who after years of absence returns to his hometown Antakya. For three generations the Kozcuoglu family owns a prominent plantation there. Keeping this farm alive is their foremost goal. The owner Ihsan Kozcuoglu and his daughter Asi 
 
-🇹🇷 KURTLAR VADİSİ PUSU (2007) | Drama, Action, Crime | 64 bolum |  | dizi/k/kurtlar vadisi pusu.m3u
+🇹🇷 KURTLAR VADİSİ PUSU (2007) | Drama, Action, Crime | 71 bolum |  | dizi/k/kurtlar vadisi pusu.m3u
 A continuation series of Osman Sinav's The Wolves of the Valley. This produce focuses on politics, National Security and Regional Middle East problems. The Wolves of The Valley: Ambush serie also attracts attention by two film; The Wolves of the Valley: Iraq and the Wolves of the Valley: Palestine.
 
-🇹🇷 GENCO (2007) | Drama, Family, Romance | 47 bolum |  | dizi/g/genco.m3u
+🇹🇷 GENCO (2007) | Drama, Family, Romance | 51 bolum |  | dizi/g/genco.m3u
 A young man tries to rebuild his life after losing his family in the 1999 Yalova Earthquake.
 
-🇹🇷 MENEKŞE İLE HALİL (2007) | Drama, Romance, Thriller | 31 bolum |  | dizi/m/menekşe ile halil.m3u
+🇹🇷 MENEKŞE İLE HALİL (2007) | Drama, Romance, Thriller | 36 bolum |  | dizi/m/menekşe ile halil.m3u
 
 
-🇹🇷 BİNBİR GECE (2006) | Drama, Family, Romance | 74 bolum |  | dizi/b/binbir gece.m3u
+🇹🇷 BİNBİR GECE (2006) | Drama, Family, Romance | 88 bolum |  | dizi/b/binbir gece.m3u
 Sehrazat, a young widow who is financially unable to treat her terminally ill young son, is forced to address to her charming boss, asking for help. The proposal by her boss changes her life forever.
 
-🇹🇷 KIRIK KANATLAR (2006) |  | 29 bolum |  | dizi/k/kırık kanatlar.m3u
+🇹🇷 KIRIK KANATLAR (2006) |  | 36 bolum |  | dizi/k/kırık kanatlar.m3u
 An impossible love story in a town in the Aegean, during the years of the Turkish War of Independence and the proclamation of the Republic.
 
-🇹🇷 IHLAMURLAR ALTINDA (2005) | Drama, Romance | 71 bolum |  | dizi/ı/ıhlamurlar altında.m3u
+🇹🇷 IHLAMURLAR ALTINDA (2005) | Drama, Romance | 80 bolum |  | dizi/ı/ıhlamurlar altında.m3u
 
 
-🇹🇷 GÜMÜŞ (2005) | Drama, Romance | 87 bolum |  | dizi/g/gümüş.m3u
+🇹🇷 GÜMÜŞ (2005) | Drama, Romance | 100 bolum |  | dizi/g/gümüş.m3u
 After the apparent death of his girlfriend, Mehmet Sadoglu is encouraged by his parents to marry Gümüs, a simple girl
 
 🇹🇷 NEFES NEFESE (2005) | Dram | 10 bolum | json-tum_diziler | dizi/n/nefes nefese.m3u
 
 
-🇹🇷 HAZİRAN GECESİ (2004) |  | 51 bolum |  | dizi/h/haziran gecesi.m3u
+🇹🇷 HAZİRAN GECESİ (2004) |  | 62 bolum |  | dizi/h/haziran gecesi.m3u
 
 
-🇹🇷 ÇEMBERİMDE GÜL OYA (2004) | Drama, Thriller, History | 32 bolum |  | dizi/ç/çemberimde gül oya.m3u
+🇹🇷 ÇEMBERİMDE GÜL OYA (2004) | Drama, Thriller, History | 40 bolum |  | dizi/ç/çemberimde gül oya.m3u
 Young journalist Feriha faces personal challenges while attempting to depict the violent era of 70s Turkey.
 
 🇹🇷 FİRAR (1997) |  | 35 bolum |  | dizi/f/firar.m3u
@@ -307,13 +310,13 @@ Fırat was a Turkish television drama series that aired on Star TV between 1997 
 🇹🇷 SIRAT (1997) |  | 5 bolum |  | dizi/s/sırat.m3u
 Fırat was a Turkish television drama series that aired on Star TV between 1997 and 1998. The lead roles were played by İbrahim Tatlıses, Aydemir Akbaş, Atilla Pakdemir and Gülben Ergen. The series ended with its 34th episode.
 
-🇹🇷 KARA KUTU |  | 6 bolum |  | dizi/k/kara kutu.m3u
+🇹🇷 KARA KUTU |  | 7 bolum |  | dizi/k/kara kutu.m3u
 
 
 🇹🇷 AH NEREDE (2022) | Komedi | 7 bolum | json-tum_diziler | dizi/a/ah nerede.m3u
 
 
-🇹🇷 SİHİRLİ ANNEM (2021) | Comedy, Family, Fantasy | 98 bolum |  | dizi/s/sihirli annem.m3u
+🇹🇷 SİHİRLİ ANNEM (2021) | Comedy, Family, Fantasy | 119 bolum |  | dizi/s/sihirli annem.m3u
 The life of Sadık, who lives an "ordinary" life with his children, will change in a way he could not imagine when he met Betüş. You ask why? There is a "secret" that is loyal and children do not know. Betüş is both a human and a fairy.
 
 🇹🇷 ADA MASALI (2021) | Dram, Komedi | 25 bolum | json-tum_diziler | dizi/a/ada masalı.m3u
@@ -382,7 +385,7 @@ Defne, a poor girl living with her grand mother, brother and sister is tangled i
 🇹🇷 KÜÇÜK HESAPLAR (2012) | Komedi | 5 bolum | json-tum_diziler | dizi/k/küçük hesaplar.m3u
 
 
-🇹🇷 GENİŞ AİLE (2009) | Komedi, Aile | 80 bolum | json-tum_diziler | dizi/g/geniş aile.m3u
+🇹🇷 GENİŞ AİLE (2009) | Komedi, Aile | 82 bolum | json-tum_diziler | dizi/g/geniş aile.m3u
 
 
 🇹🇷 AİLE REİSİ (2009) | Comedy | 13 bolum |  | dizi/a/aile reisi.m3u
@@ -391,184 +394,229 @@ Bahar is rushing for everything. Nazim does not move for anything. Bahar always 
 🇹🇷 BABA OCAĞI (2008) | Aile, Komedi | 52 bolum | json-tum_diziler | dizi/b/baba ocağı.m3u
 
 
-🇹🇷 ZORAKİ KOCA (2007) | Comedy, Romance | 14 bolum |  | dizi/z/zoraki koca.m3u
+🇹🇷 ZORAKİ KOCA (2007) | Comedy, Romance | 17 bolum |  | dizi/z/zoraki koca.m3u
 
 
 🇹🇷 ACEMİ CADI (2006) | Comedy, Fantasy | 6 bolum |  | dizi/a/acemi cadı.m3u
 On her 16th birthday, Ayşegül finds out that she is part of a witch family. Whilst living as a seemingly ordinary student, she now has to learn how to control her powers and deal with her school life.
 
-🇹🇷 YARIM ELMA | Dram, Aile, Komedi | 30 bolum | json-tum_diziler | dizi/y/yarım elma.m3u
+🇹🇷 YARIM ELMA | Dram, Aile, Komedi | 36 bolum | json-tum_diziler | dizi/y/yarım elma.m3u
 
 
-🇹🇷 GELSİN HAYAT BİLDİĞİ GİBİ | Dram, Aile, Komedi | 27 bolum | json-tum_diziler | dizi/g/gelsin hayat bildiği gibi.m3u
+🇹🇷 GELSİN HAYAT BİLDİĞİ GİBİ | Dram, Aile, Komedi | 41 bolum | json-tum_diziler | dizi/g/gelsin hayat bildiği gibi.m3u
 
 
-🇹🇷 NE GEMİLER YAKTIM | Dram, Aile, Komedi | 7 bolum | json-tum_diziler | dizi/n/ne gemiler yaktım.m3u
+🇹🇷 NE GEMİLER YAKTIM | Dram, Aile, Komedi | 8 bolum | json-tum_diziler | dizi/n/ne gemiler yaktım.m3u
 
 
-🇹🇷 RAMO | Dram, Aile, Komedi | 31 bolum | json-tum_diziler | dizi/r/ramo.m3u
+🇹🇷 KARA | Dram, Aile, Komedi | 5 bolum | json-tum_diziler | dizi/k/kara.m3u
 
 
-🇹🇷 ÜÇ KURUŞ | Dram, Aile, Komedi | 20 bolum | json-tum_diziler | dizi/ü/üç kuruş.m3u
+🇹🇷 RAMO | Dram, Aile, Komedi | 40 bolum | json-tum_diziler | dizi/r/ramo.m3u
 
 
-🇹🇷 AZİZ | Dram, Aile, Komedi | 20 bolum | json-tum_diziler | dizi/a/aziz.m3u
+🇹🇷 ÜÇ KURUŞ | Dram, Aile, Komedi | 28 bolum | json-tum_diziler | dizi/ü/üç kuruş.m3u
 
 
-🇹🇷 GÜZEL GÜNLER | Dram, Aile, Komedi | 12 bolum | json-tum_diziler | dizi/g/güzel günler.m3u
+🇹🇷 AZİZ | Dram, Aile, Komedi | 28 bolum | json-tum_diziler | dizi/a/aziz.m3u
 
 
-🇹🇷 HAYAT BUGÜN | Dram, Aile, Komedi | 6 bolum | json-tum_diziler | dizi/h/hayat bugün.m3u
+🇹🇷 GÜZEL GÜNLER | Dram, Aile, Komedi | 26 bolum | json-tum_diziler | dizi/g/güzel günler.m3u
 
 
-🇹🇷 SİPAHİ | Dram, Aile, Komedi | 7 bolum | json-tum_diziler | dizi/s/sipahi.m3u
+🇹🇷 HAYAT BUGÜN | Dram, Aile, Komedi | 8 bolum | json-tum_diziler | dizi/h/hayat bugün.m3u
 
 
-🇹🇷 OĞLUM | Dram, Aile, Komedi | 10 bolum | json-tum_diziler | dizi/o/oğlum.m3u
+🇹🇷 SİPAHİ | Dram, Aile, Komedi | 8 bolum | json-tum_diziler | dizi/s/sipahi.m3u
 
 
-🇹🇷 MAVİYE SÜRGÜN | Dram, Aile, Komedi | 9 bolum | json-tum_diziler | dizi/m/maviye sürgün.m3u
+🇹🇷 OĞLUM | Dram, Aile, Komedi | 15 bolum | json-tum_diziler | dizi/o/oğlum.m3u
 
 
-🇹🇷 YEŞİL VADİ NİN KIZI | Dram, Aile, Komedi | 50 bolum | json-tum_diziler | dizi/y/yeşil vadi nin kızı.m3u
+🇹🇷 MAVİYE SÜRGÜN | Dram, Aile, Komedi | 13 bolum | json-tum_diziler | dizi/m/maviye sürgün.m3u
 
 
-🇹🇷 YALANCI | Dram, Aile, Komedi | 5 bolum | json-tum_diziler | dizi/y/yalancı.m3u
+🇹🇷 YEŞİL VADİ NİN KIZI | Dram, Aile, Komedi | 73 bolum | json-tum_diziler | dizi/y/yeşil vadi nin kızı.m3u
 
 
-🇹🇷 ZEMHERİ | Dram, Aile, Komedi | 9 bolum | json-tum_diziler | dizi/z/zemheri.m3u
+🇹🇷 YALANCI | Dram, Aile, Komedi | 10 bolum | json-tum_diziler | dizi/y/yalancı.m3u
 
 
-🇹🇷 AŞK AĞLATIR | Dram, Aile, Komedi | 9 bolum | json-tum_diziler | dizi/a/aşk ağlatır.m3u
+🇹🇷 CAM TAVANLAR | Dram, Aile, Komedi | 8 bolum | json-tum_diziler | dizi/c/cam tavanlar.m3u
 
 
-🇹🇷 Fİ | Dram, Aile, Komedi | 10 bolum | json-tum_diziler | dizi/f/fi.m3u
+🇹🇷 KAHRAMAN BABAM | Dram, Aile, Komedi | 8 bolum | json-tum_diziler | dizi/k/kahraman babam.m3u
 
 
-🇹🇷 GÜLPERİ | Dram, Aile, Komedi | 15 bolum | json-tum_diziler | dizi/g/gülperi.m3u
+🇹🇷 İÇİMİZDEN BİRİ | Dram, Aile, Komedi | 6 bolum | json-tum_diziler | dizi/i/içimizden biri.m3u
 
 
-🇹🇷 AŞK LAFTAN ANLAMAZ | Dram, Aile, Komedi | 23 bolum | json-tum_diziler | dizi/a/aşk laftan anlamaz.m3u
+🇹🇷 ZEMHERİ | Dram, Aile, Komedi | 10 bolum | json-tum_diziler | dizi/z/zemheri.m3u
 
 
-🇹🇷 ASLA VAZGEÇMEM | Dram, Aile, Komedi | 36 bolum | json-tum_diziler | dizi/a/asla vazgeçmem.m3u
+🇹🇷 AŞK AĞLATIR | Dram, Aile, Komedi | 16 bolum | json-tum_diziler | dizi/a/aşk ağlatır.m3u
 
 
-🇹🇷 ARKADAŞLAR İYİDİR | Dram, Aile, Komedi | 7 bolum | json-tum_diziler | dizi/a/arkadaşlar iyidir.m3u
+🇹🇷 Fİ | Dram, Aile, Komedi | 19 bolum | json-tum_diziler | dizi/f/fi.m3u
 
 
-🇹🇷 NÖBET | Dram, Aile, Komedi | 6 bolum | json-tum_diziler | dizi/n/nöbet.m3u
+🇹🇷 GÜLPERİ | Dram, Aile, Komedi | 24 bolum | json-tum_diziler | dizi/g/gülperi.m3u
 
 
-🇹🇷 DUDAKTAN KALBE | Dram, Aile, Komedi | 50 bolum | json-tum_diziler | dizi/d/dudaktan kalbe.m3u
+🇹🇷 AŞK LAFTAN ANLAMAZ | Dram, Aile, Komedi | 27 bolum | json-tum_diziler | dizi/a/aşk laftan anlamaz.m3u
 
 
-🇹🇷 CENNET MAHALLESİ | Dram, Aile, Komedi | 11 bolum | json-tum_diziler | dizi/c/cennet mahallesi.m3u
+🇹🇷 ASLA VAZGEÇMEM | Dram, Aile, Komedi | 53 bolum | json-tum_diziler | dizi/a/asla vazgeçmem.m3u
 
 
-🇹🇷 GÜZ YANGINI | Dram, Aile, Komedi | 7 bolum | json-tum_diziler | dizi/g/güz yangını.m3u
+🇹🇷 ARKADAŞLAR İYİDİR | Dram, Aile, Komedi | 10 bolum | json-tum_diziler | dizi/a/arkadaşlar iyidir.m3u
 
 
-🇹🇷 MELEK | Dram, Aile, Komedi | 382 bolum | json-tum_diziler | dizi/m/melek.m3u
+🇹🇷 NÖBET | Dram, Aile, Komedi | 8 bolum | json-tum_diziler | dizi/n/nöbet.m3u
 
 
-🇹🇷 GÜLPARE | Dram, Aile, Komedi | 9 bolum | json-tum_diziler | dizi/g/gülpare.m3u
+🇹🇷 DUDAKTAN KALBE | Dram, Aile, Komedi | 75 bolum | json-tum_diziler | dizi/d/dudaktan kalbe.m3u
 
 
-🇹🇷 HEPSİ BİR | Dram, Aile, Komedi | 5 bolum | json-tum_diziler | dizi/h/hepsi bir.m3u
+🇹🇷 CENNET MAHALLESİ | Dram, Aile, Komedi | 20 bolum | json-tum_diziler | dizi/c/cennet mahallesi.m3u
 
 
-🇹🇷 EN İYİ ARKADAŞIM | Dram, Aile, Komedi | 28 bolum | json-tum_diziler | dizi/e/en iyi arkadaşım.m3u
+🇹🇷 GÜZ YANGINI | Dram, Aile, Komedi | 13 bolum | json-tum_diziler | dizi/g/güz yangını.m3u
 
 
-🇹🇷 SEVDA ÇİÇEĞİ | Dram, Aile, Komedi | 15 bolum | json-tum_diziler | dizi/s/sevda çiçeği.m3u
+🇹🇷 MELEK | Dram, Aile, Komedi | 385 bolum | json-tum_diziler | dizi/m/melek.m3u
 
 
-🇹🇷 MUHTEMELASK | Dram, Aile, Komedi | 8 bolum | json-tum_diziler | dizi/m/muhtemelask.m3u
+🇹🇷 ADAK | Dram, Aile, Komedi | 10 bolum | json-tum_diziler | dizi/a/adak.m3u
 
 
-🇹🇷 KIZILCIKSERBETI | Dram, Aile, Komedi | 93 bolum | json-tum_diziler | dizi/k/kızılcıkserbetı.m3u
+🇹🇷 GÜLPARE | Dram, Aile, Komedi | 11 bolum | json-tum_diziler | dizi/g/gülpare.m3u
 
 
-🇹🇷 VELIAHT | Dram, Aile, Komedi | 14 bolum | json-tum_diziler | dizi/v/velıaht.m3u
+🇹🇷 HEPSİ BİR | Dram, Aile, Komedi | 7 bolum | json-tum_diziler | dizi/h/hepsi bir.m3u
 
 
-🇹🇷 ICERDE | Dram, Aile, Komedi | 26 bolum | json-tum_diziler | dizi/ı/ıcerde.m3u
+🇹🇷 EN İYİ ARKADAŞIM | Dram, Aile, Komedi | 42 bolum | json-tum_diziler | dizi/e/en iyi arkadaşım.m3u
 
 
-🇹🇷 SIYAHKALP | Dram, Aile, Komedi | 18 bolum | json-tum_diziler | dizi/s/sıyahkalp.m3u
+🇹🇷 KIZ BABASI | Dram, Aile, Komedi | 6 bolum | json-tum_diziler | dizi/k/kız babası.m3u
 
 
-🇹🇷 RUYAGIBI | Dram, Aile, Komedi | 10 bolum | json-tum_diziler | dizi/r/ruyagıbı.m3u
+🇹🇷 SEVDA ÇİÇEĞİ | Dram, Aile, Komedi | 23 bolum | json-tum_diziler | dizi/s/sevda çiçeği.m3u
 
 
-🇹🇷 SANDIKKOKUSU | Dram, Aile, Komedi | 31 bolum | json-tum_diziler | dizi/s/sandıkkokusu.m3u
+🇹🇷 MUHTEMELASK | Dram, Aile, Komedi | 14 bolum | json-tum_diziler | dizi/m/muhtemelask.m3u
 
 
-🇹🇷 KALPAZAN | Dram, Aile, Komedi | 5 bolum | json-tum_diziler | dizi/k/kalpazan.m3u
+🇹🇷 KIZILCIKSERBETI | Dram, Aile, Komedi | 140 bolum | json-tum_diziler | dizi/k/kızılcıkserbetı.m3u
 
 
-🇹🇷 KALPATISI | Dram, Aile, Komedi | 15 bolum | json-tum_diziler | dizi/k/kalpatısı.m3u
+🇹🇷 VELIAHT | Dram, Aile, Komedi | 26 bolum | json-tum_diziler | dizi/v/velıaht.m3u
 
 
-🇹🇷 YENIGELIN | Dram, Aile, Komedi | 33 bolum | json-tum_diziler | dizi/y/yenıgelın.m3u
+🇹🇷 ICERDE | Dram, Aile, Komedi | 39 bolum | json-tum_diziler | dizi/ı/ıcerde.m3u
 
 
-🇹🇷 MELEKLERINASKI | Dram, Aile, Komedi | 7 bolum | json-tum_diziler | dizi/m/meleklerınaskı.m3u
+🇹🇷 SIYAHKALP | Dram, Aile, Komedi | 34 bolum | json-tum_diziler | dizi/s/sıyahkalp.m3u
 
 
-🇹🇷 GULUMSEYETER | Dram, Aile, Komedi | 18 bolum | json-tum_diziler | dizi/g/gulumseyeter.m3u
+🇹🇷 DELIKANLI | Dram, Aile, Komedi | 7 bolum | json-tum_diziler | dizi/d/delıkanlı.m3u
 
 
-🇹🇷 RUYA | Dram, Aile, Komedi | 6 bolum | json-tum_diziler | dizi/r/ruya.m3u
+🇹🇷 RUYAGIBI | Dram, Aile, Komedi | 13 bolum | json-tum_diziler | dizi/r/ruyagıbı.m3u
 
 
-🇹🇷 CESURYUREK | Dram, Aile, Komedi | 17 bolum | json-tum_diziler | dizi/c/cesuryurek.m3u
+🇹🇷 SANDIKKOKUSU | Dram, Aile, Komedi | 50 bolum | json-tum_diziler | dizi/s/sandıkkokusu.m3u
 
 
-🇹🇷 YUVAMDAKIDUSMAN | Dram, Aile, Komedi | 5 bolum | json-tum_diziler | dizi/y/yuvamdakıdusman.m3u
+🇹🇷 KALPAZAN | Dram, Aile, Komedi | 8 bolum | json-tum_diziler | dizi/k/kalpazan.m3u
 
 
-🇹🇷 ILISKIDURUMUKARISIK | Dram, Aile, Komedi | 26 bolum | json-tum_diziler | dizi/ı/ılıskıdurumukarısık.m3u
+🇹🇷 BEREKETLITOPRAKLAR | Dram, Aile, Komedi | 5 bolum | json-tum_diziler | dizi/b/bereketlıtopraklar.m3u
 
 
-🇹🇷 ISTANBULSOKAKLARI | Dram, Aile, Komedi | 5 bolum | json-tum_diziler | dizi/ı/ıstanbulsokakları.m3u
+🇹🇷 KALPATISI | Dram, Aile, Komedi | 28 bolum | json-tum_diziler | dizi/k/kalpatısı.m3u
+
+
+🇹🇷 YENIGELIN | Dram, Aile, Komedi | 54 bolum | json-tum_diziler | dizi/y/yenıgelın.m3u
+
+
+🇹🇷 MELEKLERINASKI | Dram, Aile, Komedi | 11 bolum | json-tum_diziler | dizi/m/meleklerınaskı.m3u
+
+
+🇹🇷 KLAVYEDELIKANLILARI | Dram, Aile, Komedi | 8 bolum | json-tum_diziler | dizi/k/klavyedelıkanlıları.m3u
+
+
+🇹🇷 GULUMSEYETER | Dram, Aile, Komedi | 24 bolum | json-tum_diziler | dizi/g/gulumseyeter.m3u
+
+
+🇹🇷 RUYA | Dram, Aile, Komedi | 8 bolum | json-tum_diziler | dizi/r/ruya.m3u
+
+
+🇹🇷 CESURYUREK | Dram, Aile, Komedi | 21 bolum | json-tum_diziler | dizi/c/cesuryurek.m3u
+
+
+🇹🇷 DARISIBASIMIZA | Dram, Aile, Komedi | 5 bolum | json-tum_diziler | dizi/d/darısıbasımıza.m3u
+
+
+🇹🇷 TEHLIKELIKARIM | Dram, Aile, Komedi | 6 bolum | json-tum_diziler | dizi/t/tehlıkelıkarım.m3u
+
+
+🇹🇷 YUVAMDAKIDUSMAN | Dram, Aile, Komedi | 6 bolum | json-tum_diziler | dizi/y/yuvamdakıdusman.m3u
+
+
+🇹🇷 ASKVEGURUR | Dram, Aile, Komedi | 6 bolum | json-tum_diziler | dizi/a/askvegurur.m3u
+
+
+🇹🇷 ILISKIDURUMUKARISIK | Dram, Aile, Komedi | 40 bolum | json-tum_diziler | dizi/ı/ılıskıdurumukarısık.m3u
+
+
+🇹🇷 ISTANBULSOKAKLARI | Dram, Aile, Komedi | 9 bolum | json-tum_diziler | dizi/ı/ıstanbulsokakları.m3u
 
 
 🇹🇷 OYUNBOZAN | Dram, Aile, Komedi | 5 bolum | json-tum_diziler | dizi/o/oyunbozan.m3u
 
 
-🇹🇷 ACIASK | Dram, Aile, Komedi | 9 bolum | json-tum_diziler | dizi/a/acıask.m3u
+🇹🇷 ACIASK | Dram, Aile, Komedi | 13 bolum | json-tum_diziler | dizi/a/acıask.m3u
 
 
-🇹🇷 MAYISKRALICESI | Dram, Aile, Komedi | 6 bolum | json-tum_diziler | dizi/m/mayıskralıcesı.m3u
+🇹🇷 MAYISKRALICESI | Dram, Aile, Komedi | 11 bolum | json-tum_diziler | dizi/m/mayıskralıcesı.m3u
 
 
-🇹🇷 YILANLARINOCU | Dram, Aile, Komedi | 27 bolum | json-tum_diziler | dizi/y/yılanlarınocu.m3u
+🇹🇷 YILANLARINOCU | Dram, Aile, Komedi | 49 bolum | json-tum_diziler | dizi/y/yılanlarınocu.m3u
 
 
-🇹🇷 FATIHHARBIYE | Dram, Aile, Komedi | 16 bolum | json-tum_diziler | dizi/f/fatıhharbıye.m3u
+🇹🇷 GAMSIZHAYAT | Dram, Aile, Komedi | 5 bolum | json-tum_diziler | dizi/g/gamsızhayat.m3u
 
 
-🇹🇷 SEVDALUK | Dram, Aile, Komedi | 10 bolum | json-tum_diziler | dizi/s/sevdaluk.m3u
+🇹🇷 NEMUNASEBET | Dram, Aile, Komedi | 11 bolum | json-tum_diziler | dizi/n/nemunasebet.m3u
 
 
-🇹🇷 BENIMICINUZULME | Dram, Aile, Komedi | 14 bolum | json-tum_diziler | dizi/b/benımıcınuzulme.m3u
+🇹🇷 BEYAZYALAN | Dram, Aile, Komedi | 6 bolum | json-tum_diziler | dizi/b/beyazyalan.m3u
 
 
-🇹🇷 DILAHANIM | Dram, Aile, Komedi | 17 bolum | json-tum_diziler | dizi/d/dılahanım.m3u
+🇹🇷 FATIHHARBIYE | Dram, Aile, Komedi | 35 bolum | json-tum_diziler | dizi/f/fatıhharbıye.m3u
 
 
-🇹🇷 ADINIKALBIMEYAZDIM | Dram, Aile, Komedi | 7 bolum | json-tum_diziler | dizi/a/adınıkalbımeyazdım.m3u
+🇹🇷 SEVDALUK | Dram, Aile, Komedi | 20 bolum | json-tum_diziler | dizi/s/sevdaluk.m3u
 
 
-🇹🇷 ACILASKARANIYOR | Dram, Aile, Komedi | 14 bolum | json-tum_diziler | dizi/a/acılaskaranıyor.m3u
+🇹🇷 BENIMICINUZULME | Dram, Aile, Komedi | 23 bolum | json-tum_diziler | dizi/b/benımıcınuzulme.m3u
 
 
-🇹🇷 CAPKIN | Dram, Aile, Komedi | 7 bolum | json-tum_diziler | dizi/c/capkın.m3u
+🇹🇷 DILAHANIM | Dram, Aile, Komedi | 25 bolum | json-tum_diziler | dizi/d/dılahanım.m3u
 
 
-🇹🇷 GECESESLERI | Dram, Aile, Komedi | 21 bolum | json-tum_diziler | dizi/g/geceseslerı.m3u
+🇹🇷 ADINIKALBIMEYAZDIM | Dram, Aile, Komedi | 16 bolum | json-tum_diziler | dizi/a/adınıkalbımeyazdım.m3u
+
+
+🇹🇷 ACILASKARANIYOR | Dram, Aile, Komedi | 24 bolum | json-tum_diziler | dizi/a/acılaskaranıyor.m3u
+
+
+🇹🇷 CAPKIN | Dram, Aile, Komedi | 17 bolum | json-tum_diziler | dizi/c/capkın.m3u
+
+
+🇹🇷 GECESESLERI | Dram, Aile, Komedi | 26 bolum | json-tum_diziler | dizi/g/geceseslerı.m3u
 
 
 🇹🇷 SEVDİĞİM SENSİN (2026) | Aile, Dram | 30 bolum | json-tum_diziler | dizi/s/sevdiğim sensin.m3u
@@ -577,7 +625,7 @@ On her 16th birthday, Ayşegül finds out that she is part of a witch family. Wh
 🇹🇷 SEN AĞLAMA İSTANBUL (2024) | Aile, Dram | 8 bolum | json-tum_diziler | dizi/s/sen ağlama istanbul.m3u
 
 
-🇹🇷 BAHAR (2024) | Aile, Dram | 39 bolum | json-tum_diziler | dizi/b/bahar.m3u
+🇹🇷 BAHAR (2024) | Aile, Dram | 64 bolum | json-tum_diziler | dizi/b/bahar.m3u
 
 
 🇹🇷 ÖMER (2023) | Aile, Dram | 54 bolum | json-tum_diziler | dizi/ö/ömer.m3u
@@ -610,10 +658,10 @@ On her 16th birthday, Ayşegül finds out that she is part of a witch family. Wh
 🇹🇷 GÖNÜL İŞLERİ (2014) | Aile, Dram | 28 bolum | json-tum_diziler | dizi/g/gönül işleri.m3u
 
 
-🇹🇷 YAPRAK DÖKÜMÜ (2006) | Dram, Aile | 92 bolum | json-yerli | dizi/y/yaprak dökümü.m3u
+🇹🇷 YAPRAK DÖKÜMÜ (2006) | Dram, Aile | 115 bolum | json-yerli | dizi/y/yaprak dökümü.m3u
 
 
-🇹🇷 ANKARA NIN DİKMEN İ | Dram, Aile | 15 bolum | json-tum_diziler | dizi/a/ankara nın dikmen i.m3u
+🇹🇷 ANKARA NIN DİKMEN İ | Dram, Aile | 16 bolum | json-tum_diziler | dizi/a/ankara nın dikmen i.m3u
 
 
 🇹🇷 BENİM ANNEM BİR MELEK | Dram, Aile | 24 bolum | json-tum_diziler | dizi/b/benim annem bir melek.m3u
@@ -625,67 +673,67 @@ Modern, imperfect publisher Evelyn Jones goes from lounge room blogger to becomi
 🌍 THE PLANETS (2019) ⭐8 |  | 5 bolum |  | dizi/t/the planets.m3u
 Welcome to the greatest story that's never been told. In a new, ground breaking series we'll be telling the story of the planets as never before.Alongside the most accurate and detailed imagery ever produced, The Planets using the latest planetary science research to piece together the gripping hist
 
-🌍 VİCDAN (2018) ⭐7.4 | Drama | 6 bolum |  | dizi/v/vicdan.m3u
+🌍 VİCDAN (2018) ⭐7.4 | Drama | 7 bolum |  | dizi/v/vicdan.m3u
 Vida is focusing on two Mexican-American sisters from the Eastside of Los Angeles who couldn't be more different or distanced from each other. Circumstances force them to return to their old neighborhood, where they are confronted by the past and shocking truth about their mother's identity.
 
-🌍 ANNEM (2018) | Drama, Comedy | 58 bolum |  | dizi/a/annem.m3u
+🌍 ANNEM (2018) | Drama, Comedy | 64 bolum |  | dizi/a/annem.m3u
 The weekend Anne moves into her own place she unexpectedly runs into her ex-girlfriend Lily. Lily was her first girlfriend and a lot has happened since they broke up four years ago. Over the weekend, Anne reflects on the relationships she has had throughout her student years in Amsterdam. In six epi
 
-🌍 SAHRA (2018) |  | 27 bolum |  | dizi/s/sahra.m3u
+🌍 SAHRA (2018) |  | 34 bolum |  | dizi/s/sahra.m3u
 In Sahara, Bram Vermeulen crosses the largest sand desert on earth
 
 🌍 BAND OF BROTHERS (2001) ⭐9 | Drama, Action, War | 7 bolum |  | dizi/b/band of brothers.m3u
 Drawn from interviews with survivors of Easy Company, as well as their journals and letters, Band of Brothers chronicles the experiences of these men from paratrooper training in Georgia through the end of the war. As an elite rifle company parachuting into Normandy early on D-Day morning, participa
 
-🌍 TÜRKAN (1999) | Drama, Action, Crime | 23 bolum |  | dizi/t/türkan.m3u
+🌍 TÜRKAN (1999) | Drama, Action, Crime | 26 bolum |  | dizi/t/türkan.m3u
 Joe Turk is a veteran police sergeant, husband and father of four adult children. Two of his children are cops, one is on the other side of the law and the youngest is a struggling college student. Joe tries to keep his family together and remain loyal to his wife, Mary despite his growing attractio
 
 🌍 MAKBER (1995) | Drama, Action, Adventure | 5 bolum |  | dizi/m/makber.m3u
 Richard DeMorra reluctantly fulfills the life pledges left behind by his deceased father, in the form of Markers.
 
-🌍 DAMAT (2011) | Comedy, Romance | 91 bolum |  | dizi/d/damat.m3u
+🌍 DAMAT (2011) | Comedy, Romance | 104 bolum |  | dizi/d/damat.m3u
 Annika Momrak has a theory that she can love anyone, and tests it on six very different prospects. A portrait series out of the ordinary.
 
-❓ KAVAK YELLERİ | bilinmeyen | 96 bolum | - | dizi/k/kavak yelleri.m3u
+❓ KAVAK YELLERİ | bilinmeyen | 113 bolum | - | dizi/k/kavak yelleri.m3u
 
 
-❓ KAYIP ŞEHİR | bilinmeyen | 21 bolum | - | dizi/k/kayıp şehir.m3u
+❓ KAYIP ŞEHİR | bilinmeyen | 26 bolum | - | dizi/k/kayıp şehir.m3u
 
 
 ❓ URFALIYAM EZELDEN | bilinmeyen | 11 bolum | - | dizi/u/urfalıyam ezelden.m3u
 
 
-❓ BOYNU BÜKÜKLER | bilinmeyen | 6 bolum | - | dizi/b/boynu bükükler.m3u
+❓ BOYNU BÜKÜKLER | bilinmeyen | 7 bolum | - | dizi/b/boynu bükükler.m3u
 
 
-❓ GÜZEL ÇİRKİN | bilinmeyen | 11 bolum | - | dizi/g/güzel çirkin.m3u
+❓ GÜZEL ÇİRKİN | bilinmeyen | 13 bolum | - | dizi/g/güzel çirkin.m3u
 
 
-❓ KANIT | bilinmeyen | 86 bolum | - | dizi/k/kanıt.m3u
+❓ KANIT | bilinmeyen | 98 bolum | - | dizi/k/kanıt.m3u
 
 
-❓ ANNEM UYURKEN | bilinmeyen | 7 bolum | - | dizi/a/annem uyurken.m3u
+❓ ANNEM UYURKEN | bilinmeyen | 8 bolum | - | dizi/a/annem uyurken.m3u
 
 
-❓ KEŞANLI ALİ DESTANI | bilinmeyen | 19 bolum | - | dizi/k/keşanlı ali destanı.m3u
+❓ KEŞANLI ALİ DESTANI | bilinmeyen | 20 bolum | - | dizi/k/keşanlı ali destanı.m3u
 
 
-❓ BİZİM YENGE | bilinmeyen | 17 bolum | - | dizi/b/bizim yenge.m3u
+❓ BİZİM YENGE | bilinmeyen | 18 bolum | - | dizi/b/bizim yenge.m3u
 
 
-❓ ŞÜPHE | bilinmeyen | 5 bolum | - | dizi/ş/şüphe.m3u
+❓ ŞÜPHE | bilinmeyen | 6 bolum | - | dizi/ş/şüphe.m3u
 
 
-❓ ELVEDA DERKEN | bilinmeyen | 46 bolum | - | dizi/e/elveda derken.m3u
+❓ ELVEDA DERKEN | bilinmeyen | 50 bolum | - | dizi/e/elveda derken.m3u
 
 
-❓ BIÇAK SIRTI | bilinmeyen | 24 bolum | - | dizi/b/bıçak sırtı.m3u
+❓ BIÇAK SIRTI | bilinmeyen | 30 bolum | - | dizi/b/bıçak sırtı.m3u
 
 
-❓ HIRSIZ | bilinmeyen | 43 bolum | - | dizi/h/hırsız.m3u
+❓ HIRSIZ | bilinmeyen | 50 bolum | - | dizi/h/hırsız.m3u
 
 
-❓ TADIMIZ KAÇMASIN | bilinmeyen | 10 bolum | - | dizi/t/tadımız kaçmasın.m3u
+❓ TADIMIZ KAÇMASIN | bilinmeyen | 11 bolum | - | dizi/t/tadımız kaçmasın.m3u
 
 
 ❓ SABAHIN SULTANI SEDA SAYAN | bilinmeyen | 632 bolum | - | dizi/s/sabahın sultanı seda sayan.m3u

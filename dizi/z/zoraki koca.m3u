@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54771a8cae784918cc3bd689.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 ZORAKİ KOCA (2007)",S01E01
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/43204_2c0c/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54771ab1ae784918cc3bd68d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 ZORAKİ KOCA (2007)",S01E02
+https://kanaldvod.duhnet.tv/S7/HLS_VOD/43205_49ce/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54771ad5ae784918cc3bd691.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 ZORAKİ KOCA (2007)",S01E03
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/43207_587b/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54771baaae784918cc3bd698.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 ZORAKİ KOCA (2007)",S01E04
@@ -9,8 +11,12 @@ https://kanaldvod.duhnet.tv/S7/HLS_VOD/43208_253a/index.m3u8
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/43209_9133/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54771beaae784918cc3bd69e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 ZORAKİ KOCA (2007)",S01E06
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/43211_0858/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54771c10ae784918cc3bd6a3.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 ZORAKİ KOCA (2007)",S01E07
+https://kanaldvod.duhnet.tv/S7/HLS_VOD/43227_bbc6/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54771c3bae784918cc3bd6a7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 ZORAKİ KOCA (2007)",S01E08
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/43400_b5e6/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54771c70ae784918cc3bd6ab.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 ZORAKİ KOCA (2007)",S01E09
+https://kanaldvod.duhnet.tv/S7/HLS_VOD/43381_8e02/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54771c96ae784918cc3bd6ae.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 ZORAKİ KOCA (2007)",S01E10
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/43399_d2c1/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54771cb5ae784918cc3bd6b1.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 ZORAKİ KOCA (2007)",S01E11

@@ -1,14 +1,24 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/showtv/iu/300x300/fi.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E02
 https://vmcdn.ciner.com.tr/ht/2018/03/22/BDDA91F3EBD3D94FF8BF1BC2D7857A7E.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/showtv/iu/300x300/fi.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E04
+https://vmcdn.ciner.com.tr/ht/2018/03/29/A0AE8108163165471DA0EAA1E7D90A22.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/showtv/iu/300x300/fi.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E05
+https://vmcdn.ciner.com.tr/ht/2018/04/05/25BE99096A1916B3EEBEA9916945ADF9.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/showtv/iu/300x300/fi.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E06
 https://vmcdn.ciner.com.tr/ht/2018/04/13/20DE12D42D40D86AA32C4EBCB718FC3E.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/showtv/iu/300x300/fi.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E07
 https://vmcdn.ciner.com.tr/ht/2018/07/11/E11F2C064F40F21EA2A2C6D4A506BDB1.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/showtv/iu/300x300/fi.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E08
 https://vmcdn.ciner.com.tr/ht/2018/07/17/5FC1077D067F5577800CFDC1040C03BD.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/showtv/iu/300x300/fi.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E09
+https://vmcdn.ciner.com.tr/ht/2018/07/23/706F2CEF5F1B364376970B112011C7B5.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/showtv/iu/300x300/fi.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E10
+https://vmcdn.ciner.com.tr/ht/2018/07/31/CE2B3C13BB901CB91EC9341126150977.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2019/10/24/775BCBF60ED61AFD44BC20F92221DB7F_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E11
 https://vmcdn.ciner.com.tr/ht/2019/10/24/775BCBF60ED61AFD44BC20F92221DB7F.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2019/08/08/B249018369A6213CE04473E96F28EB3D_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E12
+https://vmcdn.ciner.com.tr/ht/2019/08/08/B249018369A6213CE04473E96F28EB3D.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2019/08/22/38044E7431D6AF8559AEF1E73EFA06E4_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E13
 https://vmcdn.ciner.com.tr/ht/2019/08/22/38044E7431D6AF8559AEF1E73EFA06E4.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2019/08/29/9F4045D5D484BA6230E441FA8CE8B77C_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E14
@@ -17,5 +27,13 @@ https://vmcdn.ciner.com.tr/ht/2019/08/29/9F4045D5D484BA6230E441FA8CE8B77C.m3u8
 https://vmcdn.ciner.com.tr/ht/2019/09/06/8DBDC3D4626308AF6897E17FDADE6900.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2019/09/13/B6B924260BDC38E33095185A1FB54B80_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E16
 https://vmcdn.ciner.com.tr/ht/2019/09/13/B6B924260BDC38E33095185A1FB54B80.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2019/09/19/92706790DDDB2AA99B6A135EF5D4D83E_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E17
+https://vmcdn.ciner.com.tr/ht/2019/09/19/92706790DDDB2AA99B6A135EF5D4D83E.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2019/09/26/190190E9CFF1016BA20F15AEA6F62F77_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E18
 https://vmcdn.ciner.com.tr/ht/2019/09/26/190190E9CFF1016BA20F15AEA6F62F77.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2019/10/03/4484C62DD65B88F919261816294A83BA_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E19
+https://vmcdn.ciner.com.tr/ht/2019/10/03/4484C62DD65B88F919261816294A83BA.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2019/10/10/3613AC0F406152AB1108A7867B519278_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E20
+https://vmcdn.ciner.com.tr/ht/2019/10/10/3613AC0F406152AB1108A7867B519278.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2019/10/17/627946BC890C301A9E13F9AF5E92D64C_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 Fİ",S01E21
+https://vmcdn.ciner.com.tr/ht/2019/10/17/627946BC890C301A9E13F9AF5E92D64C.m3u8

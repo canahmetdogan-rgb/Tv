@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef4bcf45af1064b7150b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇALIKUŞU (2013)",S01E01
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/14979_246a/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef4bcf45af1064b7150e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇALIKUŞU (2013)",S01E02
+https://kanaldvod.duhnet.tv/S3/HLS_VOD/15246_8f70/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef4bcf45af1064b71511.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇALIKUŞU (2013)",S01E03
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/15769_669f/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef4bcf45af1064b71514.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇALIKUŞU (2013)",S01E04
@@ -23,6 +25,8 @@ https://kanaldvod.duhnet.tv/S3/HLS_VOD/21971_9f22/index.m3u8
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/25084_a340/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef4dcf45af1064b7152f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇALIKUŞU (2013)",S01E13
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/26032_e087/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef4ecf45af1064b71532.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇALIKUŞU (2013)",S01E14
+https://kanaldvod.duhnet.tv/S3/HLS_VOD/28567_313e/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef4ecf45af1064b71535.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇALIKUŞU (2013)",S01E15
 https://kanaldvod.duhnet.tv/S5/HLS_VOD/29836_a611/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef4ecf45af1064b71538.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇALIKUŞU (2013)",S01E16
