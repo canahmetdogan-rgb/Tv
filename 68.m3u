@@ -342,6 +342,7 @@ http://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2307/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TR:Show TV HD" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/04fb743d-4a72-4907-8c54-f53b72c3600a.png" group-title="🟨◆ ULUSALᴴᴰ⭕",SHOW TV ⭕
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
 #EXTINF:0 group-title="🟨◆ ULUSALᴴᴰ⭕" tvg-id="9801" tvg-logo="http://epg.one/img2/9801.png" tvg-rec="3",NOW FHD ⭕
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2309/index.m3u8
 #EXTINF:0 group-title="🟨◆ ULUSALᴴᴰ⭕" tvg-id="9801" tvg-logo="http://epg.one/img2/9801.png" tvg-rec="0",NOW HD ⭕
@@ -13096,6 +13097,18 @@ https://ha.vixolity.com/vs/tt29714073/
 https://ha.vixolity.com/vs/tt1684562/
 #EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BMGI0ZGU0M2YtZWRlYS00ODc5LTg2MjMtYjJkNWIwMzBjNWY4XkEyXkFqcGc@._V1_QL75_UX190_CR0,0,190,281_.jpg" group-title="🔲◆ FILM | YeniEklenenler ⭕" tvg-type="movie",A Sad and Beautiful World ⭕
 https://ha.vixolity.com/vs/tt32622406/
+#EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg" group-title="🔲◆ FILM | YeniEklenenler ⭕" tvg-type="movie",Wildwood Vahşi Orman ⭕
+https://ha.vixolity.com/vs/tt2056785/
+#EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BNzRiY2RkN2MtMDJjMy00M2Q0LWFmOWEtNTM3M2U4NjhlOTI3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔲◆ FILM | YeniEklenenler ⭕" tvg-type="movie",Bir Kedinin Hayatı A Cat's Life ⭕
+https://ha.vixolity.com/vs/tt15097144/
+#EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BOWMyMWFhNjYtZDI4MC00ZThiLWJmYjctMTM3OGNlZGI0ZDJiXkEyXkFqcGc@._V1_.jpg" group-title="🔲◆ FILM | YeniEklenenler ⭕" tvg-type="movie",Secret Soldier ⭕
+https://ha.vixolity.com/vs/tt37563690/
+#EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BYjdlZTgzZDUtMmVjYy00M2EyLWFlNGMtNjVhYjM2ODNmZjEzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔲◆ FILM | YeniEklenenler ⭕" tvg-type="movie",Sosyal Hesaplaşma ⭕
+https://ha.vixolity.com/vs/tt37510326/
+#EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BNzhjNTkxNGEtNDRkMC00MjIzLThjZGYtMzBjNDc0OTIzNWViXkEyXkFqcGc@._V1_QL75_UY281_CR18,0,190,281_.jpg" group-title="🔲◆ FILM | YeniEklenenler ⭕" tvg-type="movie",Felicidades ⭕
+https://ha.vixolity.com/vs/tt39379537/
+#EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BMDgzOWExNGMtOWVhNy00ZGVlLTg1MDQtODA4NWFjOTM5MzE1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔲◆ FILM | YeniEklenenler ⭕" tvg-type="movie",Cliff Booth un Başına Gelen DiğerTalihsizlikler ⭕
+https://ha.vixolity.com/vs/tt36408401/
 #EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BZTM2MGFiMGYtMmFhZC00YWU3LThlOTAtZTAyOGNiMzUxODc4XkEyXkFqcGc@._V1_.jpg" group-title="🔲◆ FILM | 2026 ⭕" tvg-type="movie",The Birthday Gift ⭕
 https://ha.vixolity.com/vs/tt38999812/
 #EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BZjEyMTdjZDAtNzQ1MC00ZmQ1LTlhNjgtYjMwNjYzNWIwMThhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔲◆ FILM | 2026 ⭕" tvg-type="movie",Un Po' Meglio ⭕
