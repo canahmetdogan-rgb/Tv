@@ -3,7 +3,7 @@ name: YouTube HEPSI BIR ARADA
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0,15,30,45 * * * *'
+    - cron: '15 * * * *'
   push:
     paths:
       - 'streams_egitim.txt'
@@ -52,101 +52,146 @@ jobs:
           pip install -U --pre "yt-dlp[default]" bgutil-ytdlp-pot-provider requests pyyaml
           yt-dlp --version
           deno --version
-          python --version
+
+          cat > /tmp/koru.py <<'PY'
+          # Eski 68.m3u'daki gruplari korur, sadece yeni gelen grubu degistirir
+          import re, os, sys
+
+          def oku(dosya):
+              baslik, kayitlar, blok = '#EXTM3U', [], []
+              if not os.path.exists(dosya):
+                  return baslik, kayitlar
+              for satir in open(dosya, encoding='utf-8', errors='ignore'):
+                  satir = satir.strip()
+                  if not satir:
+                      continue
+                  if satir.startswith('#EXTM3U'):
+                      baslik = satir
+                  elif satir.startswith('#'):
+                      blok.append(satir)
+                  else:
+                      if blok:
+                          kayitlar.append((blok, satir))
+                      blok = []
+              return baslik, kayitlar
+
+          def grup(blok):
+              for b in blok:
+                  m = re.search(r'group-title="([^"]*)"', b)
+                  if m:
+                      return m.group(1)
+              return ''
+
+          eski_baslik, eski = oku('/tmp/eski68.m3u')
+          yeni_baslik, yeni = oku('68.m3u')
+
+          if not yeni:
+              print('Yeni kayit yok, eski 68.m3u geri kondu')
+              if os.path.exists('/tmp/eski68.m3u'):
+                  os.replace('/tmp/eski68.m3u', '68.m3u')
+              sys.exit(0)
+
+          yeni_gruplar = {grup(b) for b, u in yeni}
+          print('Guncellenen grup:', ', '.join(sorted(yeni_gruplar)))
+
+          cikti = [eski_baslik if eski else yeni_baslik]
+          kondu = set()
+          for blok, url in eski:
+              g = grup(blok)
+              if g in yeni_gruplar:
+                  if g not in kondu:          # yeni grup, eskisinin yerine
+                      for b2, u2 in yeni:
+                          if grup(b2) == g:
+                              cikti += b2 + [u2]
+                      kondu.add(g)
+                  continue                    # eski kayit atilir
+              cikti += blok + [url]           # diger gruplara dokunma
+
+          for blok, url in yeni:              # eskide olmayan yeni grup sona
+              if grup(blok) not in kondu:
+                  cikti += blok + [url]
+
+          open('68.m3u', 'w', encoding='utf-8', newline='\n').write('\n'.join(cikti) + '\n')
+          print('68.m3u toplam:', sum(1 for s in cikti if s.startswith('#EXTINF')))
+          PY
+
+          cat > /tmp/kaydet.sh <<'EOS'
+          #!/bin/bash
+          MESAJ="$1"; shift
+          git add -A -- "$@" 2>/dev/null || true
+          git reset -- cookies.txt 2>/dev/null || true
+          if git diff --cached --quiet; then echo "$MESAJ: Degisiklik yok"; exit 0; fi
+          git commit -m "$MESAJ - $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          EOS
+          chmod +x /tmp/kaydet.sh
 
       - name: cookies.txt yaz
         env:
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
         run: |
-          if [ -z "$YT_COOKIES" ]; then
-            echo "HATA: YT_COOKIES Secret bos!"
-            exit 1
-          fi
+          if [ -z "$YT_COOKIES" ]; then echo "HATA: YT_COOKIES bos"; exit 1; fi
           printf '%s' "$YT_COOKIES" > cookies.txt
           echo "cookies.txt: $(wc -c < cookies.txt) byte"
-          grep -q "LOGIN_INFO" cookies.txt && echo "LOGIN_INFO var" || echo "UYARI: LOGIN_INFO YOK!"
 
-      # ---------- 1) EGITIM ----------
+      # 1) EGITIM
       - name: 1- egitim.py
-        id: egitim
         continue-on-error: true
-        run: python egitim.py
-
+        run: |
+          cp -f 68.m3u /tmp/eski68.m3u 2>/dev/null || true
+          python egitim.py || true
+          python /tmp/koru.py
       - name: 1- egitim kaydet
         if: always()
-        run: |
-          git add -A -- egitim.m3u egitim_epg.xml 68.m3u 2>/dev/null || true
-          if git diff --cached --quiet; then echo "egitim: Degisiklik yok"; exit 0; fi
-          git commit -m "egitim guncellendi - $(date -u +'%Y-%m-%d %H:%M UTC')"
-          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
+        run: /tmp/kaydet.sh "egitim guncellendi" egitim.m3u egitim_epg.xml 68.m3u
 
-      # ---------- 2) OYUN HAVALARI ----------
+      # 2) OYUN HAVALARI
       - name: 2- kanal.py
-        id: kanal
         continue-on-error: true
-        run: python kanal.py
-
+        run: |
+          cp -f 68.m3u /tmp/eski68.m3u 2>/dev/null || true
+          python kanal.py || true
+          python /tmp/koru.py
       - name: 2- kanal kaydet
         if: always()
-        run: |
-          git add -A -- oyun_canli.m3u oyun_canli_epg.xml 68.m3u 2>/dev/null || true
-          if git diff --cached --quiet; then echo "kanal: Degisiklik yok"; exit 0; fi
-          git commit -m "Oyun havalari guncelle - $(date -u +'%Y-%m-%d %H:%M UTC')"
-          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
+        run: /tmp/kaydet.sh "Oyun havalari guncelle" oyun_canli.m3u oyun_canli_epg.xml 68.m3u
 
-      # ---------- 3) PLAYLIST ----------
+      # 3) PLAYLIST
       - name: 3- playlist.py
-        id: playlist
         continue-on-error: true
-        run: python playlist.py
-
+        run: |
+          cp -f 68.m3u /tmp/eski68.m3u 2>/dev/null || true
+          python playlist.py || true
+          python /tmp/koru.py
       - name: 3- playlist kaydet
         if: always()
-        run: |
-          git add -A -- '*.m3u' '*.xml' 2>/dev/null || true
-          git reset -- cookies.txt 2>/dev/null || true
-          if git diff --cached --quiet; then echo "playlist: Degisiklik yok"; exit 0; fi
-          git status --short
-          git commit -m "Playlist guncellendi - $(date -u +'%Y-%m-%d %H:%M UTC')"
-          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
+        run: /tmp/kaydet.sh "Playlist guncellendi" '*.m3u' '*.xml'
 
-      # ---------- 4) TUBEFILM ----------
+      # 4) TUBEFILM
       - name: 4- tubefilm.py
-        id: tubefilm
         continue-on-error: true
-        run: python tubefilm.py
-
+        run: |
+          cp -f 68.m3u /tmp/eski68.m3u 2>/dev/null || true
+          python tubefilm.py || true
+          python /tmp/koru.py
       - name: 4- tubefilm kaydet
         if: always()
-        run: |
-          git add -A -- tubefilm.m3u tubefilm_epg.xml 68.m3u 2>/dev/null || true
-          if git diff --cached --quiet; then echo "tubefilm: Degisiklik yok"; exit 0; fi
-          git commit -m "tubefilm guncellendi - $(date -u +'%Y-%m-%d %H:%M UTC')"
-          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
+        run: /tmp/kaydet.sh "tubefilm guncellendi" tubefilm.m3u tubefilm_epg.xml 68.m3u
 
-      # ---------- 5) YOUTUBE LIVE / DIZI CANLI ----------
+      # 5) DIZI CANLI
       - name: 5- generate.py
-        id: generate
         continue-on-error: true
-        run: python generate.py
-
+        run: |
+          cp -f 68.m3u /tmp/eski68.m3u 2>/dev/null || true
+          python generate.py || true
+          python /tmp/koru.py
+          grep -o 'group-title="[^"]*"' 68.m3u | sort | uniq -c | sort -rn
       - name: 5- generate kaydet
         if: always()
-        run: |
-          ls -la *.m3u *.xml || true
-          git add -A -- 68.m3u dizi_canli.m3u dizi_canli_epg.xml 2>/dev/null || true
-          if git diff --cached --quiet; then echo "generate: Degisiklik yok"; exit 0; fi
-          git commit -m "Dizi Canli guncelle - $(date -u +'%Y-%m-%d %H:%M UTC')"
-          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
-
-      - name: Sonuc
-        if: always()
-        run: |
-          echo "egitim:   ${{ steps.egitim.outcome }}"
-          echo "kanal:    ${{ steps.kanal.outcome }}"
-          echo "playlist: ${{ steps.playlist.outcome }}"
-          echo "tubefilm: ${{ steps.tubefilm.outcome }}"
-          echo "generate: ${{ steps.generate.outcome }}"
+        run: /tmp/kaydet.sh "Dizi Canli guncelle" dizi_canli.m3u dizi_canli_epg.xml 68.m3u
 
       - name: Temizlik
         if: always()
