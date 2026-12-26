@@ -1,0 +1,153 @@
+name: HEPSI BIR ARADA
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0,15,30,45 * * * *'
+  push:
+    paths:
+      - 'streams_egitim.txt'
+      - 'egitim.py'
+      - 'kanallar.txt'
+      - 'kanal.py'
+      - 'playlist.yml'
+      - 'playlist.py'
+      - 'streams_film.txt'
+      - 'tubefilm.py'
+      - 'streams.txt'
+      - 'generate.py'
+      - '.github/workflows/hepsi.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hepsi-68-m3u
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
+      - name: Kurulum
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main || true
+          pip install -U --pre "yt-dlp[default]" bgutil-ytdlp-pot-provider requests pyyaml
+          yt-dlp --version
+          deno --version
+          python --version
+
+      - name: cookies.txt yaz
+        env:
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+        run: |
+          if [ -z "$YT_COOKIES" ]; then
+            echo "HATA: YT_COOKIES Secret bos!"
+            exit 1
+          fi
+          printf '%s' "$YT_COOKIES" > cookies.txt
+          echo "cookies.txt: $(wc -c < cookies.txt) byte"
+          grep -q "LOGIN_INFO" cookies.txt && echo "LOGIN_INFO var" || echo "UYARI: LOGIN_INFO YOK!"
+
+      # ---------- 1) EGITIM ----------
+      - name: 1- egitim.py
+        id: egitim
+        continue-on-error: true
+        run: python egitim.py
+
+      - name: 1- egitim kaydet
+        if: always()
+        run: |
+          git add -A -- egitim.m3u egitim_epg.xml 68.m3u 2>/dev/null || true
+          if git diff --cached --quiet; then echo "egitim: Degisiklik yok"; exit 0; fi
+          git commit -m "egitim guncellendi - $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
+
+      # ---------- 2) OYUN HAVALARI ----------
+      - name: 2- kanal.py
+        id: kanal
+        continue-on-error: true
+        run: python kanal.py
+
+      - name: 2- kanal kaydet
+        if: always()
+        run: |
+          git add -A -- oyun_canli.m3u oyun_canli_epg.xml 68.m3u 2>/dev/null || true
+          if git diff --cached --quiet; then echo "kanal: Degisiklik yok"; exit 0; fi
+          git commit -m "Oyun havalari guncelle - $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
+
+      # ---------- 3) PLAYLIST ----------
+      - name: 3- playlist.py
+        id: playlist
+        continue-on-error: true
+        run: python playlist.py
+
+      - name: 3- playlist kaydet
+        if: always()
+        run: |
+          git add -A -- '*.m3u' '*.xml' 2>/dev/null || true
+          git reset -- cookies.txt 2>/dev/null || true
+          if git diff --cached --quiet; then echo "playlist: Degisiklik yok"; exit 0; fi
+          git status --short
+          git commit -m "Playlist guncellendi - $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
+
+      # ---------- 4) TUBEFILM ----------
+      - name: 4- tubefilm.py
+        id: tubefilm
+        continue-on-error: true
+        run: python tubefilm.py
+
+      - name: 4- tubefilm kaydet
+        if: always()
+        run: |
+          git add -A -- tubefilm.m3u tubefilm_epg.xml 68.m3u 2>/dev/null || true
+          if git diff --cached --quiet; then echo "tubefilm: Degisiklik yok"; exit 0; fi
+          git commit -m "tubefilm guncellendi - $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
+
+      # ---------- 5) YOUTUBE LIVE / DIZI CANLI ----------
+      - name: 5- generate.py
+        id: generate
+        continue-on-error: true
+        run: python generate.py
+
+      - name: 5- generate kaydet
+        if: always()
+        run: |
+          ls -la *.m3u *.xml || true
+          git add -A -- 68.m3u dizi_canli.m3u dizi_canli_epg.xml 2>/dev/null || true
+          if git diff --cached --quiet; then echo "generate: Degisiklik yok"; exit 0; fi
+          git commit -m "Dizi Canli guncelle - $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
+
+      - name: Sonuc
+        if: always()
+        run: |
+          echo "egitim:   ${{ steps.egitim.outcome }}"
+          echo "kanal:    ${{ steps.kanal.outcome }}"
+          echo "playlist: ${{ steps.playlist.outcome }}"
+          echo "tubefilm: ${{ steps.tubefilm.outcome }}"
+          echo "generate: ${{ steps.generate.outcome }}"
+
+      - name: Temizlik
+        if: always()
+        run: rm -f cookies.txt
