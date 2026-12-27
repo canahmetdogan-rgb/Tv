@@ -111,8 +111,6 @@ https://kanaldvod.duhnet.tv/hls/F/DK/us_54blm/us_54blm.smil/playlist.m3u8
 https://kanaldvod.duhnet.tv/hls/6/J_/us_55bolum/us_55bolum.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="uzak-sehir.kanald" tvg-name="UZAK SEHIR 56. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a904307b91dc8a83ebb63fc.jpg" group-title="🔳◆ DİZİ | UZAK SEHIR ⭕",UZAK SEHIR - 56. Bolum
 https://kanaldvod.duhnet.tv/hls/y/Gn/us_56bolum/us_56bolum.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="uzak-sehir.kanald" tvg-name="UZAK SEHIR 57. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a904307b91dc8a83ebb63fc.jpg" group-title="🔳◆ DİZİ | UZAK SEHIR ⭕",UZAK SEHIR - 57. Bolum
-https://kanaldvod.duhnet.tv/hls/n/it/us_57_bolum/us_57_bolum.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="uzak-sehir.kanald" tvg-name="UZAK SEHIR 58. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a904307b91dc8a83ebb63fc.jpg" group-title="🔳◆ DİZİ | UZAK SEHIR ⭕",UZAK SEHIR - 58. Bolum
 https://kanaldvod.duhnet.tv/hls/o/2m/us_58_bolum/us_58_bolum.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="uzak-sehir.kanald" tvg-name="UZAK SEHIR 59. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a904307b91dc8a83ebb63fc.jpg" group-title="🔳◆ DİZİ | UZAK SEHIR ⭕",UZAK SEHIR - 59. Bolum
@@ -347,3 +345,5 @@ https://kanaldvod.duhnet.tv/hls/K/m5/doy_bolum28/doy_bolum28.smil/playlist.m3u8
 https://kanaldvod.duhnet.tv/hls/n/gI/d17_bolum_29_rev/d17_bolum_29_rev.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="daha-17.kanald" tvg-name="DAHA 17 30. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a0b708b6857e013a393b8de.jpg" group-title="🔳◆ DİZİ | DAHA 17 ⭕",DAHA 17 - 30. Bolum
 https://kanaldvod.duhnet.tv/hls/D/Du/doy_30blm_altbantli/doy_30blm_altbantli.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="daha-17.kanald" tvg-name="DAHA 17 31. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a0b708b6857e013a393b8de.jpg" group-title="🔳◆ DİZİ | DAHA 17 ⭕",DAHA 17 - 31. Bolum
+https://kanaldvod.duhnet.tv/hls/L/QB/doy31_blmoyun/doy31_blmoyun.smil/playlist.m3u8
