@@ -239,7 +239,7 @@ ATLANDI (adsiz) grup='AILE' isim='14. Bölüm'
 'İŞLER GÜÇLER' (40 bolum) <- ['İşler Güçler']
 'KÜÇÜK HESAPLAR' (5 bolum) <- ['Küçük Hesaplar']
 'ACAYİP HİKAYELER' (11 bolum) <- ['Acayip Hikayeler']
-'BENİ AFFET' (998 bolum) <- ['Beni Affet']
+'BENİ AFFET' (998 bolum) <- ['Beni Affet', 'STARTV Dizileri']
 'BİR ÇOCUK SEVDİM' (23 bolum) <- ['Bir Çocuk Sevdim']
 'KALBİM 4 MEVSİM' (16 bolum) <- ['Kalbim 4 Mevsim']
 'KOYU KIRMIZI' (13 bolum) <- ['Koyu Kırmızı']
