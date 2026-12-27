@@ -5,10 +5,10 @@ https://xbyte.lxi.be/vavo.php?ID=1363827223
 https://xbyte.lxi.be/vavo.php?ID=3692337241
 #EXTINF:-1 tvg-id="BEIN 1 SD (480P) (1)" tvg-name="BEIN 1 SD (480P) (1)" group-title="🟩◆ beIN SPORTS 🖥",BEIN 1 SD (480P) (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=2919229346
-#EXTINF:-1 tvg-id="BEIN BOX OFFICE 1 (6)" tvg-name="BEIN BOX OFFICE 1 (6)" group-title="🟩◆ beIN SPORTS 🖥",BEIN BOX OFFICE 1 (6) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=2930746102
 #EXTINF:-1 tvg-id="BEIN BOX OFFICE 1 (7)" tvg-name="BEIN BOX OFFICE 1 (7)" group-title="🟩◆ beIN SPORTS 🖥",BEIN BOX OFFICE 1 (7) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=1320363850
+#EXTINF:-1 tvg-id="BEIN BOX OFFICE 2 (7)" tvg-name="BEIN BOX OFFICE 2 (7)" group-title="🟩◆ beIN SPORTS 🖥",BEIN BOX OFFICE 2 (7) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=152264090
 #EXTINF:-1 tvg-id="BEIN BOX OFFICE 3 (6)" tvg-name="BEIN BOX OFFICE 3 (6)" group-title="🟩◆ beIN SPORTS 🖥",BEIN BOX OFFICE 3 (6) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=3564106134
 #EXTINF:-1 tvg-id="BEIN BOX OFFICE 3 (7)" tvg-name="BEIN BOX OFFICE 3 (7)" group-title="🟩◆ beIN SPORTS 🖥",BEIN BOX OFFICE 3 (7) ⭕▶
@@ -32,7 +32,7 @@ https://xbyte.lxi.be/vavo.php?ID=950394656
 #EXTINF:-1 tvg-id="BEIN HABER" tvg-name="BEIN HABER" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ beIN SPORTS 🖥",BEIN HABER ⭕▶
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-https://bc4livecdn1001.shop/beinsportshaber/index.m3u8?md5=TM3VQMAUjSk0R62vfTQUXg&expires=1798326523
+https://bc4livecdn1001.shop/beinsportshaber/index.m3u8?md5=BnxfwWqAsVpYlyNSQTTrEg&expires=1798360827
 #EXTINF:-1 tvg-id="BEIN IZ" tvg-name="BEIN IZ" group-title="🟩◆ beIN SPORTS 🖥",BEIN IZ ⭕▶
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197425&extension=ts&play_token=ZLI7ilYODf
 #EXTINF:-1 tvg-id="BEIN IZ (6)" tvg-name="BEIN IZ (6)" group-title="🟩◆ beIN SPORTS 🖥",BEIN IZ (6) ⭕▶
@@ -51,8 +51,8 @@ http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
 #EXTINF:-1 tvg-id="BEIN MOVIES ACTION (6)" tvg-name="BEIN MOVIES ACTION (6)" group-title="🟩◆ beIN SPORTS 🖥",BEIN MOVIES ACTION (6) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=1873478131
-#EXTINF:-1 tvg-id="BEIN MOVIES ACTION 2 (6)" tvg-name="BEIN MOVIES ACTION 2 (6)" group-title="🟩◆ beIN SPORTS 🖥",BEIN MOVIES ACTION 2 (6) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=2617318386
+#EXTINF:-1 tvg-id="BEIN MOVIES ACTION (7)" tvg-name="BEIN MOVIES ACTION (7)" group-title="🟩◆ beIN SPORTS 🖥",BEIN MOVIES ACTION (7) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=3041245607
 #EXTINF:-1 tvg-id="BEIN MOVIES ACTION 2 (7)" tvg-name="BEIN MOVIES ACTION 2 (7)" group-title="🟩◆ beIN SPORTS 🖥",BEIN MOVIES ACTION 2 (7) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=650851542
 #EXTINF:-1 tvg-id="BEIN MOVIES FAMILY (7)" tvg-name="BEIN MOVIES FAMILY (7)" group-title="🟩◆ beIN SPORTS 🖥",BEIN MOVIES FAMILY (7) ⭕▶
@@ -65,8 +65,6 @@ https://xbyte.lxi.be/vavo.php?ID=2197747964
 https://xbyte.lxi.be/vavo.php?ID=2244069093
 #EXTINF:-1 tvg-id="BEIN MOVIES STARS" tvg-name="BEIN MOVIES STARS" group-title="🟩◆ beIN SPORTS 🖥",BEIN MOVIES STARS ⭕▶
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1471680&extension=ts&play_token=mZ2ehyWIXk
-#EXTINF:-1 tvg-id="BEIN MOVIES STARS (6)" tvg-name="BEIN MOVIES STARS (6)" group-title="🟩◆ beIN SPORTS 🖥",BEIN MOVIES STARS (6) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=2500913164
 #EXTINF:-1 tvg-id="BEIN MOVIES STARS (7)" tvg-name="BEIN MOVIES STARS (7)" group-title="🟩◆ beIN SPORTS 🖥",BEIN MOVIES STARS (7) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=1963748784
 #EXTINF:-1 tvg-id="BEIN MOVIES TURK (6)" tvg-name="BEIN MOVIES TURK (6)" group-title="🟩◆ beIN SPORTS 🖥",BEIN MOVIES TURK (6) ⭕▶
@@ -81,16 +79,16 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197148&exte
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197150&extension=ts&play_token=Qyg7xZtKPS
 #EXTINF:-1 tvg-id="BEIN SERIES 1 (6)" tvg-name="BEIN SERIES 1 (6)" group-title="🟩◆ beIN SPORTS 🖥",BEIN SERIES 1 (6) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=2190922298
-#EXTINF:-1 tvg-id="BEIN SERIES 2 (6)" tvg-name="BEIN SERIES 2 (6)" group-title="🟩◆ beIN SPORTS 🖥",BEIN SERIES 2 (6) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=3308693738
+#EXTINF:-1 tvg-id="BEIN SERIES 3 (6)" tvg-name="BEIN SERIES 3 (6)" group-title="🟩◆ beIN SPORTS 🖥",BEIN SERIES 3 (6) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=4166418778
 #EXTINF:-1 tvg-id="BEIN SERIES 4 (6)" tvg-name="BEIN SERIES 4 (6)" group-title="🟩◆ beIN SPORTS 🖥",BEIN SERIES 4 (6) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=1249271114
 #EXTINF:-1 tvg-id="BEIN SERİES 1 (720P)" tvg-name="BEIN SERİES 1 (720P)" tvg-logo="https://i.imgur.com/nCkbPOD.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SERİES 1 (720P) ⭕▶
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
 #EXTINF:-1 tvg-id="BEIN SERİES 2 (720P)" tvg-name="BEIN SERİES 2 (720P)" tvg-logo="https://i.imgur.com/c0B8bmf.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SERİES 2 (720P) ⭕▶
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
-#EXTINF:-1 tvg-id="BEIN SERIES COMEDY (7)" tvg-name="BEIN SERIES COMEDY (7)" group-title="🟩◆ beIN SPORTS 🖥",BEIN SERIES COMEDY (7) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=1668144911
+#EXTINF:-1 tvg-id="BEIN SERIES DRAMA (6)" tvg-name="BEIN SERIES DRAMA (6)" group-title="🟩◆ beIN SPORTS 🖥",BEIN SERIES DRAMA (6) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=3413672103
 #EXTINF:-1 tvg-id="BEIN SERIES DRAMA (7)" tvg-name="BEIN SERIES DRAMA (7)" group-title="🟩◆ beIN SPORTS 🖥",BEIN SERIES DRAMA (7) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=727975195
 #EXTINF:-1 tvg-id="BEIN SERIES SCI-FI (7)" tvg-name="BEIN SERIES SCI-FI (7)" group-title="🟩◆ beIN SPORTS 🖥",BEIN SERIES SCI-FI (7) ⭕▶
@@ -118,47 +116,83 @@ https://andro.evrenesoglu153.click/checklist/androstreamlivebsm1.m3u8
 #EXTINF:-1 tvg-id="beIN SPORTS 1" tvg-name="beIN SPORTS 1" tvg-logo="https://r.resimlink.com/5Y8y9AQ1iJ.jpg" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 1 ⭕▶
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)
 http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS 1" tvg-name="beIN SPORTS 1" tvg-logo="https://teletv15.top/img/beinsports1.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 1 ⭕▶
+#EXTVLCOPT:http-referrer=https://teletv15.top/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mayk.ardaspor52.top//beyins1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS 1" tvg-name="beIN SPORTS 1" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports1.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 1 ⭕▶
+https://b.xaomi.workers.dev/beinsports1
 #EXTINF:-1 tvg-id="beIN SPORTS 1" tvg-name="beIN SPORTS 1" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/5rhmw31628798883.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 1 ⭕▶
 https://ramadatv2.com/701/mono.m3u8
 #EXTINF:-1 tvg-id="beIN SPORTS 1" tvg-name="beIN SPORTS 1" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 1 ⭕▶
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-https://bc4livecdn1001.shop/601/index.m3u8?md5=cugL1ZCuauGYZC-Lfj3ciQ&expires=1798326523
+https://bc4livecdn1001.shop/601/index.m3u8?md5=uzHpiNa3Fr2Y_goBaq3f9Q&expires=1798360827
+#EXTINF:-1 tvg-id="beIN SPORTS 1" tvg-name="beIN SPORTS 1" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" group-title="🟩◆ beIN SPORTS 🖥",BEİN SPORTS 1 ⭕▶
+https://mayk.ardaspor52.top/beyins1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="beIN SPORTS 2" tvg-name="beIN SPORTS 2" tvg-logo="https://r.resimlink.com/utFGSwE0dc4.jpg" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 2 ⭕▶
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs2.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS 2" tvg-name="beIN SPORTS 2" tvg-logo="https://teletv15.top/img/beinsports2.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 2 ⭕▶
+#EXTVLCOPT:http-referrer=https://teletv15.top/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mayk.ardaspor52.top//b2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS 2" tvg-name="beIN SPORTS 2" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports2.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 2 ⭕▶
+https://b.xaomi.workers.dev/beinsports2
 #EXTINF:-1 tvg-id="beIN SPORTS 2" tvg-name="beIN SPORTS 2" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/7uv6x71628799003.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 2 ⭕▶
 https://ramadatv2.com/702/mono.m3u8
 #EXTINF:-1 tvg-id="beIN SPORTS 2" tvg-name="beIN SPORTS 2" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 2 ⭕▶
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-https://bc4livecdn1001.shop/602/index.m3u8?md5=NHSeMu1V9YccTLsTN4ae4w&expires=1798326523
+https://bc4livecdn1001.shop/602/index.m3u8?md5=ltVeGKjfCJ4wPebxqEsLcg&expires=1798360827
+#EXTINF:-1 tvg-id="beIN SPORTS 2" tvg-name="beIN SPORTS 2" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" group-title="🟩◆ beIN SPORTS 🖥",BEİN SPORTS 2 ⭕▶
+https://mayk.ardaspor52.top/b2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS 3" tvg-name="beIN SPORTS 3" tvg-logo="https://teletv15.top/img/beinsports3.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 3 ⭕▶
+#EXTVLCOPT:http-referrer=https://teletv15.top/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mayk.ardaspor52.top//b3/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS 3" tvg-name="beIN SPORTS 3" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports3.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 3 ⭕▶
+https://b.xaomi.workers.dev/beinsports3
 #EXTINF:-1 tvg-id="beIN SPORTS 3" tvg-name="beIN SPORTS 3" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 3 ⭕▶
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-https://bc4livecdn1001.shop/603/index.m3u8?md5=YrBu6XHWTz01E4qbT7Pnqw&expires=1798326523
+https://bc4livecdn1001.shop/603/index.m3u8?md5=MlRa9tMdaMmhbZsXc35KFg&expires=1798360827
+#EXTINF:-1 tvg-id="beIN SPORTS 3" tvg-name="beIN SPORTS 3" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" group-title="🟩◆ beIN SPORTS 🖥",BEİN SPORTS 3 ⭕▶
+https://mayk.ardaspor52.top/b3/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="beIN SPORTS 4" tvg-name="beIN SPORTS 4" tvg-logo="https://r.resimlink.com/c5yLbRZ.jpg" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 4 ⭕▶
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS 4" tvg-name="beIN SPORTS 4" tvg-logo="https://teletv15.top/img/beinsports4.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 4 ⭕▶
+#EXTVLCOPT:http-referrer=https://teletv15.top/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mayk.ardaspor52.top//b4/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS 4" tvg-name="beIN SPORTS 4" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports4.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 4 ⭕▶
+https://b.xaomi.workers.dev/beinsports4
 #EXTINF:-1 tvg-id="beIN SPORTS 4" tvg-name="beIN SPORTS 4" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 4 ⭕▶
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-https://bc4livecdn1001.shop/604/index.m3u8?md5=EcZHI1AmuCo9uJqPrqbDjA&expires=1798326523
+https://bc4livecdn1001.shop/604/index.m3u8?md5=fyc05qD8eAFPL8xgCf-Kqw&expires=1798360827
+#EXTINF:-1 tvg-id="beIN SPORTS 4" tvg-name="beIN SPORTS 4" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" group-title="🟩◆ beIN SPORTS 🖥",BEİN SPORTS 4 ⭕▶
+https://mayk.ardaspor52.top/b4/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="beIN SPORTS 5" tvg-name="beIN SPORTS 5" tvg-logo="https://r.resimlink.com/Ltlrm.jpg" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 5 ⭕▶
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs5.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS 5" tvg-name="beIN SPORTS 5" tvg-logo="https://teletv15.top/img/beinsports5.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 5 ⭕▶
+#EXTVLCOPT:http-referrer=https://teletv15.top/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mayk.ardaspor52.top//b5/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS 5" tvg-name="beIN SPORTS 5" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports5.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 5 ⭕▶
+https://b.xaomi.workers.dev/beinsports5
 #EXTINF:-1 tvg-id="beIN SPORTS 5" tvg-name="beIN SPORTS 5" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 5 ⭕▶
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-https://bc4livecdn1001.shop/605/index.m3u8?md5=1Ha_Yt8fj88R1O8somaWAA&expires=1798326523
-#EXTINF:-1 tvg-id="beIN SPORTS 1" tvg-name="beIN SPORTS 1" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 1 (6) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=300113394
+https://bc4livecdn1001.shop/605/index.m3u8?md5=SAhU4LhnWIc7vyAwzNOInw&expires=1798360827
+#EXTINF:-1 tvg-id="beIN SPORTS 5" tvg-name="beIN SPORTS 5" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" group-title="🟩◆ beIN SPORTS 🖥",BEİN SPORTS 5 ⭕▶
+https://mayk.ardaspor52.top/b5/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="beIN SPORTS 2" tvg-name="beIN SPORTS 2" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 2 (6) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=1447241506
 #EXTINF:-1 tvg-id="beIN SPORTS 2" tvg-name="beIN SPORTS 2" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 2 (7) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=2509466191
-#EXTINF:-1 tvg-id="beIN SPORTS 3" tvg-name="beIN SPORTS 3" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 3 (6) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=1797459602
 #EXTINF:-1 tvg-id="beIN SPORTS 3" tvg-name="beIN SPORTS 3" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 3 (7) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=2834514943
 #EXTINF:-1 tvg-id="beIN SPORTS 4" tvg-name="beIN SPORTS 4" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 4 (6) ⭕▶
@@ -191,6 +225,8 @@ https://xbyte.lxi.be/vavo.php?ID=2737963486
 https://xbyte.lxi.be/vavo.php?ID=593493860
 #EXTINF:-1 tvg-id="beIN SPORTS 1" tvg-name="beIN SPORTS 1" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 1 [LIVE DURING EVENTS ONLY] (7) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=3428984703
+#EXTINF:-1 tvg-id="beIN SPORTS 5" tvg-name="beIN SPORTS 5" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 5 (MATCH TIME) (7) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=1230448192
 #EXTINF:-1 tvg-id="beIN SPORTS 1" tvg-name="beIN SPORTS 1" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 1 (1080P) ⭕▶
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
 #EXTINF:-1 tvg-id="beIN SPORTS 1" tvg-name="beIN SPORTS 1" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 1 (720P) ⭕▶
@@ -213,6 +249,8 @@ http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
 #EXTINF:-1 tvg-id="beIN SPORTS 1" tvg-name="beIN SPORTS 1" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 1 (720P) (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=3840475653
+#EXTINF:-1 tvg-id="beIN SPORTS 1" tvg-name="beIN SPORTS 1" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 1 (720PFEED) (1) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=2233066433
 #EXTINF:-1 tvg-id="beIN SPORTS 2" tvg-name="beIN SPORTS 2" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 2 SD (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=3236362911
 #EXTINF:-1 tvg-id="beIN SPORTS 3" tvg-name="beIN SPORTS 3" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 3 SD (1) ⭕▶
@@ -256,9 +294,25 @@ https://xbyte.lxi.be/vavo.php?ID=1536730627
 #EXTINF:-1 tvg-id="beIN SPORTS MAX 1" tvg-name="beIN SPORTS MAX 1" tvg-logo="https://r.resimlink.com/PR-0Wau.jpg" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS MAX 1 ⭕▶
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)
 https://andro.evrenesoglu101.click/checklist/androstreamlivebsm1.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS MAX 1" tvg-name="beIN SPORTS MAX 1" tvg-logo="https://teletv15.top/img/beinsportsmax1.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS MAX 1 ⭕▶
+#EXTVLCOPT:http-referrer=https://teletv15.top/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mayk.ardaspor52.top//bm1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS MAX 1" tvg-name="beIN SPORTS MAX 1" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsportsmax1.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS MAX 1 ⭕▶
+https://b.xaomi.workers.dev/beinsportsmax
+#EXTINF:-1 tvg-id="beIN SPORTS MAX 1" tvg-name="beIN SPORTS MAX 1" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" group-title="🟩◆ beIN SPORTS 🖥",BEİN SPORTS MAX 1 ⭕▶
+https://mayk.ardaspor52.top/bm1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="beIN SPORTS MAX 2" tvg-name="beIN SPORTS MAX 2" tvg-logo="https://r.resimlink.com/B5vfk.jpg" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS MAX 2 ⭕▶
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)
 https://andro.evrenesoglu101.click/checklist/androstreamlivebsm2.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS MAX 2" tvg-name="beIN SPORTS MAX 2" tvg-logo="https://teletv15.top/img/beinsportsmax2.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS MAX 2 ⭕▶
+#EXTVLCOPT:http-referrer=https://teletv15.top/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mayk.ardaspor52.top//bm2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS MAX 2" tvg-name="beIN SPORTS MAX 2" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsportsmax2.png" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS MAX 2 ⭕▶
+https://b.xaomi.workers.dev/beinsportsmax2
+#EXTINF:-1 tvg-id="beIN SPORTS MAX 2" tvg-name="beIN SPORTS MAX 2" tvg-logo="https://resmim.net/cdn/2026/07/22/ETtrXH.png" group-title="🟩◆ beIN SPORTS 🖥",BEİN SPORTS MAX 2 ⭕▶
+https://mayk.ardaspor52.top/bm2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="beIN SPORTS MAX 1" tvg-name="beIN SPORTS MAX 1" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS MAX 1 (6) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=1221587067
 #EXTINF:-1 tvg-id="beIN SPORTS MAX 1" tvg-name="beIN SPORTS MAX 1" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS MAX 1 (7) ⭕▶
@@ -370,23 +424,41 @@ https://andro.evrenesoglu101.click/checklist/androstreamlivebiraz1.m3u8
 https://xbyte.lxi.be/vavo.php?ID=2123273598
 #EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",4K TR: S SPORT 2 (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=936908274
+#EXTINF:-1 tvg-id="S SPORT" tvg-name="S SPORT" tvg-logo="https://teletv15.top/img/ssport1.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT ⭕▶
+#EXTVLCOPT:http-referrer=https://teletv15.top/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mayk.ardaspor52.top//ss/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="S SPORT" tvg-name="S SPORT" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT ⭕▶
+https://b.xaomi.workers.dev/ssport
+#EXTINF:-1 tvg-id="S SPORT" tvg-name="S SPORT" tvg-logo="https://yt3.googleusercontent.com/vJ6tfodHaOIAQbgPIN6Oa0cPUk5gdFAuXbLEPxMlnthgOQ2tBr8FU2UweMk-ksmyKiW3bIiFyRU=s900-c-k-c0x00ffffff-no-rj" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT ⭕▶
+https://mayk.ardaspor52.top/ss/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" tvg-logo="https://i0.wp.com/resim.yayins.com/spor/ssport-1.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT 1 ⭕▶
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)
+https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8
 #EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT 1 ⭕▶
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-https://bc4livecdn1001.shop/607/index.m3u8?md5=Vs0_YJMaLMZfHjJr0j_o_g&expires=1798326523
-#EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="https://i0.wp.com/resim.yayins.com/spor/ssport-2.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT 2 ⭕▶
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)
-https://andro.evrenesoglu101.click/checklist/androstreamlivess2.m3u8
+https://bc4livecdn1001.shop/607/index.m3u8?md5=U7LJSMZNMuIDlv15C5RwVA&expires=1798360827
+#EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="https://teletv15.top/img/ssport2.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT 2 ⭕▶
+#EXTVLCOPT:http-referrer=https://teletv15.top/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mayk.ardaspor52.top//ss2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport2.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT 2 ⭕▶
+https://b.xaomi.workers.dev/ssport2
+#EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="https://yt3.googleusercontent.com/vJ6tfodHaOIAQbgPIN6Oa0cPUk5gdFAuXbLEPxMlnthgOQ2tBr8FU2UweMk-ksmyKiW3bIiFyRU=s900-c-k-c0x00ffffff-no-rj" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT 2 ⭕▶
+https://mayk.ardaspor52.top/ss2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT 2 ⭕▶
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-https://bc4livecdn1001.shop/608/index.m3u8?md5=ZJTADibfTuhv6WW1oTTmPw&expires=1798326523
+https://bc4livecdn1001.shop/608/index.m3u8?md5=qLLczJKuP27pOzAJvruS7g&expires=1798360827
 #EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT 2 ⭕▶
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=711&extension=ts&play_token=ROKTmEEyZj
 #EXTINF:-1 tvg-id="S Sport 6" tvg-name="S Sport 6" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT (6) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=3346549722
 #EXTINF:-1 tvg-id="S Sport 7" tvg-name="S Sport 7" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT (7) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=3718336295
+#EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT 2 (6) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=1313768516
 #EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT 2 (7) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=1234604880
 #EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" tvg-logo="https://i.hizliresim.com/D1OSuc.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT 1 HD ⭕▶
@@ -395,15 +467,25 @@ https://andro.evrenesoglu153.click/checklist/androstreamlivess1.m3u8
 #EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" tvg-logo="https://i.hizliresim.com/D1OSuc.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT 2 HD ⭕▶
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivess2.m3u8
+#EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S-SPORT+1 MAC SAATI (1) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=2559756791
 #EXTINF:-1 tvg-id="S Sport 2" tvg-name="S Sport 2" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S-SPORT+2 MAC SAATI (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=2314183566
+#EXTINF:-1 tvg-id="S Sport 3" tvg-name="S Sport 3" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT+3 MAC SAATI (1) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=3269372326
+#EXTINF:-1 tvg-id="S Sport 4" tvg-name="S Sport 4" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT+4 MAC SAATI (1) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=1507829436
+#EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S-SPORT 1 UHD (1) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=3531762195
 #EXTINF:-1 tvg-id="S-SPORT HD (1)" tvg-name="S-SPORT HD (1)" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S-SPORT HD (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=919993168
 #EXTINF:-1 tvg-id="S SPORT PLUS" tvg-name="S SPORT PLUS" tvg-logo="https://i0.wp.com/resim.yayins.com/spor/ssport-1.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT PLUS ⭕▶
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8
+https://andro.evrenesoglu101.click/checklist/androstreamlivess2.m3u8
 #EXTINF:-1 tvg-id="S Sport Plus 1" tvg-name="S Sport Plus 1" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S-SPORT PLUS 1 MACZAMANI (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=3526620942
+#EXTINF:-1 tvg-id="S Sport Plus 2" tvg-name="S Sport Plus 2" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S-SPORT PLUS 2 MACZAMANI (1) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=3276709239
 #EXTINF:-1 tvg-id="S-SPORT PLUS FHD (1)" tvg-name="S-SPORT PLUS FHD (1)" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S-SPORT PLUS FHD (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=4036046219
 #EXTINF:-1 tvg-id="S SPORT PLUS HD" tvg-name="S SPORT PLUS HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ssport.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",S SPORT PLUS HD ⭕▶
@@ -411,49 +493,51 @@ https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8
 #EXTINF:-1 tvg-id="TABİİ SPOR" tvg-name="TABİİ SPOR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Tabii_logo.svg/1024px-Tabii_logo.svg.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TABİİ SPOR ⭕▶
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8
+#EXTINF:-1 tvg-id="Tabii Spor 6" tvg-name="Tabii Spor 6" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TABII SPOR (6) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=184486327
 #EXTINF:-1 tvg-id="Tabii Spor 6" tvg-name="Tabii Spor 6" tvg-logo="https://i0.wp.com/resim.yayins.com/spor/tabii6.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TABİİ SPOR 6 ⭕▶
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)
 https://andro.evrenesoglu101.click/checklist/androstreamlivetb6.m3u8
+#EXTINF:-1 tvg-id="Tabii Spor 36" tvg-name="Tabii Spor 36" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TABII SPOR 3 (6) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=1001346341
 #EXTINF:-1 tvg-id="Tabii Spor 46" tvg-name="Tabii Spor 46" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TABII SPOR 4 (6) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=2307885365
 #EXTINF:-1 tvg-id="Tabii Spor 56" tvg-name="Tabii Spor 56" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TABII SPOR 5 (6) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=3035603077
-#EXTINF:-1 tvg-id="Tabii Spor 5" tvg-name="Tabii Spor 5" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TABII SPOR 5 HD (1) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=2661933413
+#EXTINF:-1 tvg-id="Tabii Spor 66" tvg-name="Tabii Spor 66" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TABII SPOR 6 (6) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=4082096725
 #EXTINF:-1 tvg-id="Tabii Spor 6" tvg-name="Tabii Spor 6" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TABII SPOR 6 HD (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=270984838
-#EXTINF:-1 tvg-id="Tabii Spor 14" tvg-name="Tabii Spor 14" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TABII SPOR 1 4K (1) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=3830691316
-#EXTINF:-1 tvg-id="Tabii Spor 5" tvg-name="Tabii Spor 5" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TABII SPOR 5 UHD (1) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=3839332198
+#EXTINF:-1 tvg-id="Tabii Spor 6" tvg-name="Tabii Spor 6" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TABII SPOR 6 UHD (1) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=3713708963
 #EXTINF:-1 tvg-id="TABII SPOR SD (1)" tvg-name="TABII SPOR SD (1)" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TABII SPOR SD (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=4022148175
-#EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" tvg-logo="https://i0.wp.com/resim.yayins.com/spor/tivibu3.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TİVİBU SPOR 1 ⭕▶
+#EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" tvg-logo="https://i0.wp.com/resim.yayins.com/ek1/tivibu4.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TİVİBU SPOR 1 ⭕▶
 #EXTVLCOPT:http-referrer=https://trgoals1537.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://andro.evrenesoglu101.click/checklist/androstreamlivets3.m3u8
+https://andro.evrenesoglu101.click/checklist/androstreamlivets4.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TİVİBU SPOR 1 ⭕▶
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-https://bc4livecdn1001.shop/701/index.m3u8?md5=ZGNbg10mK2VNbDRU8Up31g&expires=1798326523
+https://bc4livecdn1001.shop/701/index.m3u8?md5=gYNCvNQuKLm8YJP47JPdTQ&expires=1798360827
 #EXTINF:-1 tvg-id="Tivibu Spor 2" tvg-name="Tivibu Spor 2" tvg-logo="https://i0.wp.com/resim.yayins.com/ek1/tivibu2.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TİVİBU SPOR 2 ⭕▶
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)
 https://andro.evrenesoglu101.click/checklist/androstreamlivets2.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 2" tvg-name="Tivibu Spor 2" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TİVİBU SPOR 2 ⭕▶
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-https://bc4livecdn1001.shop/702/index.m3u8?md5=UDGfMNYC3_KX-UfutR97Lg&expires=1798326523
+https://bc4livecdn1001.shop/702/index.m3u8?md5=5J7eLEs9HJhR7Rcm9gHwPg&expires=1798360827
+#EXTINF:-1 tvg-id="Tivibu Spor 3" tvg-name="Tivibu Spor 3" tvg-logo="https://i0.wp.com/resim.yayins.com/ek1/tivibu3.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TİVİBU SPOR 3 ⭕▶
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)
+https://andro.evrenesoglu101.click/checklist/androstreamlivets3.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 3" tvg-name="Tivibu Spor 3" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TİVİBU SPOR 3 ⭕▶
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-https://bc4livecdn1001.shop/703/index.m3u8?md5=2JdpSFcNQDYpqaislDD3Fw&expires=1798326523
-#EXTINF:-1 tvg-id="Tivibu Spor 4" tvg-name="Tivibu Spor 4" tvg-logo="https://i0.wp.com/resim.yayins.com/ek1/tivibu4.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TİVİBU SPOR 4 ⭕▶
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)
-https://andro.evrenesoglu101.click/checklist/androstreamlivets4.m3u8
+https://bc4livecdn1001.shop/703/index.m3u8?md5=fncPlrP58wyGJ9zaK5vhkQ&expires=1798360827
 #EXTINF:-1 tvg-id="Tivibu Spor 4" tvg-name="Tivibu Spor 4" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TİVİBU SPOR 4 ⭕▶
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-https://bc4livecdn1001.shop/704/index.m3u8?md5=mthkRahTtNctYnJ9ldGQPg&expires=1798326523
+https://bc4livecdn1001.shop/704/index.m3u8?md5=Xgji3-oSpCYFaHd_LnBo5w&expires=1798360827
 #EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TIVIBU SPOR 1 (6) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=2565972338
 #EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TIVIBU SPOR 1 (7) ⭕▶
@@ -468,12 +552,6 @@ https://xbyte.lxi.be/vavo.php?ID=1343303170
 https://andro.evrenesoglu101.click/checklist/androstreamlivets1.m3u8
 #EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TIVIBU SPOR 1 HD (7) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=2046583925
-#EXTINF:-1 tvg-id="Tivibu Spor 3" tvg-name="Tivibu Spor 3" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TIVIBU SPOR 3 HD (7) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=1004102408
-#EXTINF:-1 tvg-id="Tivibu Spor 4" tvg-name="Tivibu Spor 4" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TIVIBU SPOR 4 HD (1) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=3307062704
-#EXTINF:-1 tvg-id="Tivibu Spor 5" tvg-name="Tivibu Spor 5" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TIVIBU SPOR 5 HD (1) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=163038510
 #EXTINF:-1 tvg-id="TIVIBU SPOR RAW (1)" tvg-name="TIVIBU SPOR RAW (1)" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TIVIBU SPOR RAW (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=1406262118
 #EXTINF:-1 tvg-id="TİVİBU SPORT 1 HD" tvg-name="TİVİBU SPORT 1 HD" tvg-logo="https://i.hizliresim.com/D1OSuc.png" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TİVİBU SPORT 1 HD ⭕▶
@@ -493,14 +571,10 @@ https://andro.evrenesoglu153.click/checklist/androstreamlivets4.m3u8
 https://andro.evrenesoglu153.click/checklist/androstreamlivets.m3u8
 #EXTINF:-1 tvg-id="TİVİBU SPORTS" tvg-name="TİVİBU SPORTS" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TİVİBU SPORTS ⭕▶
 https://andro.evrenesoglu101.click/checklist/androstreamlivets.m3u8
-#EXTINF:-1 tvg-id="Tivibu Spor 3" tvg-name="Tivibu Spor 3" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TIVIBUSPOR 3 FHD (1) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=2186389950
 #EXTINF:-1 tvg-id="Tivibu Spor 1" tvg-name="Tivibu Spor 1" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TIVIBUSPOR 1 HD (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=3654518007
 #EXTINF:-1 tvg-id="Tivibu Spor 3" tvg-name="Tivibu Spor 3" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TIVIBUSPOR 3 HD (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=2616624010
-#EXTINF:-1 tvg-id="TIVIBUSPOR SPOR HD (1)" tvg-name="TIVIBUSPOR SPOR HD (1)" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TIVIBUSPOR SPOR HD (1) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=3653515858
 #EXTINF:-1 tvg-id="S Sport 1" tvg-name="S Sport 1" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ S | TABii |TİVİBU SPOR ⚽",TR:S SPORT 1 HD ⭕▶
 #EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
 https://andro.fatherhasarrived.site/checklist/androstreamlivess1.m3u8
@@ -546,8 +620,14 @@ https://andro.lordy271.click/checklist/androstreamlivets.m3u8
 #EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="https://i.imgur.com/NYeAXXj.png" group-title="🟩◆ SPOR 🏟️",A SPOR ⭕▶
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://andro.evrenesoglu101.click/checklist/androstreamliveas.m3u8
+#EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="https://teletv15.top/img/aspornew.png" group-title="🟩◆ SPOR 🏟️",A SPOR ⭕▶
+#EXTVLCOPT:http-referrer=https://teletv15.top/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mayk.ardaspor52.top//aspor/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/aspor.png" group-title="🟩◆ SPOR 🏟️",A SPOR ⭕▶
 https://b.xaomi.workers.dev/aspor
+#EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="https://cdn.aptoide.com/imgs/5/0/d/50d4bfd3c109b25b96c8e95c4d9d7df9_icon.png" group-title="🟩◆ SPOR 🏟️",A SPOR ⭕▶
+https://mayk.ardaspor52.top/aspor/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/archive/e/e9/20140920094552%21A_Spor_logosu.png" group-title="🟩◆ SPOR 🏟️",A SPOR ⭕▶
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_720p.m3u8
 #EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" group-title="🟩◆ SPOR 🏟️",A SPOR ⭕▶
@@ -562,8 +642,6 @@ http://0v6ltnhf.virelloso.top/iptv/H8Z65MVLMM4E9Q/19069/index.m3u8
 https://xbyte.lxi.be/vavo.php?ID=911836506
 #EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/aspor.png" group-title="🟩◆ SPOR 🏟️",A SPOR HD ⭕▶
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" group-title="🟩◆ SPOR 🏟️",A SPOR HD (1) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=2556711030
 #EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" group-title="🟩◆ SPOR 🏟️",A SPOR HEVC (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=2880529208
 #EXTINF:-1 tvg-id="A Spor" tvg-name="A Spor" group-title="🟩◆ SPOR 🏟️",A SPOR RAW (1) ⭕▶
@@ -582,8 +660,6 @@ http://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8
 https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 #EXTINF:-1 tvg-id="BAHRAİN SPORTS 1 (720P)" tvg-name="BAHRAİN SPORTS 1 (720P)" tvg-logo="https://i.imgur.com/fBpLsbC.png" group-title="🟩◆ SPOR 🏟️",BAHRAİN SPORTS 1 (720P) ⭕▶
 https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
-#EXTINF:-1 tvg-id="BAHRAİN SPORTS 2 (720P)" tvg-name="BAHRAİN SPORTS 2 (720P)" tvg-logo="https://i.imgur.com/ZkuZmIo.png" group-title="🟩◆ SPOR 🏟️",BAHRAİN SPORTS 2 (720P) ⭕▶
-https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
 #EXTINF:-1 tvg-id="BAND SPORTS (720P)" tvg-name="BAND SPORTS (720P)" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-title="🟩◆ SPOR 🏟️",BAND SPORTS (720P) ⭕▶
 http://170.83.16.50/BAND_SPORTS/index.m3u8
 #EXTINF:-1 tvg-id="CANAL SHOWSPORT (720P)" tvg-name="CANAL SHOWSPORT (720P)" tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="🟩◆ SPOR 🏟️",CANAL SHOWSPORT (720P) ⭕▶
@@ -621,8 +697,6 @@ https://cdn.pishow.tv/ott/live/1161/master.m3u8
 https://fta.ektv.in/live/280/master.m3u8
 #EXTINF:-1 tvg-id="DİASPORA 24" tvg-name="DİASPORA 24" tvg-logo="https://i.imgur.com/4devfx1.png" group-title="🟩◆ SPOR 🏟️",DİASPORA 24 ⭕▶
 https://vdo3.pro-fhi.net:3218/stream/play.m3u8
-#EXTINF:-1 tvg-id="DİEMA SPORT (1080P)" tvg-name="DİEMA SPORT (1080P)" tvg-logo="https://i.imgur.com/NFsWTVp.png" group-title="🟩◆ SPOR 🏟️",DİEMA SPORT (1080P) ⭕▶
-https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 #EXTINF:-1 tvg-id="DİGİ SPORT 1 (1080P)" tvg-name="DİGİ SPORT 1 (1080P)" tvg-logo="https://i.imgur.com/5zMxDYq.png" group-title="🟩◆ SPOR 🏟️",DİGİ SPORT 1 (1080P) ⭕▶
 http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_1_hd/index.m3u8
 #EXTINF:-1 tvg-id="DİGİ SPORT 2 (720P)" tvg-name="DİGİ SPORT 2 (720P)" tvg-logo="https://i.imgur.com/KWDUi3v.png" group-title="🟩◆ SPOR 🏟️",DİGİ SPORT 2 (720P) ⭕▶
@@ -653,7 +727,7 @@ https://andro.evrenesoglu101.click/checklist/androstreamlivees1.m3u8
 #EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ SPOR 🏟️",EUROSPORT 1 ⭕▶
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-https://bc4livecdn1001.shop/eurosport1/index.m3u8?md5=2E0SOJcGwoM3AoOGTEvlJA&expires=1798326523
+https://bc4livecdn1001.shop/eurosport1/index.m3u8?md5=Faf8OT0qO574yk4KHQw-VQ&expires=1798360827
 #EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="🟩◆ SPOR 🏟️",EUROSPORT 1 ⭕▶
 http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="🟩◆ SPOR 🏟️",EUROSPORT 1 ⭕▶
@@ -670,7 +744,7 @@ https://andro.evrenesoglu101.click/checklist/androstreamlivees2.m3u8
 #EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ SPOR 🏟️",EUROSPORT 2 ⭕▶
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-https://bc4livecdn1001.shop/eurosport2/index.m3u8?md5=sPRMAJlce6GtUOXyLGhgnQ&expires=1798326523
+https://bc4livecdn1001.shop/eurosport2/index.m3u8?md5=9G0lk_U6VCOCesCw-3uCVw&expires=1798360827
 #EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="🟩◆ SPOR 🏟️",EUROSPORT 2 ⭕▶
 http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="🟩◆ SPOR 🏟️",EUROSPORT 2 ⭕▶
@@ -679,6 +753,10 @@ http://88.212.7.14/live/esp2_hun/index.m3u8
 http://213.91.179.28:8000/play/a04b
 #EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" group-title="🟩◆ SPOR 🏟️",EUROSPORT 2 ⭕▶
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=707&extension=ts&play_token=2mg4QJgGT9
+#EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" group-title="🟩◆ SPOR 🏟️",EUROSPORT 1 (6) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=3458631461
+#EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" group-title="🟩◆ SPOR 🏟️",EUROSPORT 2 (7) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=2237464219
 #EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="🟩◆ SPOR 🏟️",EUROSPORT 1 (1080P) ⭕▶
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="🟩◆ SPOR 🏟️",EUROSPORT 1 (1080P) ⭕▶
@@ -695,6 +773,8 @@ https://s7.iptv-24.net/1452/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="🟩◆ SPOR 🏟️",EUROSPORT 2 (576P) ⭕▶
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" group-title="🟩◆ SPOR 🏟️",EUROSPORT1 HD (1) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=3793200644
 #EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" group-title="🟩◆ SPOR 🏟️",EUROSPORT2 HD (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=1821942247
 #EXTINF:-1 tvg-id="EUROSPORT 4K CZECHİA" tvg-name="EUROSPORT 4K CZECHİA" tvg-logo="https://web02.antik.sk/assets/img/channels/645a85b97a8257d6702639d6e540fe5b.svg" group-title="🟩◆ SPOR 🏟️",EUROSPORT 4K CZECHİA ⭕▶
@@ -704,6 +784,12 @@ http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
 https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPORTS 1 (6)" tvg-name="EXXEN SPORTS 1 (6)" group-title="🟩◆ SPOR 🏟️",EXXEN SPORTS 1 (6) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=1188258066
+#EXTINF:-1 tvg-id="EXXEN SPORTS 1 (7)" tvg-name="EXXEN SPORTS 1 (7)" group-title="🟩◆ SPOR 🏟️",EXXEN SPORTS 1 (7) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=1842018252
+#EXTINF:-1 tvg-id="EXXEN SPORTS 5 (7)" tvg-name="EXXEN SPORTS 5 (7)" group-title="🟩◆ SPOR 🏟️",EXXEN SPORTS 5 (7) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=2555007244
+#EXTINF:-1 tvg-id="EXXEN SPORTS 7 (7)" tvg-name="EXXEN SPORTS 7 (7)" group-title="🟩◆ SPOR 🏟️",EXXEN SPORTS 7 (7) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=3800695404
 #EXTINF:-1 tvg-id="EXXEN SPORTS 1 HD" tvg-name="EXXEN SPORTS 1 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png" group-title="🟩◆ SPOR 🏟️",EXXEN SPORTS 1 HD ⭕▶
 https://andro.evrenesoglu101.click/checklist/androstreamliveexn1.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPORTS 3 HD" tvg-name="EXXEN SPORTS 3 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png" group-title="🟩◆ SPOR 🏟️",EXXEN SPORTS 3 HD ⭕▶
@@ -718,6 +804,8 @@ https://andro.evrenesoglu101.click/checklist/androstreamliveexn6.m3u8
 https://andro.evrenesoglu101.click/checklist/androstreamliveexn7.m3u8
 #EXTINF:-1 tvg-id="EXXEN SPORTS 8 HD" tvg-name="EXXEN SPORTS 8 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/exxenspor.png" group-title="🟩◆ SPOR 🏟️",EXXEN SPORTS 8 HD ⭕▶
 https://andro.evrenesoglu101.click/checklist/androstreamliveexn8.m3u8
+#EXTINF:-1 tvg-id="EXXEN SPORTS 3 [LIVE DURING EVENTS ONLY] (7)" tvg-name="EXXEN SPORTS 3 [LIVE DURING EVENTS ONLY] (7)" group-title="🟩◆ SPOR 🏟️",EXXEN SPORTS 3 [LIVE DURING EVENTS ONLY] (7) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=3807939453
 #EXTINF:-1 tvg-id="EXXEN TV SPOR 3 (1)" tvg-name="EXXEN TV SPOR 3 (1)" group-title="🟩◆ SPOR 🏟️",EXXEN TV SPOR 3 (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=851841067
 #EXTINF:-1 tvg-id="FOX SPORTS 1 (720P)" tvg-name="FOX SPORTS 1 (720P)" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-white/fs1_logo_2015_blue-4k_2.png" group-title="🟩◆ SPOR 🏟️",FOX SPORTS 1 (720P) ⭕▶
@@ -742,7 +830,7 @@ https://wurlfubo.global.transmit.live/hls/67eb094ee3ed1615e41629ae/v1/fubotv_fub
 https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="HT SPOR" tvg-name="HT SPOR" tvg-logo="https://i.hizliresim.com/qk8hffs.png" group-title="🟩◆ SPOR 🏟️",HT SPOR ⭕▶
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://ciner.daioncdn.net/ht-spor/ht-spor_1080p.m3u8?ex=0&sid=7vcjas3k9dur&app=d5539841-018b-48b4-80fe-8bac2ffc3d5e&ce=2
+https://ciner.daioncdn.net/ht-spor/ht-spor_720p.m3u8?ex=0&sid=7vcjas3k9dur&app=d5539841-018b-48b4-80fe-8bac2ffc3d5e&ce=2
 #EXTINF:-1 tvg-id="HT SPOR" tvg-name="HT SPOR" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="🟩◆ SPOR 🏟️",HT SPOR ⭕▶
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 tvg-id="HT SPOR" tvg-name="HT SPOR" group-title="🟩◆ SPOR 🏟️",HT SPOR ⭕▶
@@ -852,6 +940,8 @@ https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
 http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 #EXTINF:-1 tvg-id="S-SPORTS 1 SD (1)" tvg-name="S-SPORTS 1 SD (1)" group-title="🟩◆ SPOR 🏟️",S-SPORTS 1 SD (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=320290523
+#EXTINF:-1 tvg-id="SARAN SPORT 1 (7)" tvg-name="SARAN SPORT 1 (7)" group-title="🟩◆ SPOR 🏟️",SARAN SPORT 1 (7) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=3962972352
 #EXTINF:-1 tvg-id="SETANTA SPORTS 3 (1080P)" tvg-name="SETANTA SPORTS 3 (1080P)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013" group-title="🟩◆ SPOR 🏟️",SETANTA SPORTS 3 (1080P) ⭕▶
 http://85.117.61.84/setanta3/index.m3u8
 #EXTINF:-1 tvg-id="SETANTA SPORTS+ GEORGİA (1080P)" tvg-name="SETANTA SPORTS+ GEORGİA (1080P)" tvg-logo="https://i.imgur.com/ZtoZQUV.png" group-title="🟩◆ SPOR 🏟️",SETANTA SPORTS+ GEORGİA (1080P) ⭕▶
@@ -872,14 +962,14 @@ https://andro.evrenesoglu101.click/checklist/androstreamlivesm1.m3u8
 #EXTINF:-1 tvg-id="Smart Spor 1" tvg-name="Smart Spor 1" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ SPOR 🏟️",SMART SPOR 1 ⭕▶
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-https://bc4livecdn1001.shop/609/index.m3u8?md5=bezl5uhxaQAaBdwxKP-bFA&expires=1798326523
+https://bc4livecdn1001.shop/609/index.m3u8?md5=7xImLEqMtpi3o8VgNW8a4A&expires=1798360827
 #EXTINF:-1 tvg-id="Smart Spor 2" tvg-name="Smart Spor 2" tvg-logo="https://i0.wp.com/resim.yayins.com/spor/smartspor2.png" group-title="🟩◆ SPOR 🏟️",SMART SPOR 2 ⭕▶
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)
 https://andro.evrenesoglu101.click/checklist/androstreamlivesm2.m3u8
 #EXTINF:-1 tvg-id="Smart Spor 2" tvg-name="Smart Spor 2" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="🟩◆ SPOR 🏟️",SMART SPOR 2 ⭕▶
 #EXTVLCOPT:http-referrer=https://bc4liveiframe1001.shop/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-https://bc4livecdn1001.shop/610/index.m3u8?md5=G2BgzqgGrCCZxazemJA0LQ&expires=1798326523
+https://bc4livecdn1001.shop/610/index.m3u8?md5=nt_oNkv7AFniDq3gdi8GmA&expires=1798360827
 #EXTINF:-1 tvg-id="SMART SPORT 1 HD" tvg-name="SMART SPORT 1 HD" tvg-logo="https://i.hizliresim.com/D1OSuc.png" group-title="🟩◆ SPOR 🏟️",SMART SPORT 1 HD ⭕▶
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivesm1.m3u8
@@ -888,10 +978,6 @@ https://andro.evrenesoglu153.click/checklist/androstreamlivesm1.m3u8
 https://andro.evrenesoglu153.click/checklist/androstreamlivesm2.m3u8
 #EXTINF:-1 tvg-id="SPOR SMART 2" tvg-name="SPOR SMART 2" group-title="🟩◆ SPOR 🏟️",SPOR SMART 2 ⭕▶
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=18631&extension=ts&play_token=B2l3zE1IqA
-#EXTINF:-1 tvg-id="SPOR SMART (6)" tvg-name="SPOR SMART (6)" group-title="🟩◆ SPOR 🏟️",SPOR SMART (6) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=1771511397
-#EXTINF:-1 tvg-id="SPOR SMART 2 (6)" tvg-name="SPOR SMART 2 (6)" group-title="🟩◆ SPOR 🏟️",SPOR SMART 2 (6) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=907165095
 #EXTINF:-1 tvg-id="SPOR SMART SD (1)" tvg-name="SPOR SMART SD (1)" group-title="🟩◆ SPOR 🏟️",SPOR SMART SD (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=660246670
 #EXTINF:-1 tvg-id="SPORT1" tvg-name="SPORT1" tvg-logo="https://i.imgur.com/X5X3tKC.png" group-title="🟩◆ SPOR 🏟️",SPORT1 ⭕▶
@@ -934,8 +1020,6 @@ https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
 https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
 #EXTINF:-1 tvg-id="SPORTİTALİA SOLOCALCİO (1080P)" tvg-name="SPORTİTALİA SOLOCALCİO (1080P)" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="🟩◆ SPOR 🏟️",SPORTİTALİA SOLOCALCİO (1080P) ⭕▶
 https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="SPORTİVNYY (1080P)" tvg-name="SPORTİVNYY (1080P)" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="🟩◆ SPOR 🏟️",SPORTİVNYY (1080P) ⭕▶
-https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-id="SPORTS FİRST TV (1080P)" tvg-name="SPORTS FİRST TV (1080P)" tvg-logo="https://i.imgur.com/Vxnwrjm.png" group-title="🟩◆ SPOR 🏟️",SPORTS FİRST TV (1080P) ⭕▶
 https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
 #EXTINF:-1 tvg-id="SPORTS TELEVİSİON (1080P)" tvg-name="SPORTS TELEVİSİON (1080P)" tvg-logo="https://i.imgur.com/HvFpGeH.png" group-title="🟩◆ SPOR 🏟️",SPORTS TELEVİSİON (1080P) ⭕▶
@@ -1029,30 +1113,43 @@ https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://trgoals1537.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://92.5.166.217:8087/trtspor
+#EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" tvg-logo="https://teletv15.top/img/trtspornew.png" group-title="🟩◆ SPOR 🏟️",TRT SPOR ⭕▶
+#EXTVLCOPT:http-referrer=https://teletv15.top/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://mayk.ardaspor52.top//trtspor/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjuGO-ReknxTi5qGL5Y2gaAfXj3HfGoRcgBzcnGFLow29NQxwFk_gUGls&s=10" group-title="🟩◆ SPOR 🏟️",TRT SPOR ⭕▶
+https://mayk.ardaspor52.top/trtspor/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" group-title="🟩◆ SPOR 🏟️",TRT SPOR ⭕▶
 https://andro.evrenesoglu101.click/checklist/androstreamlivetrts.m3u8
 #EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" group-title="🟩◆ SPOR 🏟️",TRT SPOR ⭕▶
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=709&extension=ts&play_token=AN3cSmXfyI
+#EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" group-title="🟩◆ SPOR 🏟️",TRT SPOR (6) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=2114335424
+#EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" group-title="🟩◆ SPOR 🏟️",TRT SPOR 2 HD (7) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=3650641237
 #EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" group-title="🟩◆ SPOR 🏟️",TRT SPOR FHD (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=2952828245
 #EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtspor.png" group-title="🟩◆ SPOR 🏟️",TRT SPOR HD ⭕▶
 https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor
+#EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" group-title="🟩◆ SPOR 🏟️",TRT SPOR HD (1) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=312904614
 #EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" group-title="🟩◆ SPOR 🏟️",TRT SPOR RAW (1) ⭕▶
 https://xbyte.lxi.be/vavo.php?ID=601788690
+#EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" tvg-logo="https://i.imgur.com/TKThpim.png" group-title="🟩◆ SPOR 🏟️",TRT SPOR YILDIZ ⭕▶
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://176.65.153.35:6001/play/a01x/index.m3u8
 #EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" group-title="🟩◆ SPOR 🏟️",TRT SPOR YILDIZ ⭕▶
 https://andro.evrenesoglu101.click/checklist/androstreamlivetrtsy.m3u8
 #EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" group-title="🟩◆ SPOR 🏟️",TRT SPOR YILDIZ ⭕▶
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=18644&extension=ts&play_token=6fextF0Ovq
+#EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" group-title="🟩◆ SPOR 🏟️",TRT SPOR YILDIZ (6) ⭕▶
+https://xbyte.lxi.be/vavo.php?ID=93054202
 #EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" group-title="🟩◆ SPOR 🏟️",TRT SPOR YİLDİZ A ⭕▶
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=clean
 #EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" group-title="🟩◆ SPOR 🏟️",TRT SPOR YİLDİZ B ⭕▶
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?&app=2c6690bb-4021-4292-8ddc-c93a3cf04a3a
 #EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtsporyildiz.png" group-title="🟩◆ SPOR 🏟️",TRT SPOR YILDIZ HD ⭕▶
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
-#EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" group-title="🟩◆ SPOR 🏟️",TRT SPOR YILDIZ HEVC (1) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=114501523
-#EXTINF:-1 tvg-id="TRT Spor" tvg-name="TRT Spor" group-title="🟩◆ SPOR 🏟️",TRT SPOR YILDIZ RAW (1) ⭕▶
-https://xbyte.lxi.be/vavo.php?ID=2689297527
 #EXTINF:-1 tvg-id="TURKMENİSTAN SPORT (406P)" tvg-name="TURKMENİSTAN SPORT (406P)" tvg-logo="https://i.imgur.com/n6vITLu.png" group-title="🟩◆ SPOR 🏟️",TURKMENİSTAN SPORT (406P) ⭕▶
 https://alpha.tv.online.tm/hls/ch004.m3u8
 #EXTINF:-1 tvg-id="TURKMENİSTAN SPORT (406P)" tvg-name="TURKMENİSTAN SPORT (406P)" tvg-logo="https://i.imgur.com/n6vITLu.png" group-title="🟩◆ SPOR 🏟️",TURKMENİSTAN SPORT (406P) ⭕▶
