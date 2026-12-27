@@ -1,8 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/e5ea2c684ab3ad3c5a8b5144.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 YALANCI BAHAR (2011)",S01E01
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30980_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/5ee051164aa2a39870319501.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 YALANCI BAHAR (2011)",S01E02
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30999_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/e35a5c3c49a79fa23dbd1972.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 YALANCI BAHAR (2011)",S01E02
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30936&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/e1aae95f42a0b692d3878100.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 YALANCI BAHAR (2011)",S01E03
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31009_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/82ead3f44edca8f3a33cc6d8.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 YALANCI BAHAR (2011)",S01E04
@@ -17,5 +17,3 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31106_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/16d42dfd4160b9e509c97d47.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 YALANCI BAHAR (2011)",S01E09
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31127_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/e35a5c3c49a79fa23dbd1972.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 YALANCI BAHAR (2011)",S01E10
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30936&SecretKey=NtvApiSecret2014*&.m3u8

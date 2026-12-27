@@ -9,8 +9,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88531&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/3767885e4a1d97b3ce6afa8d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KADERİMİN OYUNU (2021)",S01E05
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88715&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/afdcecec4138810bfc514f31.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KADERİMİN OYUNU (2021)",S01E06
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88759&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/2e91a4d245f398dd49e79e2b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KADERİMİN OYUNU (2021)",S01E06
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88625&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/3f8a699347168d47e9dd4c13.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KADERİMİN OYUNU (2021)",S01E07
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88814&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/c13f42ae4ed284ef10477529.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KADERİMİN OYUNU (2021)",S01E08
@@ -51,5 +51,3 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_89
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_89826&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/1ae5aa0f46ec9aa471c3afef.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KADERİMİN OYUNU (2021)",S01E26
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_89872&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/2e91a4d245f398dd49e79e2b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KADERİMİN OYUNU (2021)",S01E28
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_88625&SecretKey=NtvApiSecret2014*&.m3u8

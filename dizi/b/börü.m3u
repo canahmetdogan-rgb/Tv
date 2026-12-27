@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/9095f53742a487992633e506.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 BÖRÜ (2018)",S01E01
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_653789ddf7378a107c1f16d5&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/da9fbf1644b5848023ff5fb8.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 BÖRÜ (2018)",S01E02
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_72274&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/de02d5ee48959dc51b0f8298.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 BÖRÜ (2018)",S01E03
@@ -9,7 +7,5 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_72
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_72584&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/ab2ebbb143f991982b880d83.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 BÖRÜ (2018)",S01E05
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_72926&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/3891411b41fc9759a8497d58.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 BÖRÜ (2018)",S01E06
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_73075&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/1e9c43f24c188413d0c841f0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 BÖRÜ (2018)",S01E07
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/1e9c43f24c188413d0c841f0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 BÖRÜ (2018)",S01E06
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_72774&SecretKey=NtvApiSecret2014*&.m3u8

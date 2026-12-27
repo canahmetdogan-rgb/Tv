@@ -189,10 +189,6 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52848&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/83927acf4268a70cf5938183.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 DENİZ YILDIZI (2009)",S01E119
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52893&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/efc5f9fe4a9fbb710b095ab7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 DENİZ YILDIZI (2009)",S01E120
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a4235386fed5312c8b279&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/b480063141eeb333eab9d2c0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 DENİZ YILDIZI (2009)",S01E121
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a4237386fed5312c8b27b&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/a5dbb1964d37834098cb2df1.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 DENİZ YILDIZI (2009)",S01E122
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_52953&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/872d873c48f1bb1f6503c271.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 DENİZ YILDIZI (2009)",S01E123
@@ -325,8 +321,6 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_54
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_54720&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/2c045bec4990993745c952a4.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 DENİZ YILDIZI (2009)",S01E187
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_54721&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/427839e247e8b34a0feeae17.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 DENİZ YILDIZI (2009)",S01E188
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_655a42e8386fed5312c8b301&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/12b678474d4f844c0ca571bd.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 DENİZ YILDIZI (2009)",S01E189
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_54803&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/36607f5b4634851fcd2d7d34.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 DENİZ YILDIZI (2009)",S01E190

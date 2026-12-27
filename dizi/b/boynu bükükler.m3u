@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef3fcf45af1064b7143c.jpg" group-title="🔳◆ DİZİ ❓ | ❓ BOYNU BÜKÜKLER",S01E01
+https://kanaldvod.duhnet.tv/S7/HLS_VOD/35334_850e/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef3fcf45af1064b7143f.jpg" group-title="🔳◆ DİZİ ❓ | ❓ BOYNU BÜKÜKLER",S01E02
+https://kanaldvod.duhnet.tv/S7/HLS_VOD/36293_fd30/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef40cf45af1064b71442.jpg" group-title="🔳◆ DİZİ ❓ | ❓ BOYNU BÜKÜKLER",S01E03
+https://kanaldvod.duhnet.tv/S7/HLS_VOD/37135_e973/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef40cf45af1064b71445.jpg" group-title="🔳◆ DİZİ ❓ | ❓ BOYNU BÜKÜKLER",S01E04
+https://kanaldvod.duhnet.tv/S7/HLS_VOD/38040_4362/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef40cf45af1064b71448.jpg" group-title="🔳◆ DİZİ ❓ | ❓ BOYNU BÜKÜKLER",S01E05
+https://kanaldvod.duhnet.tv/S7/HLS_VOD/38905_515e/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef40cf45af1064b7144b.jpg" group-title="🔳◆ DİZİ ❓ | ❓ BOYNU BÜKÜKLER",S01E06
+https://kanaldvod.duhnet.tv/S7/HLS_VOD/40068_7215/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef41cf45af1064b7144e.jpg" group-title="🔳◆ DİZİ ❓ | ❓ BOYNU BÜKÜKLER",S01E07
+https://kanaldvod.duhnet.tv/S7/HLS_VOD/40681_1813/index.m3u8

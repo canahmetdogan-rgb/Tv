@@ -3,8 +3,8 @@
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30624_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/17899a84412eb3fca3e9a576.jpg" group-title="🔳◆ DİZİ ❓ | ❓ CENNETİN SIRLARI",S01E02
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30626_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/e04cc4c54a3aa7bb45b85931.jpg" group-title="🔳◆ DİZİ ❓ | ❓ CENNETİN SIRLARI",S01E03
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30631_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/3f9f4fc343549f0e41d667cd.jpg" group-title="🔳◆ DİZİ ❓ | ❓ CENNETİN SIRLARI",S01E03
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30620_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/3759cd994860b499e43ba85f.jpg" group-title="🔳◆ DİZİ ❓ | ❓ CENNETİN SIRLARI",S01E04
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30635_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/b133bd7f463ea9c8b7610a8d.jpg" group-title="🔳◆ DİZİ ❓ | ❓ CENNETİN SIRLARI",S01E05
@@ -89,5 +89,3 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30789&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/7fecc6334d5f970c99a7b0d2.jpg" group-title="🔳◆ DİZİ ❓ | ❓ CENNETİN SIRLARI",S01E45
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30797&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/3f9f4fc343549f0e41d667cd.jpg" group-title="🔳◆ DİZİ ❓ | ❓ CENNETİN SIRLARI",S01E46
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30620_p1&SecretKey=NtvApiSecret2014*&.m3u8

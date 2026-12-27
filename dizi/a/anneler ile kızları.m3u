@@ -1,10 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/e25e7db443fd9237fe96462a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ANNELER İLE KIZLARI (2012)",S01E01
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30942_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/612834ef41bda78d664e5b23.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ANNELER İLE KIZLARI (2012)",S01E02
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30953_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/497c33d546549d89d2948fb8.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ANNELER İLE KIZLARI (2012)",S01E03
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30969_p1&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/800074124f8da0ff6599fedc.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ANNELER İLE KIZLARI (2012)",S01E02
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30901&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/32506a994dc18ea069c5af00.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ANNELER İLE KIZLARI (2012)",S01E03
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30945&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/27a3f265424788091cc9d599.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ANNELER İLE KIZLARI (2012)",S01E04
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30993_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/0da34d834ee69037c374f362.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ANNELER İLE KIZLARI (2012)",S01E05
@@ -25,7 +25,3 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31141_p1&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/a82ac88f4861a6d801d4e79b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ANNELER İLE KIZLARI (2012)",S01E13
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_31154_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/800074124f8da0ff6599fedc.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ANNELER İLE KIZLARI (2012)",S01E14
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30901&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/32506a994dc18ea069c5af00.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ANNELER İLE KIZLARI (2012)",S01E15
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30945&SecretKey=NtvApiSecret2014*&.m3u8
