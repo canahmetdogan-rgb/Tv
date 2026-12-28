@@ -1,4 +1,4 @@
-name: YouTube Live M3U8 Generator
+name: DİZİ HABER RADYO
 
 on:
   workflow_dispatch:
