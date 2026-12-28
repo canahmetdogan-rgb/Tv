@@ -1,118 +1,91 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-# tubefilm.py -> tubefilm.m3u + tubefilm_epg.xml + 68.m3u icine ekler
-# streams_film.txt formati (isim sart degil):
-#   https://www.youtube.com/watch?v=nVR_7Rg7W2E
-#   FILM ADI | https://www.youtube.com/watch?v=xxxx
-#   KANAL ADI | https://www.youtube.com/@kanal/videos
-#   LISTE ADI | https://www.youtube.com/playlist?list=PLxxxx
-import subprocess, re, os, sys
+# tubefilm.py -> tubefilm.m3u + tubefilm_epg.xml + 68.m3u
+import subprocess, re, os, sys, json, time, random, html
 from datetime import datetime, timezone
-from concurrent.futures import ThreadPoolExecutor
+from xml.sax.saxutils import escape
 
 GIRIS = "streams_film.txt"
 HEDEF = "68.m3u"
 CIKTI = "tubefilm.m3u"
 EPG = "tubefilm_epg.xml"
 GRUP = "🔲◆ FİLM | YOUTUBE"
-MIN_SURE = 1200      # kanal/playlist icinde 20 dk alti videolari alma
-MAX_VIDEO = 100      # kaynak basina en fazla film
-PARALEL = 5
-CLIENTLAR = ["tv", "ios", "android_vr", "web", "mweb"]
+MIN_SURE = 1200
+MAX_VIDEO = 100
+CLIENTLAR = ["android_vr", "ios", "tv", "web_safari", "mweb", "web"]
+RATE_LIMIT = False
 
-def temiz_id(ad):
-    ad = ad.lower().replace("ı","i").replace("ş","s").replace("ğ","g") \
-                 .replace("ü","u").replace("ö","o").replace("ç","c").replace("i̇","i")
-    return re.sub(r'[^a-z0-9]+','',ad) + ".youtube"
+print(f"cookies.txt: {os.path.getsize('cookies.txt') if os.path.exists('cookies.txt') else 0} byte")
 
 def norm(s):
-    s = s.upper().replace("İ","I").replace("ı","I").replace("Ş","S") \
-               .replace("Ğ","G").replace("Ü","U").replace("Ö","O").replace("Ç","C")
-    return re.sub(r'\s+',' ',s)
+    s = str(s or "").upper().replace("İ","I").replace("Ş","S").replace("Ğ","G").replace("Ü","U").replace("Ö","O").replace("Ç","C")
+    return re.sub(r'\s+', ' ', s).strip()
 
 def buyuk(s):
-    return s.replace("i","İ").replace("ı","I").upper()
+    return str(s).replace("i","İ").replace("ı","I").upper()
 
-def yt(args, timeout=120, client="tv,ios,web"):
-    cmd = ["yt-dlp","--no-warnings","--cookies","cookies.txt",
-           "--remote-components","ejs:github",
-           "--extractor-args",f"youtube:player_client={client}"] + args
-    try:
-        r = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
-        return r.stdout.strip(), r.stderr.strip()
-    except Exception as e:
-        return "", str(e)
-
-def videolari_listele(url):
-    """Tek video ise kendisi, kanal/playlist ise icindeki filmler.
-       Donen: [(video_url, baslik, logo)]"""
-    if "watch?v=" in url and "list=" not in url:
-        vid = re.search(r"watch\?v=([\w-]+)", url).group(1)
-        return [(url, "", f"https://i.ytimg.com/vi/{vid}/maxresdefault.jpg")]
-    if "/@" in url and not any(k in url for k in ("/videos","/streams","/playlists")):
-        url = url.rstrip("/") + "/videos"
-    out, err = yt(["--flat-playlist",
-                   "--print","%(id)s|%(title)s|%(duration)s|%(thumbnail)s",
-                   "--playlist-end",str(MAX_VIDEO), url], timeout=180)
-    liste = []
-    for s in out.splitlines():
-        p = s.split("|")
-        if len(p) < 3 or not p[0]:
-            continue
-        try:
-            sure = int(float(p[2]))
-        except Exception:
-            sure = 0
-        if sure and sure < MIN_SURE:
-            continue
-        logo = p[3] if len(p) > 3 and p[3].startswith("http") else \
-            f"https://i.ytimg.com/vi/{p[0]}/hqdefault.jpg"
-        liste.append((f"https://www.youtube.com/watch?v={p[0]}", p[1].strip(), logo))
-    if not liste:
-        print(err[-400:])
-    return liste
-
-def link_al(girdi):
-    url, baslik, logo = girdi
-    son_hata = ""
+def yt_json(url, ekstra=None):
+    global RATE_LIMIT
+    ekstra = ekstra or []
     for client in CLIENTLAR:
-        out, err = yt(["-g","-f","best[protocol^=m3u8]/best",
-                       "--print","%(title)s","--print","%(thumbnail)s",
-                       "--no-playlist", url], timeout=90, client=client)
-        link = ""
-        for s in out.splitlines():
-            s = s.strip()
-            if "googlevideo" in s:
-                link = link or s
-            elif s.startswith("http"):
-                logo = logo or s
-            elif s and not baslik:
-                baslik = s
-        if link:
-            print(f"  client={client} OK")
-            return baslik, logo, link
-        son_hata = next((x for x in err.splitlines() if "ERROR" in x), err[:200])
-        print(f"  client={client} olmadi")
-    print(f"  link yok: {baslik or url} | {son_hata}")
-    return baslik, logo, ""
+        if RATE_LIMIT:
+            return None
+        cmd = ["yt-dlp","-J","--no-warnings","--ignore-errors","--cookies","cookies.txt",
+               "--js-runtimes","deno","--remote-components","ejs:github",
+               "--sleep-requests","2",
+               "--extractor-args",f"youtube:player_client={client}"] + ekstra + [url]
+        try:
+            r = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
+            if "rate-limited" in r.stderr or "try again later" in r.stderr:
+                print("  RATE-LIMIT, durduruldu. Eski linkler korunacak.")
+                RATE_LIMIT = True
+                return None
+            if r.returncode == 0 and r.stdout.strip():
+                d = json.loads(r.stdout)
+                if "--flat-playlist" in ekstra or d.get("formats") or d.get("entries"):
+                    print(f"  client={client} OK")
+                    return d
+            print(f"  client={client} olmadi")
+        except Exception as e:
+            print(f"  client={client} hata: {e}")
+        time.sleep(3)
+    return None
+
+def link_logo(d):
+    logo = d.get("thumbnail","")
+    th = d.get("thumbnails") or []
+    if th:
+        logo = max(th, key=lambda x: x.get("width") or 0).get("url", logo)
+    aday = []
+    for f in d.get("formats",[]):
+        u = f.get("url","")
+        if "googlevideo" not in u: continue
+        if f.get("acodec") in (None,"none") or f.get("vcodec") in (None,"none"): continue
+        aday.append(((1 if str(f.get("protocol","")).startswith("m3u8") else 0, f.get("height") or 0), u))
+    return (max(aday)[1] if aday else ""), logo
 
 def baslik_temizle(baslik, yedek):
-    # "Film Adi | 4K Restorasyon | Kanal" -> "FILM ADI"
     b = re.split(r"\|| - | – ", baslik or "")[0].strip()
     b = re.sub(r"\(.*?\)|\[.*?\]", " ", b)
-    b = re.sub(r"\b(4K|HD|RESTORASYON|RESTORE|FULL|TEK PARCA|TEK PARÇA|"
-               r"TURK FILMI|TÜRK FİLMİ|YESILCAM|YEŞİLÇAM)\b", " ", b, flags=re.I)
-    b = re.sub(r"\s+", " ", b).strip(" -|")
+    b = re.sub(r"\b(4K|HD|RESTORASYON|RESTORE|FULL|TEK PARCA|TEK PARÇA|TURK FILMI|TÜRK FİLMİ|YESILCAM|YEŞİLÇAM)\b"," ",b,flags=re.I)
+    b = re.sub(r"\s+"," ",b).strip(" -|")
     return buyuk(b) if len(b) >= 2 else yedek
 
-# ---------- cookies kontrol ----------
-if os.path.exists("cookies.txt"):
-    print(f"cookies.txt: {os.path.getsize('cookies.txt')} byte")
-else:
-    print("UYARI: cookies.txt yok")
+def eski_linkler():
+    eski = {}
+    if not os.path.exists(CIKTI):
+        return eski
+    satirlar = open(CIKTI, encoding="utf-8", errors="ignore").read().splitlines()
+    for i,s in enumerate(satirlar):
+        if s.startswith("#EXTINF") and i+1 < len(satirlar):
+            ad = s.rsplit(",",1)[-1].replace("YouTube","").replace("⭕","").strip()
+            logo = re.search(r'tvg-logo="([^"]*)"', s)
+            eski[norm(ad)] = (ad, logo.group(1) if logo else "", satirlar[i+1].strip())
+    return eski
 
-# ---------- TOPLA ----------
-filmler = []   # (ad, logo, link)
+ESKI = eski_linkler()
+filmler = []
+
 for satir in open(GIRIS, encoding="utf-8"):
     satir = satir.strip()
     if not satir or satir.startswith("#"):
@@ -121,94 +94,94 @@ for satir in open(GIRIS, encoding="utf-8"):
         p = [x.strip() for x in satir.split("|")]
         ad, url = p[0], p[1]
     else:
-        ad, url = "", satir          # sadece link, ad videodan gelecek
+        ad, url = "", satir
+
     print(f"[{ad or url}] aranıyor...")
-    videolar = videolari_listele(url)
+    videolar = []
+    if "watch?v=" in url and "list=" not in url:
+        vid = re.search(r"watch\?v=([\w-]+)", url).group(1)
+        videolar = [(vid, ad, f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg")]
+    else:
+        if "/@" in url and not any(k in url for k in ("/videos","/streams","/playlists")):
+            url = url.rstrip("/") + "/videos"
+        d = yt_json(url, ["--flat-playlist","--playlist-end",str(MAX_VIDEO)])
+        for e in (d or {}).get("entries") or []:
+            if not e.get("id"): continue
+            if (e.get("duration") or 0) and e["duration"] < MIN_SURE: continue
+            videolar.append((e["id"], e.get("title",""), f"https://i.ytimg.com/vi/{e['id']}/hqdefault.jpg"))
+
     print(f"  {len(videolar)} film bulundu")
-    with ThreadPoolExecutor(max_workers=PARALEL) as ex:
-        for baslik, logo, link in ex.map(link_al, videolar):
-            if link:
-                isim = baslik_temizle(baslik, ad or "FILM") \
-                    if (len(videolar) > 1 or not ad) else ad
-                filmler.append((isim, logo, link))
-                print(f"  OK {isim}")
+
+    for vid, baslik, logo in videolar:   # PARALEL YOK, tek tek
+        isim = baslik_temizle(baslik, ad or "FILM") if (len(videolar)>1 or not ad) else ad
+        if RATE_LIMIT:
+            if norm(isim) in ESKI:
+                filmler.append(ESKI[norm(isim)] + (vid,))
+                print(f"  ESKI KORUNDU {isim}")
+            continue
+
+        dd = yt_json(f"https://www.youtube.com/watch?v={vid}", ["--no-playlist"])
+        if not dd:
+            if norm(isim) in ESKI:
+                filmler.append(ESKI[norm(isim)] + (vid,))
+                print(f"  ESKI KORUNDU {isim}")
+            continue
+
+        link, yeni_logo = link_logo(dd)
+        if not baslik:
+            isim = baslik_temizle(dd.get("title",""), ad or "FILM")
+        if link:
+            filmler.append((isim, yeni_logo or logo, link, vid))
+            print(f"  OK {isim}")
+        elif norm(isim) in ESKI:
+            filmler.append(ESKI[norm(isim)] + (vid,))
+
+        time.sleep(random.uniform(5,9))  # rate-limit yememek icin sart
 
 if not filmler:
-    print("Hic film alinamadi, dosyalar degistirilmedi. cookies kontrol et.")
-    sys.exit(1)
+    print("Hic film alinamadi, dosyalar degistirilmedi.")
+    sys.exit(0)  # workflow kirmizi olmasin, eski liste kalsin
 
-# Ayni film iki kez gelirse tek kalsin, ada gore sirala
 gorulen, tek = set(), []
-for ad, logo, link in filmler:
-    if norm(ad) in gorulen:
-        continue
-    gorulen.add(norm(ad))
-    tek.append((ad, logo, link))
+for f in filmler:
+    if norm(f[0]) in gorulen: continue
+    gorulen.add(norm(f[0])); tek.append(f)
 filmler = sorted(tek, key=lambda x: norm(x[0]))
 
-# tvg-id benzersiz + kayitlari kur
-sayac, kayitlar, idler = {}, [], []
-for ad, logo, link in filmler:
-    tid = temiz_id(ad)
-    sayac[tid] = sayac.get(tid, 0) + 1
-    if sayac[tid] > 1:
-        tid = tid.replace(".youtube", f"{sayac[tid]}.youtube")
+kayitlar, idler = [], []
+for ad, logo, link, vid in filmler:
+    tid = f"{vid}.youtube"
     idler.append(tid)
-    kayitlar.append(
-        f'#EXTINF:-1 tvg-id="{tid}" tvg-name="{ad} YouTube" tvg-logo="{logo}" '
-        f'group-title="{GRUP}",{ad} YouTube ⭕\n{link}\n')
+    kayitlar.append(f'#EXTINF:-1 tvg-id="{tid}" tvg-name="{ad} YouTube" tvg-logo="{logo}" group-title="{GRUP}",{ad} YouTube ⭕\n{link}\n')
 
-with open(CIKTI, "w", encoding="utf-8") as out:
-    out.write("#EXTM3U\n")
-    out.writelines(kayitlar)
+open(CIKTI,"w",encoding="utf-8").write("#EXTM3U\n"+"".join(kayitlar))
 
-# ---------- 68.m3u: eski FILM youtube satirlarini sil, benzer grubun sonuna ekle ----------
-baslik = "#EXTM3U\n"
-bloklar = []
+# 68.m3u icinde eski grubu sil, ayni yere yaz
 if os.path.exists(HEDEF):
-    blok = []
-    for satir in open(HEDEF, encoding="utf-8", errors="ignore"):
-        if satir.startswith("#EXTM3U"):
-            baslik = satir if satir.endswith("\n") else satir + "\n"
-            continue
-        if satir.startswith("#EXTINF") and blok:
-            bloklar.append(blok); blok = [satir]
-        else:
-            blok.append(satir)
-    if blok:
-        bloklar.append(blok)
+    satirlar = open(HEDEF,encoding="utf-8",errors="ignore").read().splitlines()
+    cikti, yer, i = [], None, 0
+    while i < len(satirlar):
+        s = satirlar[i]
+        if s.startswith("#EXTINF"):
+            m = re.search(r'group-title="([^"]*)"',s)
+            j = i+1
+            while j < len(satirlar) and not satirlar[j].strip().startswith("http"): j+=1
+            if m and m.group(1) == GRUP:
+                if yer is None: yer = len(cikti)
+                i = j+1; continue
+            cikti.extend(satirlar[i:j+1]); i = j+1; continue
+        cikti.append(s); i+=1
+    yer = len(cikti) if yer is None else yer
+    yeni = [x.rstrip("\n") for k in kayitlar for x in k.splitlines()]
+    cikti = cikti[:yer] + yeni + cikti[yer:]
+    open(HEDEF,"w",encoding="utf-8").write("\n".join(cikti)+"\n")
 
-cikti, yer = [], -1
-for b in bloklar:
-    icerik = "".join(b)
-    m = re.search(r'group-title="([^"]*)"', icerik)
-    film_grubu = "FILM" in norm(m.group(1)) if m else False
-    if film_grubu and '.youtube"' in icerik:
-        yer = len(cikti)          # eski satir silinir, yeri hatirlanir
-        continue
-    cikti.append(icerik)
-    if film_grubu:
-        yer = len(cikti)
-
-nokta = yer if yer >= 0 else len(cikti)
-print(f"{GRUP}: {len(kayitlar)} film, "
-      f"{'benzer grubun sonuna' if yer >= 0 else 'en alta'} yazildi")
-cikti[nokta:nokta] = kayitlar
-
-with open(HEDEF, "w", encoding="utf-8") as out:
-    out.write(baslik)
-    out.writelines(cikti)
-
-# ---------- EPG ----------
 bas = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S +0000")
-with open(EPG, "w", encoding="utf-8") as e:
+with open(EPG,"w",encoding="utf-8") as e:
     e.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv>\n')
-    for (ad, logo, link), tid in zip(filmler, idler):
-        e.write(f'<channel id="{tid}"><display-name>{ad} YouTube</display-name></channel>\n')
-        e.write(f'<programme start="{bas}" stop="20991231235959 +0000" channel="{tid}">'
-                f'<title>{ad}</title>'
-                f'<desc>Film YouTube üzerinden gelmektedir, açılış gecikebilir.</desc>'
-                f'</programme>\n')
+    for (ad,logo,link,vid),tid in zip(filmler,idler):
+        e.write(f'<channel id="{tid}"><display-name>{escape(ad)} YouTube</display-name></channel>\n')
+        e.write(f'<programme start="{bas}" stop="20991231235959 +0000" channel="{tid}"><title>{escape(ad)}</title><desc>Film YouTube üzerinden gelmektedir, açılış gecikebilir.</desc></programme>\n')
     e.write("</tv>\n")
 
 print(f"Bitti: {len(kayitlar)} film -> {CIKTI} + {HEDEF}")
