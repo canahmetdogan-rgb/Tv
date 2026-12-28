@@ -121,6 +121,8 @@ https://vmcdn.ciner.com.tr/ht/2021/04/04/A10396D37A061D57AAF85048641D73A6.m3u8
 https://vmcdn.ciner.com.tr/ht/2021/04/11/D475024E265A8873588117C4D057416F.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/showtv/iu/300x300/carpisma.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 ÇARPIŞMA (2018)",S01E01
 https://vmcdn.ciner.com.tr/ht/2019/01/08/05A87897D2601141228F85918D8E4713.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/showtv/iu/300x300/carpisma.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 ÇARPIŞMA (2018)",S01E02
+https://vmcdn.ciner.com.tr/ht/2018/12/01/CED331DCAA702729D87E41B5C06BE2C9.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/showtv/iu/300x300/carpisma.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 ÇARPIŞMA (2018)",S01E03
 https://vmcdn.ciner.com.tr/ht/2018/12/07/797551FDA98475F12A082F3E17B018C6.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/showtv/iu/300x300/carpisma.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 ÇARPIŞMA (2018)",S01E04
@@ -139,6 +141,8 @@ https://vmcdn.ciner.com.tr/ht/2019/02/08/8DFB715068126E7BEF89C654277FE246.m3u8
 https://vmcdn.ciner.com.tr/ht/2019/02/14/3132BCC9FB82895706A04E7064C6F432.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2019/02/22/E66E34A617B91AE9DAD9E1233350C07F_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 ÇARPIŞMA (2018)",S01E11
 https://vmcdn.ciner.com.tr/ht/2019/02/22/E66E34A617B91AE9DAD9E1233350C07F.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2019/03/01/8ED74A9189DEB1A64699E51B1201B39E_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 ÇARPIŞMA (2018)",S01E12
+https://vmcdn.ciner.com.tr/ht/2019/03/01/8ED74A9189DEB1A64699E51B1201B39E.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2019/03/09/6FEBF0D1A2A6648D315778347688173A_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 ÇARPIŞMA (2018)",S01E13
 https://vmcdn.ciner.com.tr/ht/2019/03/09/6FEBF0D1A2A6648D315778347688173A.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2019/03/21/4A933F3D70AD13360F3F98BFB9920ACA_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 ÇARPIŞMA (2018)",S01E14
@@ -277,6 +281,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_72
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_72926&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/1e9c43f24c188413d0c841f0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 BÖRÜ (2018)",S01E06
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_72774&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/showtv/iu/300x300/cukur.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 ÇUKUR (2017)",S01E01
+https://vmcdn.ciner.com.tr/ht/2024/03/29/79AF5D51F4EB949B61B8957EC71333C3.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/showtv/iu/300x300/cukur.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 ÇUKUR (2017)",S01E02
 https://vmcdn.ciner.com.tr/ht/2024/03/29/2712D43B83EA323892467C7A48EB1FAE.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/showtv/iu/300x300/cukur.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 ÇUKUR (2017)",S01E03
@@ -667,12 +673,16 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/5852_6f08/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/6099_6546/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb0cf45af1064b70a12.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E04
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/6327_3409/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb1cf45af1064b70a15.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E05
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/6544_5a19/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb1cf45af1064b70a18.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E06
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/6683_869f/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb1cf45af1064b70a1b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E07
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/6684_118f/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb1cf45af1064b70a1e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E08
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/7054_4fe5/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb2cf45af1064b70a21.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E09
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/7476_2e4d/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb2cf45af1064b70a24.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E10
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/8116_964f/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb2cf45af1064b70a27.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E11
@@ -683,6 +693,8 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/8842_7177/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/9500_7c5e/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb2cf45af1064b70a30.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E14
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/9481_8464/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb2cf45af1064b70a33.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E15
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/10056_015d/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb3cf45af1064b70a36.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E16
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/10057_0dc8/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb3cf45af1064b70a39.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E17
@@ -701,6 +713,8 @@ https://kanaldvod.duhnet.tv/S4/HLS_VOD/16736_064d/index.m3u8
 https://kanaldvod.duhnet.tv/S4/HLS_VOD/17241_426d/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb4cf45af1064b70a4e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E24
 https://kanaldvod.duhnet.tv/S4/HLS_VOD/17856_77cc/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb4cf45af1064b70a51.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E25
+https://kanaldvod.duhnet.tv/S4/HLS_VOD/19697_390d/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb4cf45af1064b70a54.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E26
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/20651_10d9/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb4cf45af1064b70a57.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E27
@@ -709,6 +723,8 @@ https://kanaldvod.duhnet.tv/S3/HLS_VOD/21590_305d/index.m3u8
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/24649_87ff/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb5cf45af1064b70a5d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E29
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/25583_e780/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb5cf45af1064b70a60.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E30
+https://kanaldvod.duhnet.tv/S3/HLS_VOD/26573_26d0/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb5cf45af1064b70a63.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E31
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/27906_c45a/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eeb5cf45af1064b70a66.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 GALİP DERVİŞ (2013)",S01E32
@@ -2611,6 +2627,8 @@ https://vmcdn.ciner.com.tr/ht/2022/10/04/95183CC5BE61488018B1BE6CB7D92942.m3u8
 https://vmcdn.ciner.com.tr/ht/2022/10/11/C244E679B7E2562C9731377DC83C5ED6.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/10/18/876712B252EE74C3A0D738C726A6A606_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BABA (2022)",S01E20
 https://vmcdn.ciner.com.tr/ht/2022/10/18/876712B252EE74C3A0D738C726A6A606.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/10/25/295073ABFB014102EA70E2CC21FA361C_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BABA (2022)",S01E21
+https://vmcdn.ciner.com.tr/ht/2022/10/25/295073ABFB014102EA70E2CC21FA361C.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/11/02/EF83996C3075A241FD389DDAD4FDD55C_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BABA (2022)",S01E22
 https://vmcdn.ciner.com.tr/ht/2022/11/02/EF83996C3075A241FD389DDAD4FDD55C.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/11/08/BFA42A264FE5B5F13E9ACF373229EDD8_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BABA (2022)",S01E23
@@ -2889,6 +2907,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_86
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_86348&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2020/11/06/0E9236463A4771F0CADBC40ABD1D1E0C_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E01
 https://vmcdn.ciner.com.tr/ht/2020/11/06/0E9236463A4771F0CADBC40ABD1D1E0C.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2020/11/12/759E68D2E6EE2282EB5DF1A282F529B2_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E02
+https://vmcdn.ciner.com.tr/ht/2020/11/12/759E68D2E6EE2282EB5DF1A282F529B2.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2020/11/19/8AC041F8FD52905AC8CD20ABDEA21FC0_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E03
 https://vmcdn.ciner.com.tr/ht/2020/11/19/8AC041F8FD52905AC8CD20ABDEA21FC0.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2020/11/27/39F7718DCC6EDE19CAD8C2C9BB8E1C1D_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E04
@@ -2909,10 +2929,14 @@ https://vmcdn.ciner.com.tr/ht/2021/01/14/E8BE8CA86A9F3FD77EC70D26AC0B8122.m3u8
 https://vmcdn.ciner.com.tr/ht/2021/01/21/9C5779922EBD1A1425BEFB0205E28755.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2021/01/28/7132FB71E2080F78C2286A8FFED5A3BF_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E12
 https://vmcdn.ciner.com.tr/ht/2021/01/28/7132FB71E2080F78C2286A8FFED5A3BF.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2021/02/04/8A43F8B54E1A82E249878E5EAEF701C8_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E13
+https://vmcdn.ciner.com.tr/ht/2021/02/04/8A43F8B54E1A82E249878E5EAEF701C8.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2021/02/11/A179E0B6F79B5343E96EB51157C3DB39_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E14
 https://vmcdn.ciner.com.tr/ht/2021/02/11/A179E0B6F79B5343E96EB51157C3DB39.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2021/02/18/7F4E97AA6349E48DFB5B4A1AEDC59B93_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E15
 https://vmcdn.ciner.com.tr/ht/2021/02/18/7F4E97AA6349E48DFB5B4A1AEDC59B93.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2021/02/25/5513BF70CDCB0F9670BEEB512F4B7DB9_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E16
+https://vmcdn.ciner.com.tr/ht/2021/02/25/5513BF70CDCB0F9670BEEB512F4B7DB9.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2021/03/04/A72688679E1F2F68BF35984F324833EF_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E17
 https://vmcdn.ciner.com.tr/ht/2021/03/04/A72688679E1F2F68BF35984F324833EF.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2021/03/11/C1DE8B8C233E7E9DBC0B28D7D1DCEAF2_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E18
@@ -4429,6 +4453,8 @@ https://kanaldvod.duhnet.tv/S8/HLS_VOD/56109_c0a4/index.m3u8
 https://kanaldvod.duhnet.tv/S8/HLS_VOD/56845_6689/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eebccf45af1064b70acd.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜLLERİN SAVAŞI (2014)",S01E16
 https://kanaldvod.duhnet.tv/S8/HLS_VOD/57517_a54c/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eebccf45af1064b70ad0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜLLERİN SAVAŞI (2014)",S01E17
+https://kanaldvod.duhnet.tv/S8/HLS_VOD/58125_d15a/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eebccf45af1064b70ad3.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜLLERİN SAVAŞI (2014)",S01E18
 https://kanaldvod.duhnet.tv/S8/HLS_VOD/58963_3030/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5467c12bf630991250549f11.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜLLERİN SAVAŞI (2014)",S01E19
@@ -4511,6 +4537,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/84820_b550/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/85421_bcf6/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/56508706ae7849187873b8f9.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜLLERİN SAVAŞI (2014)",S01E58
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/85905_8612/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/565c105a6ce43618d0cd3688.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜLLERİN SAVAŞI (2014)",S01E59
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/86368_fb5a/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/56615540ac1fe32914bbff7f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜLLERİN SAVAŞI (2014)",S01E60
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/86919_84d9/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/566c8fb26ce4361bf0a37245.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜLLERİN SAVAŞI (2014)",S01E61
@@ -4599,6 +4627,10 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/66211_9c71/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/66707_8061/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54eb21640f2ab8163c7aee98.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ULAN İSTANBUL (2014)",S01E35
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/67294_e4de/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54fdab61309cfb0da8710c7e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ULAN İSTANBUL (2014)",S01E37
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/68601_b723/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5506f3d4e50aa806b444e3b0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ULAN İSTANBUL (2014)",S01E38
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/69236_1ab4/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/551026f5f493b811088e2d45.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ULAN İSTANBUL (2014)",S01E39
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/69703_79f2/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eec0cf45af1064b70afd.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK AĞA (2014)",S01E01
@@ -4611,6 +4643,8 @@ https://kanaldvod.duhnet.tv/S5/HLS_VOD/33139_77be/index.m3u8
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/34115_b1cc/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eec1cf45af1064b70b09.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK AĞA (2014)",S01E05
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/35028_aac4/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eec1cf45af1064b70b0c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK AĞA (2014)",S01E06
+https://kanaldvod.duhnet.tv/S7/HLS_VOD/36001_0127/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eec1cf45af1064b70b0f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK AĞA (2014)",S01E07
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/36829_f003/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eec1cf45af1064b70b12.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KÜÇÜK AĞA (2014)",S01E08
@@ -4761,6 +4795,8 @@ https://kanaldvod.duhnet.tv/S7/HLS_VOD/45749_caeb/index.m3u8
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/46869_df40/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465effdcf45af1064b721ff.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KAYIP (2013)",S01E01
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/13957_dd09/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465effdcf45af1064b72202.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KAYIP (2013)",S01E02
+https://kanaldvod.duhnet.tv/S3/HLS_VOD/14466_672d/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465effdcf45af1064b72205.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KAYIP (2013)",S01E03
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/15284_d139/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465effdcf45af1064b72208.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KAYIP (2013)",S01E04
@@ -4917,6 +4953,8 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/6807_833e/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/7067_ce2d/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc6cf45af1064b71e4d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E18
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/7482_9730/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc7cf45af1064b71e50.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E19
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/8120_ebe0/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc7cf45af1064b71e53.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E20
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/8441_afeb/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efc7cf45af1064b71e56.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İNTİKAM (2013)",S01E21
@@ -5005,6 +5043,8 @@ https://kanaldvod.duhnet.tv/S3/HLS_VOD/21971_9f22/index.m3u8
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/25084_a340/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef4dcf45af1064b7152f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇALIKUŞU (2013)",S01E13
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/26032_e087/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef4ecf45af1064b71532.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇALIKUŞU (2013)",S01E14
+https://kanaldvod.duhnet.tv/S3/HLS_VOD/28567_313e/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef4ecf45af1064b71535.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇALIKUŞU (2013)",S01E15
 https://kanaldvod.duhnet.tv/S5/HLS_VOD/29836_a611/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465ef4ecf45af1064b71538.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇALIKUŞU (2013)",S01E16
@@ -5429,6 +5469,10 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/f7e8_255/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/fae6_447/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d3cf45af1064b73084.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E06
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/d548_237/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d4cf45af1064b73087.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E07
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/2f61_239/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d4cf45af1064b7308a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E08
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/7cd6_238/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d4cf45af1064b7308d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E09
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/1465_234/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d4cf45af1064b73090.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E10
@@ -5441,16 +5485,24 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/76ae_689/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/79ad_683/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d5cf45af1064b7309c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E14
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/9097_759/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d5cf45af1064b7309f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E15
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/3cf0_701/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d5cf45af1064b730a2.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E16
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/4278_600/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d5cf45af1064b730a5.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E17
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/23ec_594/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d6cf45af1064b730a8.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E18
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/f9e8_221/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d6cf45af1064b730ab.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E19
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/71c5_601/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d6cf45af1064b730ae.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E20
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/fc79_581/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d6cf45af1064b730b1.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E21
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/7b0d_580/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d6cf45af1064b730b4.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E22
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/1c23_254/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d6cf45af1064b730b7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E23
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/cde3_253/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d6cf45af1064b730ba.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E24
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/a816_251/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d7cf45af1064b730bd.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E25
@@ -5473,8 +5525,14 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/3b04_444/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/8465_248/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d9cf45af1064b730d8.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E34
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/72bd_240/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d9cf45af1064b730db.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E35
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/fe0c_241/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d9cf45af1064b730de.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E36
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/a574_479/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0dacf45af1064b730e1.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E37
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/388a_235/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0dacf45af1064b730e4.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E38
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/fc3e_236/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0dacf45af1064b730e7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E39
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/8f05_207/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0dbcf45af1064b730ea.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E40
@@ -5503,20 +5561,32 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/daf1_105/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/622e_470/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0decf45af1064b7310e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E52
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/24f6_468/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0dfcf45af1064b73111.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E53
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/d8fb_927/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0dfcf45af1064b73114.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E54
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/dc2b_1224/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0dfcf45af1064b73117.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E55
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/6ab1_1815/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0dfcf45af1064b7311a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E56
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/713d_1599/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0e0cf45af1064b7311d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E57
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/e06f_2134/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0e0cf45af1064b73120.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E58
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/c238_2551/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0e0cf45af1064b73123.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E59
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/66c0_2915/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0e0cf45af1064b73126.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E60
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/218d_3142/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0e1cf45af1064b73129.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E61
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/ed6f_3719/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0e1cf45af1064b7312c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E62
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/3972_6037/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0e1cf45af1064b7312f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E63
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/4231_8d96/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0e2cf45af1064b73132.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E64
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/4632_eeae/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0e2cf45af1064b73135.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E65
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/4978_bad8/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0e3cf45af1064b73138.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E66
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/5353_bd9c/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0e3cf45af1064b7313b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E67
@@ -5533,6 +5603,10 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/6767_0e0e/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/7002_a09b/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0e6cf45af1064b7314d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E73
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/7380_9a32/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0e6cf45af1064b73150.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E74
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/8048_8e73/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0e6cf45af1064b73153.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E75
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/8339_5c03/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0e7cf45af1064b73156.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E76
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/8751_3865/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0e7cf45af1064b73159.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KUZEY GÜNEY (2011) ⭐7.8",S01E77
@@ -5631,6 +5705,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/5c0a_597/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/a835_599/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f07bcf45af1064b72a90.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 UMUTSUZ EV KADINLARI (2011)",S01E31
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e136_684/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f07bcf45af1064b72a93.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 UMUTSUZ EV KADINLARI (2011)",S01E32
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/4e3f_605/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f07ccf45af1064b72a96.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 UMUTSUZ EV KADINLARI (2011)",S01E33
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/97bc_604/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f07ccf45af1064b72a99.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 UMUTSUZ EV KADINLARI (2011)",S01E34
@@ -7761,6 +7837,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/fa06_314/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/0017_319/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c3cf45af1064b72f91.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E04
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/4faa_372/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c3cf45af1064b72f94.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E05
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/b463_377/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c3cf45af1064b72f97.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E06
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/0390_378/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5e8b63d7e22601272cffbce2.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E07
@@ -7785,8 +7863,14 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/3a0b_732/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/b13f_1121/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c4cf45af1064b72fb5.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E17
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/6f0d_1125/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c4cf45af1064b72fb8.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E18
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/0675_1305/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c5cf45af1064b72fbb.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E19
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/72a6_1119/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c5cf45af1064b72fbe.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E20
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/e349_1307/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c5cf45af1064b72fc1.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E21
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/d3ce_1319/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c5cf45af1064b72fc4.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E22
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/a20b_1169/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c5cf45af1064b72fc7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E23
@@ -7801,8 +7885,16 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/628a_1357/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/6307_1378/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c6cf45af1064b72fd9.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E29
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/d586_1386/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c6cf45af1064b72fdc.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E30
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/a7bd_1397/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c7cf45af1064b72fdf.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E31
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e3c4_1405/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c7cf45af1064b72fe2.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E32
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/b54c_1414/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c7cf45af1064b72fe5.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E33
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/fb99_1420/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c7cf45af1064b72fe8.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E34
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/952e_1428/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c7cf45af1064b72feb.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E35
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e1f3_1441/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c7cf45af1064b72fee.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E36
@@ -7815,16 +7907,30 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/c575_1532/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/fe0a_1534/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c8cf45af1064b72ffa.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E40
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/52bd_1626/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c8cf45af1064b72ffd.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E41
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/6e5a_1628/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c9cf45af1064b73000.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E42
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/0fed_1631/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c9cf45af1064b73003.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E43
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/a602_1634/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0c9cf45af1064b73006.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E44
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/9706_1637/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cacf45af1064b73009.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E45
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/c967_1640/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cacf45af1064b7300c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E46
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/2d07_1785/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cacf45af1064b7300f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E47
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/78cd_1793/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cacf45af1064b73012.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E48
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/b04d_1804/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cbcf45af1064b73015.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E49
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/f6f1_1816/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cbcf45af1064b73018.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E50
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/63df_1820/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cbcf45af1064b7301b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E51
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/b243_1999/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cbcf45af1064b7301e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E52
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/f400_1832/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cbcf45af1064b73021.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E53
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/5c31_1876/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cccf45af1064b73024.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E54
@@ -7841,6 +7947,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/54a5_2366/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/f700_2368/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cdcf45af1064b73036.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E60
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/d214_2371/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cdcf45af1064b73039.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E61
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/ff98_2373/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cdcf45af1064b7303c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E62
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/0fbe_2376/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cdcf45af1064b7303f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E63
@@ -7855,12 +7963,16 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/398c_2557/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/bc6c_2559/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cecf45af1064b7304e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E68
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/6c8a_2561/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cfcf45af1064b73051.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E69
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/3cff_2563/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cfcf45af1064b73054.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E70
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/043c_2566/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0cfcf45af1064b73057.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E71
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/7aae_2568/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d0cf45af1064b7305a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E72
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/77f8_2570/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d0cf45af1064b7305d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E73
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/5923_8545/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d0cf45af1064b73060.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E74
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/05a6_2574/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0d0cf45af1064b73063.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FATMAGÜL ÜN SUÇU NE (2010) ⭐7.2",S01E75
@@ -8019,10 +8131,14 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/7a90_1392/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/0401_1401/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0ebcf45af1064b73195.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E17
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/1c75_1409/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0ebcf45af1064b73198.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E18
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/c9ca_1419/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0eccf45af1064b7319b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E19
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/1abf_1425/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0eccf45af1064b7319e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E20
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/20ac_1433/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0eccf45af1064b731a1.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E21
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/0900_1449/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0eccf45af1064b731a4.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E22
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/dfdc_1502/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0eccf45af1064b731a7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E23
@@ -8075,6 +8191,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/9f63_1038/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/f555_1037/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0efcf45af1064b731ef.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E48
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/d013_1036/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0f0cf45af1064b731f2.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E49
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/e354_1035/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0f0cf45af1064b731f5.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E50
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/28dd_992/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0f0cf45af1064b731f8.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E51
@@ -8109,6 +8227,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/7ba1_799/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/31a2_797/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0f3cf45af1064b73225.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E66
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/a37f_795/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0f3cf45af1064b73228.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E67
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/da4a_614/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0f3cf45af1064b7322b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E68
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/3685_611/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0f3cf45af1064b7322e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E69
@@ -8123,6 +8243,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/da82_615/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/10ed_452/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0f5cf45af1064b7323d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E74
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/1e9f_402/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0f5cf45af1064b73240.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E75
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/fc03_392/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0f5cf45af1064b73243.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E76
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/5b80_387/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0f5cf45af1064b73246.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E77
@@ -8165,6 +8287,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/0498_1219/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/20bc_1336/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0facf45af1064b7327f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E96
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/eea9_1598/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0facf45af1064b73282.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E97
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/c2aa_2029/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0fbcf45af1064b73285.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E98
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/98ae_2472/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0fbcf45af1064b73288.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E99
@@ -8181,6 +8305,8 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/979e_3928/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/4167_f790/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0fdcf45af1064b7329a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E105
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/4556_1ba0/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0fdcf45af1064b7329d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E106
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/4910_018e/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5e8b8eaee22601272cffbf75.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E107
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/5206_cb5c/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f0fecf45af1064b732a6.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E108
@@ -8207,6 +8333,8 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/8680_029a/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/9062_1a02/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f101cf45af1064b732c7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E119
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/9574_1b12/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f101cf45af1064b732ca.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÖYLE BİR GEÇER ZAMAN Kİ (2010)",S01E120
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/10220_46f8/index.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/ecac32934d4098ab12d16706.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İHANET (2010)",S01E01
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30239&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/f260d16d47c0b600435fce6d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 İHANET (2010)",S01E02
@@ -9271,22 +9399,12 @@ https://pixeldrain.com/api/file/fz57E9H7
 https://pixeldrain.com/api/file/gYCtxXD8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S02E06
 https://pixeldrain.com/api/file/X4VeacEZ
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S02E07
-https://pixeldrain.com/api/file/FwSMiGLo
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S02E08
 https://pixeldrain.com/api/file/chZXM9id
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S02E09
 https://pixeldrain.com/api/file/oXWZYPja
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S02E10
-https://pixeldrain.com/api/file/DNJB8qu7
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S02E12
-https://pixeldrain.com/api/file/58dAfSdt
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S02E13
-https://pixeldrain.com/api/file/AJz6XMEC
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S02E15
-https://pixeldrain.com/api/file/4qLB454P
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S02E18
-https://pixeldrain.com/api/file/vxDaQ5Dk
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S02E19
+https://pixeldrain.com/api/file/E8RjyYji
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S02E20
 https://pixeldrain.com/api/file/ZgngJhMj
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S02E21
@@ -9325,16 +9443,70 @@ https://pixeldrain.com/api/file/9Wo5hD2B
 https://pixeldrain.com/api/file/qaSmJZkk
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S03E15
 https://pixeldrain.com/api/file/pkz97NM2
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S03E16
+https://pixeldrain.com/api/file/AUQDkZ2Y
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S03E17
+https://pixeldrain.com/api/file/ugbDiamC
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S03E18
+https://pixeldrain.com/api/file/24xQmapa
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S03E19
+https://pixeldrain.com/api/file/Nb2YQBX2
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S03E20
+https://pixeldrain.com/api/file/CEzuAUrd
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S03E21
+https://pixeldrain.com/api/file/82yY5dut
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S03E22
+https://pixeldrain.com/api/file/HePy9aTi
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E01
+https://pixeldrain.com/api/file/L1cF6GLG
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E02
+https://pixeldrain.com/api/file/5k762Z3p
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E07
+https://pixeldrain.com/api/file/ZSD1o3of
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E09
+https://pixeldrain.com/api/file/DTN2wNHB
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E10
+https://pixeldrain.com/api/file/3EjMRark
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E11
+https://pixeldrain.com/api/file/J1nLQpPm
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E12
+https://pixeldrain.com/api/file/p8A77Dv7
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E13
+https://pixeldrain.com/api/file/XXzokcK4
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E14
 https://pixeldrain.com/api/file/MoLeS8Cq
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E15
+https://pixeldrain.com/api/file/i8qYudm8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E16
+https://pixeldrain.com/api/file/thgK8XzU
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E17
+https://pixeldrain.com/api/file/RrmdsTbL
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E18
 https://pixeldrain.com/api/file/QNjFbpLW
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E19
 https://pixeldrain.com/api/file/RDZvoaou
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E20
 https://pixeldrain.com/api/file/xhFDYQf3
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E21
+https://pixeldrain.com/api/file/dr19ycS4
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S04E22
+https://pixeldrain.com/api/file/hPrjhWc4
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S05E01
+https://pixeldrain.com/api/file/Aruhtuat
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S05E02
+https://pixeldrain.com/api/file/r6rhbKuN
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S05E06
+https://pixeldrain.com/api/file/GDHstdKr
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S05E07
+https://pixeldrain.com/api/file/Aew2Ztf9
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S05E08
+https://pixeldrain.com/api/file/bB41Paf5
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S05E09
+https://pixeldrain.com/api/file/4Ts2L2xG
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S05E10
 https://pixeldrain.com/api/file/9uweWofN
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S05E11
+https://pixeldrain.com/api/file/9S6t6NJv
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 FRİNGE (2008)",S05E12
 https://pixeldrain.com/api/file/1GpbyKMW
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54942487f493b80f4c2c19fe.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E01
@@ -9349,10 +9521,22 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/10963_6401/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/10967_0526/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54942896f493b80f4c2c1adb.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E06
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/10970_2fb8/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5494294cf493b80f4c2c1af6.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E07
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/10972_2712/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54942a02f493b80f4c2c1b12.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E08
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/10974_3966/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54942d34f493b80f4c2c1b2b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E09
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/10976_0346/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54942de9f493b80f4c2c1b36.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E10
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/10973_afce/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54942e5af493b80f4c2c1b3f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E11
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/10975_4cb3/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54942f10f493b80f4c2c1b47.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E12
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/10977_ae63/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54942fccf493b80f4c2c1b4d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E13
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/10979_b30e/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54943089f493b80f4c2c1b5b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E14
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/10982_f1c3/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/549430f5f493b80f4c2c1b63.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E15
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/10991_2640/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/549432dcf493b80f4c2c1b88.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E16
@@ -9363,14 +9547,26 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/10966_1f5e/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/10965_5e59/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/549436a3f493b80f4c2c1ba7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E19
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/10968_5d59/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54943786f493b80f4c2c1bae.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E20
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/10969_492e/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54943858f493b80f4c2c1bb4.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E21
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11020_3159/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/549438c1f493b80f4c2c1bba.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E22
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11019_6d12/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54943ae3f493b80f4c2c1bc0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E23
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11021_67d0/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54943b88f493b80f4c2c1bcd.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E24
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11022_f6b4/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54943cbbf493b80f4c2c1bec.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E25
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11026_d4b6/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54943db3f493b80f4c2c1bf5.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E26
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11023_f02f/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54943f8ff493b80f4c2c1c18.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E27
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11024_fab1/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54944061f493b80f4c2c1c1f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E28
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11025_9b9a/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/549440f2f493b80f4c2c1c26.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E29
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11027_2623/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5494416df493b80f4c2c1c2f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E30
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11028_8db5/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54944220f493b80f4c2c1c42.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E31
@@ -9387,8 +9583,12 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/11072_6e44/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11067_2b58/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54991ac6f493b818c0698d18.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E37
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11068_3f57/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54991bb2f493b818c0698d1c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E38
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11069_8dd3/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54991c47f493b818c0698d22.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E39
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11071_006e/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54991d72f493b818c0698d34.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E40
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11087_c516/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54991de4f493b818c0698d41.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E41
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11083_cb03/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54991e36f493b818c0698d4a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E42
@@ -9397,10 +9597,18 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/11084_4c64/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11085_e54e/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54991f11f493b818c0698d58.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E44
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11086_af47/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54991f80f493b818c0698d5e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E45
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11088_811a/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5499205df493b818c0698d6d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E46
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11094_b870/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/549920cbf493b818c0698d75.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E47
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11091_fbdd/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54992139f493b818c0698d7f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E48
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11101_9961/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54992197f493b818c0698d83.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E49
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11103_3122/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54992207f493b818c0698d88.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E50
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11104_c8ba/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54992265f493b818c0698d8f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E51
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11112_c8f0/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/549922c9f493b818c0698d95.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E52
@@ -9423,16 +9631,24 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/11175_4c8c/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11132_f44a/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/549926e6f493b818c0698de6.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E61
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11134_97bb/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54992736f493b818c0698def.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E62
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11133_478e/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5499279ff493b818c0698dfb.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E63
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11795_5b15/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/549927f1f493b818c0698e01.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E64
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11140_28d9/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54992856f493b818c0698e06.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E65
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11136_99b7/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54992898f493b818c0698e0e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E66
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11137_ad72/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/549928e8f493b818c0698e15.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E67
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11138_57df/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5499294df493b818c0698e1c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E68
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11139_518d/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54992994f493b818c0698e23.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E69
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11141_6963/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54992a22f493b818c0698e2d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E70
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11142_c0d6/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54992a65f493b818c0698e33.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ASİ (2007)",S01E71
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11143_238d/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465eebfcf45af1064b70ae8.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E230
@@ -9461,12 +9677,16 @@ https://kanaldvod.duhnet.tv/S8/HLS_VOD/62042_8440/index.m3u8
 https://kanaldvod.duhnet.tv/S8/HLS_VOD/62439_2f99/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54b7bf98f493b8357c6d24e0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E242
 https://kanaldvod.duhnet.tv/S8/HLS_VOD/63961_e46e/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54c1052ff493b81c58821273.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E243
+https://kanaldvod.duhnet.tv/S8/HLS_VOD/64559_bc55/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54ca54f4f493b80b48a1525f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E244
 https://kanaldvod.duhnet.tv/S8/HLS_VOD/65135_bc55/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54d37dbef493b821b4fc4cd6.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E245
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/65742_d039/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54dc87e0f630991d6009e1a0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E246
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/66391_f3f5/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54e64821f493b83444e447fa.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E247
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/66998_d540/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54ef7756f493b8373c65a32a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E248
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/67642_d540/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54f863b4e50aa92968db09a2.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E249
@@ -9505,6 +9725,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/81181_babb/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/82198_a2c2/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/56166d69a781b626b41ca9b7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E266
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/82738_af91/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/561fb2808685762be415273f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E267
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/83178_af91/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5628eaf061361f2ac436b494.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E268
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/83662_af91/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/56323bb2ae78492520bc271d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E269
@@ -9553,6 +9775,8 @@ https://kanaldvod.duhnet.tv/S4/HLS_VOD/95271_769b/index.m3u8
 https://kanaldvod.duhnet.tv/S4/HLS_VOD/95736_769b/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/57100a58ac1fe3185097c6f4.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E291
 https://kanaldvod.duhnet.tv/S9/HLS_VOD/96246_acfd/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5719c6d6ac1fe33cf87f75ad.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E292
+https://kanaldvod.duhnet.tv/S9/HLS_VOD/96727_e0fa/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/57221856ac1fe32adc96eeaa.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E293
 https://kanaldvod.duhnet.tv/S9/HLS_VOD/97232_2580/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/572ba2e68685761a0c59496f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E294
@@ -9561,6 +9785,8 @@ https://kanaldvod.duhnet.tv/S9/HLS_VOD/97712_12b7/index.m3u8
 https://kanaldvod.duhnet.tv/S9/HLS_VOD/98186_5f4b/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/573e0efd402011ffdc4a25e7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E296
 https://kanaldvod.duhnet.tv/S9/HLS_VOD/98601_bf7a/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5747644e4020118aac7e22ea.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E297
+https://kanaldvod.duhnet.tv/S9/HLS_VOD/99065_e2b7/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/57503932ae78491e604065be.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E298
 https://kanaldvod.duhnet.tv/S9/HLS_VOD/99503_d90f/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/57597a9461361f28d47a7b79.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 KURTLAR VADİSİ PUSU (2007)",S01E299
@@ -9751,6 +9977,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/7b68_323/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/8e23_589/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a041bf493b815c81f92a0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E05
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/1640_540/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a0454f493b815c81f92ab.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E06
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/a4f3_530/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a0513f493b815c81f92bf.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E07
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/159e_543/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a05f7f493b815c81f92d0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E08
@@ -9769,6 +9997,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/ee0c_673/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/f839_676/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a075bf493b815c81f9308.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E15
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/ebc0_675/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a0786f493b815c81f9312.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E16
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/c02e_1343/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a07b7f493b815c81f9317.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E17
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/3079_1345/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a07ecf493b815c81f931c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E18
@@ -9817,24 +10047,34 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/fb8e_1680/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/d2cb_1682/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a0f02f493b815c81f9402.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E40
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/156e_1684/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a0f35f493b815c81f9407.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E41
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/02ce_1888/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a0f60f493b815c81f940c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E42
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/d52b_2283/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a0f8af493b815c81f9410.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E43
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/17e5_1898/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a1002f493b815c81f9414.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E44
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/56e8_2284/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a102bf493b815c81f9418.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E45
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/e120_1907/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a1085f493b815c81f9422.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E47
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/4866_1927/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a10aef493b815c81f9427.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E48
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/5aa6_1937/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a10f0f493b815c81f942b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E49
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/680f_1942/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a1120f493b815c81f9431.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E50
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/3b8a_1946/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a1149f493b815c81f9436.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E51
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/400a_2012/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a1177f493b815c81f943b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E52
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/05cc_2008/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a11a3f493b815c81f943f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E53
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/6493_2010/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a11e4f493b815c81f944a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E54
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/7356_2021/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a1212f493b815c81f9450.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E55
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/5019_2015/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a1242f493b815c81f945b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E56
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/96ea_2017/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a1281f493b815c81f946f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E57
@@ -9865,6 +10105,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/14f3_2147/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/abcb_2150/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a3ffef97adb15f4de811a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E70
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/6109_2153/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a4067f97adb15f4de811f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E71
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/24d6_2155/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a4112f97adb15f4de8123.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E72
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/4334_2158/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546aee61f493b81768184ddc.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E73
@@ -9873,6 +10115,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/aaa0_2161/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/f334_2164/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546aeecff493b81768184de5.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E75
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/13ce_2166/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54665984f6309a10e0483657.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E77
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/fd14_2152/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546658b7f6309a10e0483624.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E78
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/c158_2160/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5466587ff6309a10e048361b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E79
@@ -9893,6 +10137,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/ce6e_2183/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/52d4_195/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546652aaf6309a10e048352b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E87
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/bda0_193/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54665287f6309a10e0483517.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E88
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/bbfa_190/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5466524af6309a10e0483511.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E89
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/1eaf_127/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54665200f6309a10e0483500.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 BİNBİR GECE (2006)",S01E90
@@ -10103,6 +10349,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/e145_3668/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/1f98_3659/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a1667f493b815c81f9525.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 IHLAMURLAR ALTINDA (2005)",S01E67
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/dea4_3661/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546a1691f493b815c81f952d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 IHLAMURLAR ALTINDA (2005)",S01E68
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/7d94_3663/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54666007f6309a10e0483782.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 IHLAMURLAR ALTINDA (2005)",S01E69
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/57dc_3665/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54665fc0f6309a10e048376f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 IHLAMURLAR ALTINDA (2005)",S01E70
@@ -10191,6 +10439,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/9533_2575/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/f7e5_2588/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5469d537f6309911408bb071.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜMÜŞ (2005)",S01E32
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/5b07_2589/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5469d50df6309911408bb06c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜMÜŞ (2005)",S01E33
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/5bb1_2590/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5469d4c1f6309911408bb067.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜMÜŞ (2005)",S01E34
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/40f8_2592/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5469d49af6309911408bb061.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜMÜŞ (2005)",S01E35
@@ -10217,12 +10467,16 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/e5dc_2603/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/15c5_2604/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5469cfcdf6309911408bb024.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜMÜŞ (2005)",S01E46
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/1258_2682/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5469cf9bf6309911408bb01e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜMÜŞ (2005)",S01E47
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/0fe4_2617/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5469cf6cf6309911408bb018.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜMÜŞ (2005)",S01E48
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/606c_2619/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5469cf1cf6309911408bb012.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜMÜŞ (2005)",S01E49
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/4900_b30f/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5469cee5f6309911408bb00c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜMÜŞ (2005)",S01E50
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/78e9_2626/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5469ce8cf6309911408bb006.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜMÜŞ (2005)",S01E51
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/c6ec_2620/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5469ce5df6309911408bb001.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜMÜŞ (2005)",S01E52
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/da7c_2622/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5469ce2cf6309911408baffb.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜMÜŞ (2005)",S01E53
@@ -10283,6 +10537,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/d6dc_2989/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/7c30_2993/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5469c1d9f630990a00ae4192.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜMÜŞ (2005)",S01E81
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/23f2_2973/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5469c1acf630990a00ae418d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜMÜŞ (2005)",S01E82
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/6d1b_2949/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5469c16ef630990a00ae4187.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜMÜŞ (2005)",S01E83
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/d309_2969/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5469bf26f630990a00ae4181.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 GÜMÜŞ (2005)",S01E84
@@ -10341,6 +10597,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_75
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_75809&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/549293bcf493b81bbc2e0bc2.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E01
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/a3d0_361/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492953ef493b81bbc2e0bc9.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E02
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/985d_363/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/549295e2f493b81bbc2e0bce.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E03
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/84d4_362/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/549296e0f493b81bbc2e0bd3.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E04
@@ -10373,6 +10631,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/e227_1475/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/2c9b_1477/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492a18af493b81bbc2e0c42.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E18
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/d059_1476/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492a293f493b81bbc2e0c46.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E19
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/72b4_1478/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492a32af493b81bbc2e0c4c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E20
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/abc7_1479/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492a396f493b81bbc2e0c53.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E21
@@ -10387,6 +10647,10 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/9134_1483/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/c9e9_1484/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492a61af493b81bbc2e0c6a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E26
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/72d8_1485/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492a692f493b81bbc2e0c70.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E27
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/836e_1487/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492a7a8f493b81bbc2e0c82.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E28
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/aade_1486/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492a811f493b81bbc2e0c96.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E29
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/58f7_1488/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5492a8a5f493b81bbc2e0c9f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E30
@@ -10425,6 +10689,10 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/f7c3_1740/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/ed21_1741/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/549953d5f493b818c06990fd.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E47
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/1849_1742/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54995648f493b818c0699113.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E48
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/6f6e_1744/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/549956d6f493b818c0699117.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E49
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/4209_1745/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54995731f493b818c069911c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E50
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/385a_1746/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5499578cf493b818c0699121.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HAZİRAN GECESİ (2004)",S01E51
@@ -10525,6 +10793,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/253c_3395/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/9554_3396/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/51125a5185f5df126469a2eb.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E37
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e860_3397/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/51125aeb85f5df126469a36a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E38
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/6919_3399/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/51125b9685f5df126469a3ec.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E39
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/1109_3402/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/51125cc085f5df126469a4d7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E40
@@ -10643,6 +10913,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/2038_1490/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/0ef9_1492/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3770f493b82fa4710161.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E03
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/82cc_1491/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f37b8f493b82fa4710164.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E04
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/2984_1493/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f37f8f493b82fa471016f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E05
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/a98c_1495/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f391bf493b82fa4710187.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E06
@@ -10653,6 +10925,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/648d_1650/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/86e7_1497/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3a2cf493b82fa47101a9.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E09
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/8cff_1498/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3a7bf493b82fa47101ac.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E10
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/c9bd_1500/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3accf493b82fa47101b1.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E11
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/38cc_1499/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f44c2f493b82fa471026a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E12
@@ -10695,6 +10969,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/db22_2185/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/db97_2186/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54772512ae784918cc3bd794.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E31
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/6b80_2190/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54772551ae784918cc3bd799.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E32
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/705f_2192/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54772584ae784918cc3bd79e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E33
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/4cd5_2195/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547725bcae784918cc3bd7a3.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E34
@@ -10705,10 +10981,14 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/98e5_2199/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/0fd7_2200/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54772654ae784918cc3bd7ae.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E37
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/3a50_2201/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547ef1b4f630990a30d64cb5.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E38
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/79bf_2202/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54772684ae784918cc3bd7b4.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E39
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/d563_2203/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547726bcae784918cc3bd7b7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E40
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/fc78_2205/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547ef102f630990a30d64ca7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E41
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/2198_2382/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547ef13df630990a30d64cac.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E42
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/bfa4_2384/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547ef16ef630990a30d64cb0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E43
@@ -10717,10 +10997,14 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/c493_2386/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/6029_2388/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547ef227f630990a30d64cbd.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E45
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/a14a_2392/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547ef2a3f630990a30d64cc4.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E46
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/16fe_2394/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547ef2e4f630990a30d64cc9.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E47
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/0632_2396/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547ef317f630990a30d64cce.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E48
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/1285_2398/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547ef34bf630990a30d64cd5.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E49
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/4225_2401/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547ef3d3f630990a30d64cda.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E50
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/648d_2404/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547ef4b6f630990a30d64cdf.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E51
@@ -10753,8 +11037,14 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/262f_2510/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/10a6_2511/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547f1efcf63099205cb7bd18.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E65
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/fc4f_2512/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547f1f3df63099205cb7bd1c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E66
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/d527_2542/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547f227ff63099205cb7bd21.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E67
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/7602_2813/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547f22b3f63099205cb7bd24.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E68
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/b49a_2545/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547f22e8f63099205cb7bd27.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E69
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/4d2b_2582/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547f2320f63099205cb7bd2a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E70
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/4752_2600/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547f234df63099205cb7bd2d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E71
@@ -10767,8 +11057,12 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/f1ab_2636/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/2591_2638/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5480260fe50aa82c9cf187af.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E75
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/10f1_2640/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5480264ee50aa82c9cf187b2.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E76
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/9f6e_2642/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5480269be50aa82c9cf187b5.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E77
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/b94e_2643/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/548027a7e50aa82c9cf187b8.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E78
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/e3c2_2644/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54802807e50aa82c9cf187bb.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E79
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/5b9e_3055/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/548029c0e50aa82c9cf187be.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E80
@@ -10783,6 +11077,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/d82a_2649/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/73ab_2650/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5480336df97adb17c072e640.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E85
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/0030_2651/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/548033aff97adb17c072e643.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E86
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/3a2a_2652/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/548033e5f97adb17c072e646.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E87
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/7ee2_2653/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5480341ef97adb17c072e649.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E88
@@ -10797,6 +11093,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/57ff_2657/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/ebcd_2673/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54803f28f97adb0a3020b463.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E93
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/5e75_2674/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54803f63f97adb0a3020b466.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E94
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/e7c0_2675/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54803facf97adb0a3020b469.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E95
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/61d6_2676/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54803fddf97adb0a3020b46c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E96
@@ -10809,6 +11107,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/2351_2679/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/49fa_2680/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5480415cf97adb0a3020b480.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E100
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/7787_2681/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/54804191f97adb0a3020b483.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E101
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/2b36_2781/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/548041c2f97adb0a3020b486.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E102
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/a507_2783/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5480420af97adb0a3020b489.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E103
@@ -10833,6 +11133,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/68b1_2723/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/9555_2725/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5480443ef97adb0a3020b4a7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E113
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/dfc2_2726/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5480446ff97adb0a3020b4aa.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E114
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/70db_2727/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/548044acf97adb0a3020b4ad.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E115
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/5d22_2728/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/548044dcf97adb0a3020b4b0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 SİHİRLİ ANNEM (2021)",S01E116
@@ -12535,6 +12837,8 @@ https://kanaldvod.duhnet.tv/S3/HLS_VOD/24407_2d32/index.m3u8
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/24411_7e7e/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546caffdf6309914d4a689d3.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 YARIM ELMA",S01E19
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/24412_fb06/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb029f6309914d4a689db.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 YARIM ELMA",S01E20
+https://kanaldvod.duhnet.tv/S3/HLS_VOD/24413_bcb8/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb26ef6309914d4a689e3.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 YARIM ELMA",S01E21
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/24448_8a3a/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dd31af63099099c5776d1.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 YARIM ELMA",S01E22
@@ -12787,6 +13091,8 @@ https://vmcdn.ciner.com.tr/ht/2022/02/14/E27C1ED35EF2E048C4E2351CA59C8A40.m3u8
 https://vmcdn.ciner.com.tr/ht/2022/02/21/F4B5AA1B2A554F42EF251EA9702DC7D3.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/03/04/471DC5AD04DF585BFF27E7D4ABDAE3B2_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 ÜÇ KURUŞ",S01E16
 https://vmcdn.ciner.com.tr/ht/2022/03/04/471DC5AD04DF585BFF27E7D4ABDAE3B2.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/03/07/C048956C7E6AF0F30209E2D9B2375623_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 ÜÇ KURUŞ",S01E17
+https://vmcdn.ciner.com.tr/ht/2022/03/07/C048956C7E6AF0F30209E2D9B2375623.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/03/15/1D3B47EAC4662D1E27F9AD85BDB934AE_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 ÜÇ KURUŞ",S01E18
 https://vmcdn.ciner.com.tr/ht/2022/03/15/1D3B47EAC4662D1E27F9AD85BDB934AE.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2022/03/21/B60AEADAB581F4C75F549DCAFC2876A6_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 😂 ÜÇ KURUŞ",S01E19
@@ -17885,12 +18191,22 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/b2c8_3251/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/b528_3247/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dec42f493b8081893d6da.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E14
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/df94_3248/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dec0bf493b8081893d6d7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E15
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/f897_3249/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546deb1cf493b8081893d6bf.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E16
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/8041_3250/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dea6af493b8081893d6b0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E17
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/6682_3252/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dea30f493b8081893d6a7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E18
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/bd9e_3259/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de9eff493b8081893d69f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E19
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/d8e1_3253/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de9a1f493b8081893d68c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E20
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/e566_3254/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de960f493b8081893d681.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E21
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/407d_3540/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de8eff493b8081893d668.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E22
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/2ef5_3373/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de8b1f493b8081893d660.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E23
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/5fb4_3374/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de87af493b8081893d654.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E24
@@ -17919,6 +18235,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/71de_3385/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/2569_3386/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de243f493b8081893d607.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E36
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e544_3508/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de1e2f493b8081893d600.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E37
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/144c_3388/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de180f493b8081893d5fb.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E38
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/42f7_3468/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de12cf493b8081893d5f4.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E39
@@ -17931,8 +18249,12 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/b9d5_3561/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/28ff_3560/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cba11f493b8058c890c65.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E43
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e4fa_3563/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb9caf493b8058c890c56.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E44
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/fba2_3565/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb989f493b8058c890c46.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E45
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/94ae_3567/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb953f493b8058c890c3e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E46
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/bea0_3575/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb91cf493b8058c890c32.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E47
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/d3aa_3576/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb8d7f493b8058c890c2c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E48
@@ -17949,12 +18271,18 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/be13_3593/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/93e1_3604/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb5b9f493b8058c890b84.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E55
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/b2c4_3599/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb562f493b8058c890b7d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E56
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/9e48_3601/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb3fef493b8058c890b76.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E57
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/b28f_3603/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb1a0f493b8058c890b37.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E58
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e0ea_3619/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb14af493b8058c890b23.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E59
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/00ca_3607/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb0fdf493b8058c890b12.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E60
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/3758_3609/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb0aaf493b8058c890afc.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E61
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/5c17_3640/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb051f493b8058c890ae7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E62
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/77076_a14d/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546caf2bf493b8058c890abe.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E63
@@ -17965,6 +18293,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/4701_3642/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/7b96_3691/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cae18f493b8058c890a9b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E66
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e8e8_3644/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cada1f493b8058c890a93.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E67
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/36bb_3645/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cacf3f493b8058c890a84.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E68
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/156a_3649/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cac79f493b8058c890a7c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E69
@@ -17975,8 +18305,12 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/ef4f_3712/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/2851_3692/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546ca877f493b8058c890a26.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E73
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/8f57_3693/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c9fd3f493b8058c8909ea.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E74
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/6e17_3694/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c9f8cf493b8058c8909e0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E75
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/d60f_3695/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c9f45f493b8058c8909d9.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E76
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/dad5_3710/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c9eeef493b8058c8909cd.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E77
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/71a8_3708/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546c9e55f493b8058c8909c6.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E78
@@ -18007,6 +18341,12 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/e7cc_3750/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/5fdb_3754/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b6749f493ba176857f96b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E91
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/19e1_3779/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b66edf493ba176857f962.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E92
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/2e4a_3780/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b50c2f493ba176857f81a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E93
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/3fa2_3781/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b506cf493ba176857f816.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E94
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/4051_3782/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b4f92f493ba176857f80f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E95
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/0dea_3790/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b4f45f493ba176857f808.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E96
@@ -18601,6 +18941,8 @@ https://kanaldvod.duhnet.tv/S3/HLS_VOD/13689_aa3b/index.m3u8
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/13716_7875/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b1023f493b81768184f8e.jpg" group-title="🔳◆ DİZİ 🌍 | 😂 DAMAT (2011)",S01E12
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/13720_5d3c/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b11b7f493b81768184f9f.jpg" group-title="🔳◆ DİZİ 🌍 | 😂 DAMAT (2011)",S01E14
+https://kanaldvod.duhnet.tv/S3/HLS_VOD/13722_69ce/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b11dbf493b81768184fa6.jpg" group-title="🔳◆ DİZİ 🌍 | 😂 DAMAT (2011)",S01E15
 https://kanaldvod.duhnet.tv/S3/HLS_VOD/13724_f31b/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b1228f493b81768184fad.jpg" group-title="🔳◆ DİZİ 🌍 | 😂 DAMAT (2011)",S01E16
@@ -18787,6 +19129,8 @@ https://kanaldvod.duhnet.tv/S3/HLS_VOD/14033_671f/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e873_275/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dc646f493b8081893d075.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E02
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/9c18_276/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dc686f493b8081893d07f.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E03
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/7eba_279/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dc6abf493b8081893d087.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E04
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/fb3a_286/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dc6d6f493b8081893d091.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E05
@@ -18825,6 +19169,12 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/dea0_945/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/5952_947/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dcc59f493b8081893d28b.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E23
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/cf52_950/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dcc86f493b8081893d291.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E24
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/1476_953/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dccb5f493b8081893d299.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E25
+https://kanaldvod.duhnet.tv/S4/HLS_VOD/18629_b125/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dccddf493b8081893d29f.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E26
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/c783_958/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dcdbff493b8081893d2ae.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E27
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/b164_959/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dcdeff493b8081893d2b4.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E28
@@ -18865,6 +19215,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/9ed0_1663/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/7c45_1664/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f21d7f493b82fa470ff7b.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E46
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/935c_1665/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f2205f493b82fa470ff82.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E47
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/6248_1970/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f222cf493b82fa470ff86.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E48
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/d43e_1667/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f2253f493b82fa470ff8b.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E49
@@ -18903,6 +19255,14 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/8138_1779/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e66f_1780/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3b25f493b82fa47101b6.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E66
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/3ee0_1784/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3b51f493b82fa47101be.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E67
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/09c5_1787/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3b73f493b82fa47101c4.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E68
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/e63e_1789/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3bb0f493b82fa47101ce.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E69
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/d130_1791/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3bdff493b82fa47101da.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E70
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/63a0_1794/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3c03f493b82fa47101e2.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E71
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/086b_2079/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3c27f493b82fa47101e5.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E72
@@ -18923,6 +19283,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/358b_2087/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/5920_2088/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3f43f493b82fa4710243.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E80
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e444_2090/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3f68f493b82fa4710248.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E81
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/3f0c_2091/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3f91f493b82fa471024e.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E82
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/7fdf_2092/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3fcef493b82fa4710256.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E83
@@ -18931,6 +19293,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/689f_2093/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/3716_2094/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f497af493b82fa471027f.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E85
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/2bbc_2255/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f49a0f493b82fa4710282.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E86
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/4467_2256/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f49e8f493b82fa4710288.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E87
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/f6b8_2257/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4a11f493b82fa471028e.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E88
@@ -18943,6 +19307,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/bfe3_2260/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/b94e_2295/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4b50f493b82fa47102ad.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E92
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/dcf4_2296/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4bcbf493b82fa47102be.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E93
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/0db4_2544/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4bf1f493b82fa47102c5.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E94
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/12fa_2303/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4c2ef493b82fa47102cc.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAVAK YELLERİ",S01E95
@@ -18997,6 +19363,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/2774_191/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/daf8_227/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f003cf45af1064b72244.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAYIP ŞEHİR",S01E06
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/f9e1_244/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f003cf45af1064b72247.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAYIP ŞEHİR",S01E07
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/82cb_205/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f003cf45af1064b7224a.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAYIP ŞEHİR",S01E08
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/0276_209/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f003cf45af1064b7224d.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAYIP ŞEHİR",S01E09
@@ -19017,6 +19385,10 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/dac9_1692/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/b688_1813/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f005cf45af1064b72265.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAYIP ŞEHİR",S01E17
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/471d_2389/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f005cf45af1064b72268.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAYIP ŞEHİR",S01E18
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/47b2_2752/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f005cf45af1064b7226b.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAYIP ŞEHİR",S01E19
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/e3a9_3003/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f006cf45af1064b7226e.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAYIP ŞEHİR",S01E20
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/ad29_3311/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f006cf45af1064b72271.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KAYIP ŞEHİR",S01E21
@@ -19097,6 +19469,8 @@ https://kanaldvod.duhnet.tv/S3/HLS_VOD/14590_6c71/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/5ea1_1536/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efcdcf45af1064b71ea4.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KANIT",S01E02
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/f19d_1538/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efcdcf45af1064b71ea7.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KANIT",S01E03
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/3f12_1539/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efcdcf45af1064b71eaa.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KANIT",S01E04
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/3127_1541/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efcdcf45af1064b71ead.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KANIT",S01E06
@@ -19149,6 +19523,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/ca2f_1688/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/006a_1691/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efd2cf45af1064b71ef2.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KANIT",S01E30
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/034b_1323/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efd2cf45af1064b71ef5.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KANIT",S01E31
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/30aa_1321/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efd2cf45af1064b71ef8.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KANIT",S01E32
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/518a_1314/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465efd2cf45af1064b71efb.jpg" group-title="🔳◆ DİZİ ❓ | ❓ KANIT",S01E33
@@ -19553,6 +19929,8 @@ https://kanaldvod.duhnet.tv/S3/HLS_VOD/14180_a54d/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/f65d_355/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547dcd44f493b81954660430.jpg" group-title="🔳◆ DİZİ ❓ | ❓ HIRSIZ",S01E02
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/3809_357/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547dcd11f493b8195466042b.jpg" group-title="🔳◆ DİZİ ❓ | ❓ HIRSIZ",S01E03
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/ad41_356/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547dccdff493b81954660425.jpg" group-title="🔳◆ DİZİ ❓ | ❓ HIRSIZ",S01E04
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/d8c8_368/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547dcc80f493b8195466041f.jpg" group-title="🔳◆ DİZİ ❓ | ❓ HIRSIZ",S01E05
@@ -19579,6 +19957,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/0abb_928/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/b763_929/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547dc6d0f493b819546603de.jpg" group-title="🔳◆ DİZİ ❓ | ❓ HIRSIZ",S01E16
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/ce32_1193/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547dc69af493b819546603db.jpg" group-title="🔳◆ DİZİ ❓ | ❓ HIRSIZ",S01E17
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/40bd_1513/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547dc659f493b819546603d8.jpg" group-title="🔳◆ DİZİ ❓ | ❓ HIRSIZ",S01E18
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/8184_1201/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547dc619f493b819546603d5.jpg" group-title="🔳◆ DİZİ ❓ | ❓ HIRSIZ",S01E19
@@ -19641,6 +20021,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/3431_2073/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/321c_2075/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547db375f493b81954660375.jpg" group-title="🔳◆ DİZİ ❓ | ❓ HIRSIZ",S01E48
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/0277_2076/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547db339f493b81954660372.jpg" group-title="🔳◆ DİZİ ❓ | ❓ HIRSIZ",S01E49
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/a764_2077/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/547db301f493b8195466036f.jpg" group-title="🔳◆ DİZİ ❓ | ❓ HIRSIZ",S01E50
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/c529_2078/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f2963f493b82fa47100f3.jpg" group-title="🔳◆ DİZİ ❓ | ❓ TADIMIZ KAÇMASIN",S01E01
@@ -19655,6 +20037,8 @@ https://kanaldvod.duhnet.tv/S7/HLS_VOD/36996_0b3d/index.m3u8
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/36995_3b45/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f2847f493b82fa47100de.jpg" group-title="🔳◆ DİZİ ❓ | ❓ TADIMIZ KAÇMASIN",S01E06
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/37000_8405/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f27bbf493b82fa47100db.jpg" group-title="🔳◆ DİZİ ❓ | ❓ TADIMIZ KAÇMASIN",S01E07
+https://kanaldvod.duhnet.tv/S7/HLS_VOD/37003_78ff/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f277af493b82fa47100d7.jpg" group-title="🔳◆ DİZİ ❓ | ❓ TADIMIZ KAÇMASIN",S01E08
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/36999_9230/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f2742f493b82fa47100d3.jpg" group-title="🔳◆ DİZİ ❓ | ❓ TADIMIZ KAÇMASIN",S01E09

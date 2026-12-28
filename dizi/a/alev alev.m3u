@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2020/11/06/0E9236463A4771F0CADBC40ABD1D1E0C_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E01
 https://vmcdn.ciner.com.tr/ht/2020/11/06/0E9236463A4771F0CADBC40ABD1D1E0C.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2020/11/12/759E68D2E6EE2282EB5DF1A282F529B2_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E02
+https://vmcdn.ciner.com.tr/ht/2020/11/12/759E68D2E6EE2282EB5DF1A282F529B2.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2020/11/19/8AC041F8FD52905AC8CD20ABDEA21FC0_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E03
 https://vmcdn.ciner.com.tr/ht/2020/11/19/8AC041F8FD52905AC8CD20ABDEA21FC0.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2020/11/27/39F7718DCC6EDE19CAD8C2C9BB8E1C1D_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E04
@@ -21,10 +23,14 @@ https://vmcdn.ciner.com.tr/ht/2021/01/14/E8BE8CA86A9F3FD77EC70D26AC0B8122.m3u8
 https://vmcdn.ciner.com.tr/ht/2021/01/21/9C5779922EBD1A1425BEFB0205E28755.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2021/01/28/7132FB71E2080F78C2286A8FFED5A3BF_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E12
 https://vmcdn.ciner.com.tr/ht/2021/01/28/7132FB71E2080F78C2286A8FFED5A3BF.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2021/02/04/8A43F8B54E1A82E249878E5EAEF701C8_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E13
+https://vmcdn.ciner.com.tr/ht/2021/02/04/8A43F8B54E1A82E249878E5EAEF701C8.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2021/02/11/A179E0B6F79B5343E96EB51157C3DB39_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E14
 https://vmcdn.ciner.com.tr/ht/2021/02/11/A179E0B6F79B5343E96EB51157C3DB39.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2021/02/18/7F4E97AA6349E48DFB5B4A1AEDC59B93_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E15
 https://vmcdn.ciner.com.tr/ht/2021/02/18/7F4E97AA6349E48DFB5B4A1AEDC59B93.m3u8
+#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2021/02/25/5513BF70CDCB0F9670BEEB512F4B7DB9_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E16
+https://vmcdn.ciner.com.tr/ht/2021/02/25/5513BF70CDCB0F9670BEEB512F4B7DB9.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2021/03/04/A72688679E1F2F68BF35984F324833EF_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E17
 https://vmcdn.ciner.com.tr/ht/2021/03/04/A72688679E1F2F68BF35984F324833EF.m3u8
 #EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2021/03/11/C1DE8B8C233E7E9DBC0B28D7D1DCEAF2_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ALEV ALEV (2020)",S01E18
