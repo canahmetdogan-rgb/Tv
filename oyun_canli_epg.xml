@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv>
-<channel id="serkanguzelazraaselkizinidovmeyentorunun.youtube"><display-name>Serkan Güzel Azra Asel Kızını Dövmeyen Torununu Erken Sever Hacel Obas YouTube</display-name></channel>
-<programme start="20261228061147 +0000" stop="20991231235959 +0000" channel="serkanguzelazraaselkizinidovmeyentorunun.youtube"><title>Serkan Güzel Azra Asel Kızını Dövmeyen Torununu Erken Sever Hacel Obas</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<channel id="ismailgurcuasellemidenankoredusmusuz.youtube"><display-name>İsmail Gürcü Asel Lemide Nanköre Düsmüsüz YouTube</display-name></channel>
+<programme start="20261228083318 +0000" stop="20991231235959 +0000" channel="ismailgurcuasellemidenankoredusmusuz.youtube"><title>İsmail Gürcü Asel Lemide Nanköre Düsmüsüz</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<channel id="caglarakkayatutkuaselbirdostbahceyeektim.youtube"><display-name>Caglar Akkaya Tutku Asel Bir Dost Bahceye Ektim YouTube</display-name></channel>
+<programme start="20261228083318 +0000" stop="20991231235959 +0000" channel="caglarakkayatutkuaselbirdostbahceyeektim.youtube"><title>Caglar Akkaya Tutku Asel Bir Dost Bahceye Ektim</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<channel id="gercekyuzunugoremedimkirmizimotorsarimel.youtube"><display-name>Gercek Yüzünü Göremedim Kırmızı Motor Sarı Melek Karaca YouTube</display-name></channel>
+<programme start="20261228083318 +0000" stop="20991231235959 +0000" channel="gercekyuzunugoremedimkirmizimotorsarimel.youtube"><title>Gercek Yüzünü Göremedim Kırmızı Motor Sarı Melek Karaca</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<channel id="beratalkisazraomrumuyedindoymuyon.youtube"><display-name>Berat Alkış Azra Ömrümü Yedin Doymuyon YouTube</display-name></channel>
+<programme start="20261228083318 +0000" stop="20991231235959 +0000" channel="beratalkisazraomrumuyedindoymuyon.youtube"><title>Berat Alkış Azra Ömrümü Yedin Doymuyon</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 </tv>
