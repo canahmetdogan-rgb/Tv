@@ -30,7 +30,7 @@ jobs:
         run: |
           git config user.name "MIRTI68 Bot"
           git config user.email "bot@mirti68.local"
-          git pull --rebase
+          git pull --rebase origin main
 
       - uses: actions/setup-python@v5
         with:
@@ -57,6 +57,7 @@ jobs:
             echo "Repo'daki cookies.txt kullanilacak: $(wc -c < cookies.txt) byte"
           else
             echo "UYARI: cookies yok"
+            touch cookies.txt
           fi
 
       - name: Playlist oluştur
@@ -65,7 +66,7 @@ jobs:
       - name: Commit at
         run: |
           rm -f cookies.txt
-          git add -A -- '*.m3u'
+          git add -A -- '*.m3u' '**/*.m3u'
           if git diff --cached --quiet; then
             echo "Degisiklik yok"
             exit 0
@@ -73,12 +74,12 @@ jobs:
           git status --short
           git commit -m "Playlist guncellendi"
           for i in 1 2 3; do
-            if git push; then
+            if git push origin main; then
               echo "Push tamam"
               exit 0
             fi
             echo "Push olmadi, rebase yapip tekrar deniyorum: $i"
-            git pull --rebase
+            git pull --rebase origin main
           done
           echo "Push 3 denemede de olmadi"
           exit 1
