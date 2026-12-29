@@ -18,10 +18,10 @@ AKTARIMLAR = [
         "kalan_grup": "🔲◆ FILM | SERİ FİLMLER ⭕",
     },
     {
-        "kaynak_url": "",
-        "kaynak_grup": "",
+        "kaynak_url": "https://iptv.canahmetdogan.workers.dev/get.php?username=mirti&password=mirti3468",
+        "kaynak_grup": "Turkey - Belgesel",
         "aranacak": "",
-        "hedef_grup": " ",
+        "hedef_grup": "🟫◆  BELGESEL 🏔️",
         "hedef_logo": "",
         "ek_kod": "ᴴᴰ⭕",
         "grup_onek": True,
