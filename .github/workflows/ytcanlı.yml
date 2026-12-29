@@ -1,0 +1,56 @@
+name: YT CANLI GUNCELLE
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yt-canli
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repo cek
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Guncel hali al
+        run: git pull --rebase
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: yt-dlp kur
+        run: pip install -U yt-dlp
+
+      - name: Deno kur
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
+      - name: Kanallari guncelle
+        run: python yt_canli.py
+        env:
+          YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
+
+      - name: Commit ve push
+        run: |
+          git config user.name "MIRTI68 Bot"
+          git config user.email "bot@mirti68.local"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Degisiklik yok"
+            exit 0
+          fi
+          git commit -m "yt canli guncelle"
+          git pull --rebase
+          git push
