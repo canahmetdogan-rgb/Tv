@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f5590f493b82fa4710392.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E01
-https://kanaldvod.duhnet.tv/S7/HLS_VOD/39523_c551/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f555bf493b82fa471038c.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E02
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/39525_f2c6/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f5521f493b82fa4710389.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E03
@@ -17,14 +15,8 @@ https://kanaldvod.duhnet.tv/S7/HLS_VOD/39530_2a8d/index.m3u8
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/39526_23f8/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4f71f493b82fa4710328.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E09
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/39532_5565/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4f30f493b82fa4710321.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E10
-https://kanaldvod.duhnet.tv/S7/HLS_VOD/39528_2250/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4ef9f493b82fa4710317.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E11
-https://kanaldvod.duhnet.tv/S7/HLS_VOD/39533_d123/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4ea9f493b82fa471030e.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E12
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/39531_cfc1/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4e74f493b82fa4710307.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E13
-https://kanaldvod.duhnet.tv/S7/HLS_VOD/39534_36ac/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4e41f493b82fa4710300.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E14
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/39535_0b68/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4e0ff493b82fa47102f9.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E15
@@ -53,17 +45,11 @@ https://kanaldvod.duhnet.tv/S7/HLS_VOD/39672_c7e2/index.m3u8
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/39675_07ea/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4acdf493b82fa471029b.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E27
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/39674_bd6f/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4a95f493b82fa4710297.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E28
-https://kanaldvod.duhnet.tv/S7/HLS_VOD/39676_042f/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4a5cf493b82fa4710291.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E29
-https://kanaldvod.duhnet.tv/S7/HLS_VOD/39673_8fcc/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4a0df493b82fa471028b.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E30
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/39681_f63b/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f49c6f493b82fa4710285.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E31
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/39678_c237/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f4976f493b82fa471027b.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E32
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/39677_ec1a/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f492ff493b82fa4710277.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E33
-https://kanaldvod.duhnet.tv/S7/HLS_VOD/39679_bbb7/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546f3ba8f493b82fa47101c9.jpg" group-title="🔳◆ DİZİ 🌍 | 🎭 SAHRA (2018)",S01E34
 https://kanaldvod.duhnet.tv/S7/HLS_VOD/39682_c7d2/index.m3u8

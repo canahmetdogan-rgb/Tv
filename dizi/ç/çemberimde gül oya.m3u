@@ -1,18 +1,12 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/511124961ba1cb110cd88882.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E01
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/71aa_3234/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/511125591ba1cb110cd88940.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E02
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/ad20_3227/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/511125f21ba1cb110cd889db.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E03
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/3afb_3228/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5112074585f5df0f28e92c5a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E04
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/9a02_3229/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/511207be85f5df0f28e92c76.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E05
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/d812_3230/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5112085c85f5df0f28e92c9b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E06
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/1d88_3231/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/511208d485f5df0f28e92cbd.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E07
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/e3a3_3232/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5112099c85f5df0f28e92cf4.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E08
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/f7b0_3233/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/51120a2485f5df0f28e92d1f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E09
@@ -23,10 +17,6 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/9939_3244/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/7db2_3265/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/51120be185f5df0f28e92d94.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E12
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/0014_3267/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/51120ccb85f5df0f28e92dd2.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E13
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/715e_3273/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/51120e7b85f5df0f28e92e3e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E14
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/1799_3268/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/511211ad85f5df0f28e92f5b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E15
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/042b_3269/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5112118b85f5df0f28e92f48.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E16
@@ -51,8 +41,6 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/a24c_3371/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/f90a_3366/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5112527a85f5df1264699df4.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E26
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/c4cd_3367/index.m3u8
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/511252d985f5df1264699e1e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E27
-https://kanaldvod.duhnet.tv/S1/HLS_VOD/d66d_3368/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5112536985f5df1264699e64.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E28
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/0a1f_3369/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/511253ea85f5df1264699e9d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 ÇEMBERİMDE GÜL OYA (2004)",S01E29
