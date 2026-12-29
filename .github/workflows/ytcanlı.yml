@@ -40,7 +40,7 @@ jobs:
       - name: Kanallari guncelle
         run: python yt_canli.py
         env:
-          YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
+          YOUTUBE_COOKIES: ${{ secrets.YT_COOKIES }}
 
       - name: Commit ve push
         run: |
