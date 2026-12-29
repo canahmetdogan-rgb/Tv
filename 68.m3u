@@ -342,6 +342,7 @@ http://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2307/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TR:Show TV HD" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/04fb743d-4a72-4907-8c54-f53b72c3600a.png" group-title="🟨◆ ULUSALᴴᴰ⭕",SHOW TV ⭕
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
 #EXTINF:0 group-title="🟨◆ ULUSALᴴᴰ⭕" tvg-id="9801" tvg-logo="http://epg.one/img2/9801.png" tvg-rec="3",NOW FHD ⭕
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2309/index.m3u8
 #EXTINF:0 group-title="🟨◆ ULUSALᴴᴰ⭕" tvg-id="9801" tvg-logo="http://epg.one/img2/9801.png" tvg-rec="0",NOW HD ⭕
@@ -1481,6 +1482,8 @@ http://pro.netmos.ovh:7355/live/31599265557939220/U09ZEDdu@6X!PeD/240625.ts
 http://pro.netmos.ovh:7355/live/31599265557939220/U09ZEDdu@6X!PeD/273465.ts
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdgjhAZWgL9hCPlRfE-gpDFyeCeXp9NNrHNVL8Fi5Fw&s=10" group-title="🟩◆  beIN SPORTS 🇸🇦⚽",TOD-TV 1 enc://v1.XLuzZWrb521tyUMaUXOE2w.CD-CXVTY3WqUF0Wu.gObOsrHrxqULU_kSQt6vrFhSuI9bZR-VxXtcwawlqSZ4F4AtPJd4yJ1LjI8McguTzbFxM_Egj60BRUPPXmTVLZGWWF1KhZQakm-5sqQJRCmYazY06mw 2⭕
 https://ez.romera.site/coren/index.m3u8
+enc://v1.MkmwRHn0CKOZtqCys8bgaQ.xDZlaXIyCgvQS_1R.4b-m841r8FYuRuVMym105T2yZBfW4wjsU7L8zDzXwccr9s_3OHkNaK94Q_E7NVL0TVfnjiRKRlkz9ebnBHNtlntITLgoGg5ZSLFb3Sl128s
+enc://v1.i0iAd9XUiJ6TXCDjIXropQ.xkdyP_PkXfJK7mqL.uFHP-Fz0cfJ1jTBAfz1leaZyvXrXHG3ZRqnKqquHRS7zkoyi1wZADalGhTxCoGf1hQHBDB93MGBWB0lEcv4x3F_tYmT4Lht2_wq4RfqHMSuj6PDlCw
 #EXTINF:-1 tvg-id="SÖZCÜ TV" tvg-name="SZC TV" group-title="🟦◆ HABER 📰",ÖZLEM GÜRSES▶️
 https://mirti68.alwaysdata.net/yt/stream.php?c=ozlemgurses
 #EXTINF:-1 tvg-id="SÖZCÜ TV" tvg-logo="https://yt3.googleusercontent.com/mcixXXsJmGR2P3tnsSAyvBzWwr9A-YFD0lGxMpDIVUyQBGt5aKWlzZrkrN2qDqcRepiAeHXANg=s160-c-k-c0x00ffffff-no-rj" group-title="🟦◆ HABER 📰",HALK TELEVİZYONU▶️
@@ -2230,74 +2233,6 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1471702&ext
 http://1040.7409182.xyz:80/Sesar/5pzVF33Pdb/663586
 #EXTINF:-1 group-title="⬛◆  SİNEMA  🎬",Filmbox
 http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/66460
-#EXTINF:-1 tvg-id="aski-memnu" group-title="🔳◆ DİZİ | YOUTUBE",ASKİ MEMNU ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/aski-memnu.m3u8
-#EXTINF:-1 tvg-id="behzatc" group-title="🔳◆ DİZİ | YOUTUBE",BEHZATC ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/behzatc.m3u8
-#EXTINF:-1 tvg-id="bizimkiler" group-title="🔳◆ DİZİ | YOUTUBE",BİZİMKİLER ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/bizimkiler.m3u8
-#EXTINF:-1 tvg-id="cennet-mahallesi" group-title="🔳◆ DİZİ | YOUTUBE",CENNET MAHALLESİ ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/cennet-mahallesi.m3u8
-#EXTINF:-1 tvg-id="cicek-taksi" group-title="🔳◆ DİZİ | YOUTUBE",CİCEK TAKSİ ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/cicek-taksi.m3u8
-#EXTINF:-1 tvg-id="dirilis-ertugrul" group-title="🔳◆ DİZİ | YOUTUBE",DİRİLİS ERTUGRUL ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/dirilis-ertugrul.m3u8
-#EXTINF:-1 tvg-id="emret-komutanim" group-title="🔳◆ DİZİ | YOUTUBE",EMRET KOMUTANİM ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Emret-komutanim.m3u8
-#EXTINF:-1 tvg-id="fatmagul" group-title="🔳◆ DİZİ | YOUTUBE",FATMAGUL ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Fatmagul.m3u8
-#EXTINF:-1 tvg-id="feriha" group-title="🔳◆ DİZİ | YOUTUBE",FERİHA ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Feriha.m3u8
-#EXTINF:-1 tvg-id="gonul-dagi" group-title="🔳◆ DİZİ | YOUTUBE",GONUL DAGİ ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/gonul-dagi.m3u8
-#EXTINF:-1 tvg-id="guldur-guldur" group-title="🔳◆ DİZİ | YOUTUBE",GULDUR GULDUR ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/guldur-guldur.m3u8
-#EXTINF:-1 tvg-id="guller-gunahlar" group-title="🔳◆ DİZİ | YOUTUBE",GULLER GUNAHLAR ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/guller-gunahlar.m3u8
-#EXTINF:-1 tvg-id="hzyusuf" group-title="🔳◆ DİZİ | YOUTUBE",HZYUSUF ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/hzyusuf.m3u8
-#EXTINF:-1 tvg-id="kiralik-ask" group-title="🔳◆ DİZİ | YOUTUBE",KİRALİK ASK ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/kiralik-ask.m3u8
-#EXTINF:-1 tvg-id="kismetse-olur" group-title="🔳◆ DİZİ | YOUTUBE",KİSMETSE OLUR ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/kismetse-olur.m3u8
-#EXTINF:-1 tvg-id="kizilcik-serbeti" group-title="🔳◆ DİZİ | YOUTUBE",KİZİLCİK SERBETİ ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/kizilcik-serbeti.m3u8
-#EXTINF:-1 tvg-id="kurtlar-vadisi-pusu" group-title="🔳◆ DİZİ | YOUTUBE",KURTLAR VADİSİ PUSU ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/kurtlar-vadisi-pusu.m3u8
-#EXTINF:-1 tvg-id="kuzey-guney" group-title="🔳◆ DİZİ | YOUTUBE",KUZEY GUNEY ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/kuzey-guney.m3u8
-#EXTINF:-1 tvg-id="leyla-ile-mecnun" group-title="🔳◆ DİZİ | YOUTUBE",LEYLA İLE MECNUN ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/leyla-ile-mecnun.m3u8
-#EXTINF:-1 tvg-id="muhafiz" group-title="🔳◆ DİZİ | YOUTUBE",MUHAFİZ ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Muhafiz.m3u8
-#EXTINF:-1 tvg-id="muhtesem-yuzyil" group-title="🔳◆ DİZİ | YOUTUBE",MUHTESEM YUZYİL ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/muhtesem-yuzyil.m3u8
-#EXTINF:-1 tvg-id="sakarya-firat" group-title="🔳◆ DİZİ | YOUTUBE",SAKARYA FİRAT ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/sakarya-firat.m3u8
-#EXTINF:-1 tvg-id="seksenler" group-title="🔳◆ DİZİ | YOUTUBE",SEKSENLER ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/seksenler.m3u8
-#EXTINF:-1 tvg-id="sifir-bir" group-title="🔳◆ DİZİ | YOUTUBE",SİFİR BİR ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/sifir-bir.m3u8
-#EXTINF:-1 tvg-id="sihirli-annem" group-title="🔳◆ DİZİ | YOUTUBE",SİHİRLİ ANNEM ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/sihirli-annem.m3u8
-#EXTINF:-1 tvg-id="sokagin-cocuklari" group-title="🔳◆ DİZİ | YOUTUBE",SOKAGİN COCUKLARİ ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/sokagin-cocuklari.m3u8
-#EXTINF:-1 tvg-id="son-yaz" group-title="🔳◆ DİZİ | YOUTUBE",SON YAZ ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/son-yaz.m3u8
-#EXTINF:-1 tvg-id="soz-dizi" group-title="🔳◆ DİZİ | YOUTUBE",SOZ DİZİ ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/soz-dizi.m3u8
-#EXTINF:-1 tvg-id="tasacak-bu-deniz" group-title="🔳◆ DİZİ | YOUTUBE",TASACAK BU DENİZ ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/tasacak-bu-deniz.m3u8
-#EXTINF:-1 tvg-id="tolgshow" group-title="🔳◆ DİZİ | YOUTUBE",TOLGSHOW ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Tolgshow.m3u8
-#EXTINF:-1 tvg-id="yalan-dunya" group-title="🔳◆ DİZİ | YOUTUBE",YALAN DUNYA ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/yalan-dunya.m3u8
-#EXTINF:-1 tvg-id="yaprak-dokumu" group-title="🔳◆ DİZİ | YOUTUBE",YAPRAK DOKUMU ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/yaprak-dokumu.m3u8
-#EXTINF:-1 tvg-id="yedi-numara" group-title="🔳◆ DİZİ | YOUTUBE",YEDİ NUMARA ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/yedi-numara.m3u8
-#EXTINF:-1 tvg-id="zengin-kiz" group-title="🔳◆ DİZİ | YOUTUBE",ZENGİN KİZ ⭕▶
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/zengin-kiz.m3u8
 #EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BZmJhNzk4OGMtOTlmNC00ODAxLWFkYjYtY2RhYWVmNDg5YmViXkEyXkFqcGc@._V1_.jpg" group-title="🔲◆ FILM | ANIMASYON COCUK ⭕" tvg-type="movie",Şapkalı Kedi ⭕
 https://ha.vixolity.com/vs/tt2321555/
 #EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BNzBiOThmMTMtNTM4Zi00MDE2LWEyNmQtZTU0M2Q0NTM1NTU4XkEyXkFqcGc@._V1_.jpg" group-title="🔲◆ FILM | ANIMASYON COCUK ⭕" tvg-type="movie",Ray Gunn ⭕
@@ -21406,6 +21341,74 @@ http://iptv.prosto.tv:7000/ch331/tracks-v1a1/mono.m3u8
 https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/radyo.m3u8
 #EXTINF:-1 group-title="🩷◆  RELAX 🎶",ŞÖMİNE
 https://1019.245109.xyz:80/emre46@vip/maltepe.0407@26/654472
+#EXTINF:-1 tvg-id="aski-memnu" group-title="🔳◆ DİZİ | YOUTUBE",ASKİ MEMNU ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/aski-memnu.m3u8
+#EXTINF:-1 tvg-id="behzatc" group-title="🔳◆ DİZİ | YOUTUBE",BEHZATC ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/behzatc.m3u8
+#EXTINF:-1 tvg-id="bizimkiler" group-title="🔳◆ DİZİ | YOUTUBE",BİZİMKİLER ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/bizimkiler.m3u8
+#EXTINF:-1 tvg-id="cennet-mahallesi" group-title="🔳◆ DİZİ | YOUTUBE",CENNET MAHALLESİ ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/cennet-mahallesi.m3u8
+#EXTINF:-1 tvg-id="cicek-taksi" group-title="🔳◆ DİZİ | YOUTUBE",CİCEK TAKSİ ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/cicek-taksi.m3u8
+#EXTINF:-1 tvg-id="dirilis-ertugrul" group-title="🔳◆ DİZİ | YOUTUBE",DİRİLİS ERTUGRUL ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/dirilis-ertugrul.m3u8
+#EXTINF:-1 tvg-id="emret-komutanim" group-title="🔳◆ DİZİ | YOUTUBE",EMRET KOMUTANİM ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Emret-komutanim.m3u8
+#EXTINF:-1 tvg-id="fatmagul" group-title="🔳◆ DİZİ | YOUTUBE",FATMAGUL ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Fatmagul.m3u8
+#EXTINF:-1 tvg-id="feriha" group-title="🔳◆ DİZİ | YOUTUBE",FERİHA ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Feriha.m3u8
+#EXTINF:-1 tvg-id="gonul-dagi" group-title="🔳◆ DİZİ | YOUTUBE",GONUL DAGİ ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/gonul-dagi.m3u8
+#EXTINF:-1 tvg-id="guldur-guldur" group-title="🔳◆ DİZİ | YOUTUBE",GULDUR GULDUR ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/guldur-guldur.m3u8
+#EXTINF:-1 tvg-id="guller-gunahlar" group-title="🔳◆ DİZİ | YOUTUBE",GULLER GUNAHLAR ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/guller-gunahlar.m3u8
+#EXTINF:-1 tvg-id="hzyusuf" group-title="🔳◆ DİZİ | YOUTUBE",HZYUSUF ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/hzyusuf.m3u8
+#EXTINF:-1 tvg-id="kiralik-ask" group-title="🔳◆ DİZİ | YOUTUBE",KİRALİK ASK ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/kiralik-ask.m3u8
+#EXTINF:-1 tvg-id="kismetse-olur" group-title="🔳◆ DİZİ | YOUTUBE",KİSMETSE OLUR ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/kismetse-olur.m3u8
+#EXTINF:-1 tvg-id="kizilcik-serbeti" group-title="🔳◆ DİZİ | YOUTUBE",KİZİLCİK SERBETİ ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/kizilcik-serbeti.m3u8
+#EXTINF:-1 tvg-id="kurtlar-vadisi-pusu" group-title="🔳◆ DİZİ | YOUTUBE",KURTLAR VADİSİ PUSU ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/kurtlar-vadisi-pusu.m3u8
+#EXTINF:-1 tvg-id="kuzey-guney" group-title="🔳◆ DİZİ | YOUTUBE",KUZEY GUNEY ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/kuzey-guney.m3u8
+#EXTINF:-1 tvg-id="leyla-ile-mecnun" group-title="🔳◆ DİZİ | YOUTUBE",LEYLA İLE MECNUN ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/leyla-ile-mecnun.m3u8
+#EXTINF:-1 tvg-id="muhafiz" group-title="🔳◆ DİZİ | YOUTUBE",MUHAFİZ ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Muhafiz.m3u8
+#EXTINF:-1 tvg-id="muhtesem-yuzyil" group-title="🔳◆ DİZİ | YOUTUBE",MUHTESEM YUZYİL ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/muhtesem-yuzyil.m3u8
+#EXTINF:-1 tvg-id="sakarya-firat" group-title="🔳◆ DİZİ | YOUTUBE",SAKARYA FİRAT ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/sakarya-firat.m3u8
+#EXTINF:-1 tvg-id="seksenler" group-title="🔳◆ DİZİ | YOUTUBE",SEKSENLER ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/seksenler.m3u8
+#EXTINF:-1 tvg-id="sifir-bir" group-title="🔳◆ DİZİ | YOUTUBE",SİFİR BİR ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/sifir-bir.m3u8
+#EXTINF:-1 tvg-id="sihirli-annem" group-title="🔳◆ DİZİ | YOUTUBE",SİHİRLİ ANNEM ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/sihirli-annem.m3u8
+#EXTINF:-1 tvg-id="sokagin-cocuklari" group-title="🔳◆ DİZİ | YOUTUBE",SOKAGİN COCUKLARİ ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/sokagin-cocuklari.m3u8
+#EXTINF:-1 tvg-id="son-yaz" group-title="🔳◆ DİZİ | YOUTUBE",SON YAZ ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/son-yaz.m3u8
+#EXTINF:-1 tvg-id="soz-dizi" group-title="🔳◆ DİZİ | YOUTUBE",SOZ DİZİ ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/soz-dizi.m3u8
+#EXTINF:-1 tvg-id="tasacak-bu-deniz" group-title="🔳◆ DİZİ | YOUTUBE",TASACAK BU DENİZ ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/tasacak-bu-deniz.m3u8
+#EXTINF:-1 tvg-id="tolgshow" group-title="🔳◆ DİZİ | YOUTUBE",TOLGSHOW ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Tolgshow.m3u8
+#EXTINF:-1 tvg-id="yalan-dunya" group-title="🔳◆ DİZİ | YOUTUBE",YALAN DUNYA ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/yalan-dunya.m3u8
+#EXTINF:-1 tvg-id="yaprak-dokumu" group-title="🔳◆ DİZİ | YOUTUBE",YAPRAK DOKUMU ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/yaprak-dokumu.m3u8
+#EXTINF:-1 tvg-id="yedi-numara" group-title="🔳◆ DİZİ | YOUTUBE",YEDİ NUMARA ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/yedi-numara.m3u8
+#EXTINF:-1 tvg-id="zengin-kiz" group-title="🔳◆ DİZİ | YOUTUBE",ZENGİN KİZ ⭕▶
+https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/zengin-kiz.m3u8
 #EXTINF:-1 tvg-id="aksaraykral" tvg-logo="https://www.canliradyodinle.fm/wp-content/uploads/radyo-aksaray-kral-fm.jpg" group-title="⏹️ RADYO | MUZİK 📻" radio="true" http-user-agent="radyo 7" http-referrer="https://cdn.kanal7.com/radyo7//application/assets/home/common/images/radyo7-dinle-banner.png" referrer="https://cdn.kanal7.com/radyo7//application/assets/home/common/images/radyo7-dinle-banner.png",DÜĞÜN TV
 #EXTVLCOPT:http-user-agent="radyo 7"
 #EXTVLCOPT:http-referrer=https://cdn.kanal7.com/radyo7//application/assets/home/common/images/radyo7-dinle-banner.png
