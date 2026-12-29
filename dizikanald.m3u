@@ -17,6 +17,8 @@ https://kanaldvod.duhnet.tv/hls/q/S2/us_7_blm/us_7_blm.smil/playlist.m3u8
 https://kanaldvod.duhnet.tv/hls/m/LV/us_8_bolumm/us_8_bolumm.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="uzak-sehir.kanald" tvg-name="UZAK SEHIR 9. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a904307b91dc8a83ebb63fc.jpg" group-title="🔳◆ DİZİ | UZAK SEHIR ⭕",UZAK SEHIR - 9. Bolum
 https://kanaldvod.duhnet.tv/hls/z/ET/us_9_bolumm/us_9_bolumm.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="uzak-sehir.kanald" tvg-name="UZAK SEHIR 10. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a904307b91dc8a83ebb63fc.jpg" group-title="🔳◆ DİZİ | UZAK SEHIR ⭕",UZAK SEHIR - 10. Bolum
+https://kanaldvod.duhnet.tv/hls/X/pM/us_10_blm/us_10_blm.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="uzak-sehir.kanald" tvg-name="UZAK SEHIR 11. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a904307b91dc8a83ebb63fc.jpg" group-title="🔳◆ DİZİ | UZAK SEHIR ⭕",UZAK SEHIR - 11. Bolum
 https://kanaldvod.duhnet.tv/hls/3/pt/us_11_bolumm/us_11_bolumm.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="uzak-sehir.kanald" tvg-name="UZAK SEHIR 12. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a904307b91dc8a83ebb63fc.jpg" group-title="🔳◆ DİZİ | UZAK SEHIR ⭕",UZAK SEHIR - 12. Bolum
@@ -179,10 +181,14 @@ https://kanaldvod.duhnet.tv/hls/_/gB/gvg_10blm_altbantli/gvg_10blm_altbantli.smi
 https://kanaldvod.duhnet.tv/hls/p/F3/gg_11_bolum_rev/gg_11_bolum_rev.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="guller-ve-gunahlar.kanald" tvg-name="GULLER VE GUNAHLAR 12. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/68cab7ffeb665959b9b4a895.jpg" group-title="🔳◆ DİZİ | GULLER VE GUNAHLAR ⭕",GULLER VE GUNAHLAR - 12. Bolum
 https://kanaldvod.duhnet.tv/hls/W/rs/gg_12_bolum/gg_12_bolum.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="guller-ve-gunahlar.kanald" tvg-name="GULLER VE GUNAHLAR 13. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/68cab7ffeb665959b9b4a895.jpg" group-title="🔳◆ DİZİ | GULLER VE GUNAHLAR ⭕",GULLER VE GUNAHLAR - 13. Bolum
+https://kanaldvod.duhnet.tv/hls/2/Ai/gvg13/gvg13.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="guller-ve-gunahlar.kanald" tvg-name="GULLER VE GUNAHLAR 14. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/68cab7ffeb665959b9b4a895.jpg" group-title="🔳◆ DİZİ | GULLER VE GUNAHLAR ⭕",GULLER VE GUNAHLAR - 14. Bolum
 https://kanaldvod.duhnet.tv/hls/w/hW/gg_14_bolum/gg_14_bolum.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="guller-ve-gunahlar.kanald" tvg-name="GULLER VE GUNAHLAR 15. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/68cab7ffeb665959b9b4a895.jpg" group-title="🔳◆ DİZİ | GULLER VE GUNAHLAR ⭕",GULLER VE GUNAHLAR - 15. Bolum
 https://kanaldvod.duhnet.tv/hls/q/A7/gg_15blmbant/gg_15blmbant.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="guller-ve-gunahlar.kanald" tvg-name="GULLER VE GUNAHLAR 16. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/68cab7ffeb665959b9b4a895.jpg" group-title="🔳◆ DİZİ | GULLER VE GUNAHLAR ⭕",GULLER VE GUNAHLAR - 16. Bolum
+https://kanaldvod.duhnet.tv/hls/8/IZ/gvg_16bolum/gvg_16bolum.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="guller-ve-gunahlar.kanald" tvg-name="GULLER VE GUNAHLAR 17. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/68cab7ffeb665959b9b4a895.jpg" group-title="🔳◆ DİZİ | GULLER VE GUNAHLAR ⭕",GULLER VE GUNAHLAR - 17. Bolum
 https://kanaldvod.duhnet.tv/hls/I/Pj/gvg17/gvg17.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="guller-ve-gunahlar.kanald" tvg-name="GULLER VE GUNAHLAR 18. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/68cab7ffeb665959b9b4a895.jpg" group-title="🔳◆ DİZİ | GULLER VE GUNAHLAR ⭕",GULLER VE GUNAHLAR - 18. Bolum
@@ -283,6 +289,8 @@ https://kanaldvod.duhnet.tv/hls/C/Z8/susuzyaz_2blm/susuzyaz_2blm.smil/playlist.m
 https://kanaldvod.duhnet.tv/hls/9/rN/sy_bolum_3/sy_bolum_3.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="susuz-yaz.kanald" tvg-name="SUSUZ YAZ 4. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6afc2c468e6adc761812e17c.jpg" group-title="🔳◆ DİZİ | SUSUZ YAZ ⭕",SUSUZ YAZ - 4. Bolum
 https://kanaldvod.duhnet.tv/hls/X/Gy/sy_4blm/sy_4blm.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="susuz-yaz.kanald" tvg-name="SUSUZ YAZ 5. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6afc2c468e6adc761812e17c.jpg" group-title="🔳◆ DİZİ | SUSUZ YAZ ⭕",SUSUZ YAZ - 5. Bolum
+https://kanaldvod.duhnet.tv/hls/B/_a/sy_bolum5/sy_bolum5.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="daha-17.kanald" tvg-name="DAHA 17 1. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a0b708b6857e013a393b8de.jpg" group-title="🔳◆ DİZİ | DAHA 17 ⭕",DAHA 17 - 1. Bolum
 https://kanaldvod.duhnet.tv/hls/e/3a/d17_1_bolum/d17_1_bolum.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="daha-17.kanald" tvg-name="DAHA 17 2. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a0b708b6857e013a393b8de.jpg" group-title="🔳◆ DİZİ | DAHA 17 ⭕",DAHA 17 - 2. Bolum
