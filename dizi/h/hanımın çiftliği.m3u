@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546ca759f493b8058c8909fb.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E01
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11958_6f2c/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546ca78cf493b8058c890a03.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E02
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11957_c1a5/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546ca7bbf493b8058c890a09.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E03
@@ -7,10 +9,14 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/11961_e670/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11964_80ac/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546ca80df493b8058c890a15.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E05
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11975_2655/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546ca838f493b8058c890a1b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E06
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11984_e338/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546ca872f493b8058c890a21.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E07
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11976_d4e9/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546ca8a9f493b8058c890a2e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E08
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11983_3e2a/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546ca8d1f493b8058c890a35.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E09
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/11974_3f90/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546ca908f493b8058c890a3d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E10
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/11985_961f/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546ca938f493b8058c890a48.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E11
@@ -39,12 +45,16 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/12027_7644/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12029_a9f9/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb0fbf493b8058c890b0e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E23
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12031_be31/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb13ef493b8058c890b1c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E24
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/12033_b7f0/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb167f493b8058c890b2b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E25
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12035_3ca6/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb18ff493b8058c890b31.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E26
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12039_08d2/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb1acf493b8058c890b3e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E27
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12041_b0a9/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb1cdf493b8058c890b46.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E28
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/12043_f53f/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb1f0f493b8058c890b4c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E29
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12047_afc9/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb215f493b8058c890b53.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E30
@@ -65,6 +75,8 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/12060_460d/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12062_874e/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb76cf493b8058c890bec.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E38
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12063_1fb9/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb78ff493b8058c890bf3.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E39
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/12065_d0bf/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb7d1f493b8058c890c02.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E40
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12067_52ec/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb7f8f493b8058c890c09.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E41
@@ -73,12 +85,16 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/12071_a742/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12072_ba15/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb84ef493b8058c890c20.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E43
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12082_e11f/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb875f493b8058c890c27.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E44
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/12075_abc3/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dad9ff493b8081893ce2f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E46
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12132_da53/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dadd5f493b8081893ce38.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E47
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12133_ce5d/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dadf9f493b8081893ce3f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E48
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12117_186c/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dae3af493b8081893ce47.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E49
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/12118_d2ed/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dae62f493b8081893ce4f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E50
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12120_7ea1/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dae86f493b8081893ce54.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E51
@@ -89,6 +105,8 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/12123_165f/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12124_d5a4/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546daf27f493b8081893ce65.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E54
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12177_352e/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546daf5ef493b8081893ce6b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E55
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/12127_4232/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dafcff493b8081893ce74.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E56
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/12128_39a1/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546daff9f493b8081893ce79.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 HANIMIN ÇİFTLİĞİ (2009)",S01E57

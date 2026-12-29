@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5e8ec07c933ccb348c9d313a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E01
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/ff76_351/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546df092f493b8081893d743.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E02
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/4a51_353/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546df051f493b8081893d740.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E03
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/b39c_3236/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546df010f493b8081893d73d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E04
@@ -23,6 +25,10 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/0631_3246/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/b2c8_3251/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546decdef493b8081893d6f2.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E13
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/b528_3247/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dec42f493b8081893d6da.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E14
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/df94_3248/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dec0bf493b8081893d6d7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E15
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/f897_3249/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546deb1cf493b8081893d6bf.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E16
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/8041_3250/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546dea6af493b8081893d6b0.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E17
@@ -45,8 +51,12 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/da41_3376/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/7868_3382/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de660f493b8081893d641.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E26
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/5b7d_3377/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de609f493b8081893d63b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E27
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/aa9d_3378/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de5c2f493b8081893d635.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E28
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/ad3f_3455/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de52df493b8081893d630.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E29
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/7294_3456/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de47df493b8081893d62a.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E30
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/ce19_3381/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546de444f493b8081893d625.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E31
@@ -81,10 +91,14 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/fba2_3565/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/94ae_3567/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb953f493b8058c890c3e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E46
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/bea0_3575/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb91cf493b8058c890c32.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E47
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/d3aa_3576/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb8d7f493b8058c890c2c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E48
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/04c4_3577/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb845f493b8058c890c17.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E49
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/f41e_3578/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb794f493b8058c890bfa.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E50
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/0020_3579/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb72df493b8058c890bde.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E51
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/3444_3590/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb65df493b8058c890bc2.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E53
@@ -95,6 +109,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/93e1_3604/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/b2c4_3599/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb562f493b8058c890b7d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E56
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/9e48_3601/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb3fef493b8058c890b76.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E57
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/b28f_3603/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb1a0f493b8058c890b37.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E58
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/e0ea_3619/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546cb14af493b8058c890b23.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E59
@@ -171,6 +187,8 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/4051_3782/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/0dea_3790/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b4f45f493ba176857f808.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E96
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/23e4_3872/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b4f01f493ba176857f800.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E97
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/e626_3890/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b4eacf493ba176857f7f7.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E98
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/2017_3892/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b4dfcf493ba176857f7e2.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E99
@@ -191,6 +209,8 @@ https://kanaldvod.duhnet.tv/S2/HLS_VOD/4010_b56c/index.m3u8
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/0afe_3935/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b4b76f493ba176857f77d.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E107
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/ea7f_3934/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b4b2df493ba176857f777.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E108
+https://kanaldvod.duhnet.tv/S2/HLS_VOD/2af3_3936/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b4aebf493ba176857f771.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E109
 https://kanaldvod.duhnet.tv/S2/HLS_VOD/d1de_3937/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/546b4a50f493ba176857f768.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 👨👩👧 YAPRAK DÖKÜMÜ (2006)",S01E110
