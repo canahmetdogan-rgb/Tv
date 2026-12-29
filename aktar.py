@@ -18,10 +18,10 @@ AKTARIMLAR = [
         "kalan_grup": "🔲◆ FILM | SERİ FİLMLER ⭕",
     },
     {
-        "kaynak_url": "http://87.121.104.29:1071/patronyt.m3u",
-        "kaynak_grup": "YouTube Dizi - Film",
+        "kaynak_url": "",
+        "kaynak_grup": "",
         "aranacak": "",
-        "hedef_grup": "🔳◆ YOUTUBE | FİLM - DİZİ 7/24 ",
+        "hedef_grup": " ",
         "hedef_logo": "",
         "ek_kod": "ᴴᴰ⭕",
         "grup_onek": True,
