@@ -9429,6 +9429,7 @@ Titanik: Dijital Diriliş (2025) -> https://raw.githubusercontent.com/kimbumurat
 Sevginin Bağladıkları (1993) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Ben Tamamen İyiyim (2022) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Bir Yıldız Kadar Uzak (2025) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
+Kalp Bilir (2025) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Yüzüklerin Efendisi: Rohirrim'in Savaşı (2024) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Kaçak (2013) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Mickey 17 (2025) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
@@ -17904,6 +17905,7 @@ Düzenbaz Kardeşler (2021) -> https://raw.githubusercontent.com/kimbumuratyavuz
 Düzenbaz Pete (2015) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Düşüş: Boeing Davası (2022) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Düşünce Hızı (2011) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
+Düşmanlar (2025) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Düşman Hattı 3 - Kolombiya (2009) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Düşman Hattı 2 - Felaket Ekseni (2006) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Yuvamdaki Düşman (2018) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
@@ -18978,6 +18980,7 @@ Buz Yolu: İntikam (2025) -> https://raw.githubusercontent.com/kimbumuratyavuz/c
 Buz Yolu: İntikam (2025) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Buz ve Gökyüzü (2015) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Buz Üstünde Aşk (2006) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
+Buz Kulesi (2025) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Buz Kıran (2016) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Buz Devri 5: Büyük Çarpışma (2016) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
 Buz Devri: Bir Yılbaşı Macerası (?) -> https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/refs/heads/main/film2026.m3u
@@ -22269,6 +22272,7 @@ Ong Bak 3 (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads
 火龍對決 (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Tehlikeli Aslar 2: Katilin Çemberi (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Altın Uyku (2010) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
+Digger (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Korkunç Bir Film (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 Şeytan Marka Giyer 2 (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
 The Gallerist (2026) -> https://raw.githubusercontent.com/sahind01/vidmoy/refs/heads/main/filmler/films.m3u
@@ -29188,8 +29192,12 @@ Alien Sniperess (?) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/powe
 1... Frankie Go Boom (?) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 10 Things I Hate About You (?) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Digger (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+The Hunger Games: Sunrise on the Reaping (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+Balina D├╝┼č├╝┼č├╝-Whalefall (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+Mission:Cros 2 (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Buz Kulesi (2025) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Kalp Bilir (2025) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
+D├╝┼čmanlar (2025) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Wildwood-Vah┼či Orman (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Bir Kedinin Hayat─▒-A Cat's Life (2023) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
 Secret Soldier (2026) -> https://www.dropbox.com/scl/fi/ounaj1vnv16nqgptlurdw/power-sinema.m3u?rlkey=ifwigrpulks49qkw7fxb9wql1&st=fijvl34e&dl=1
