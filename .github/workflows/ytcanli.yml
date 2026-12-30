@@ -1,4 +1,4 @@
-name: "YT CANLI GUNCELLE"
+name: "YOUTUBE CANLI GUNCELLE"
 
 on:
   workflow_dispatch:
