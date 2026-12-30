@@ -12,6 +12,8 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 KAYNAKLAR = [
+    "https://raw.githubusercontent.com/salihakln04/film-dizi-arsiv/refs/heads/main/filmmodu_tum.m3u.txt",
+    "https://raw.githubusercontent.com/salihakln04/film-dizi-arsiv/refs/heads/main/jetfilm_tum.m3u.txt",
     "https://raw.githubusercontent.com/salihakln04/film-dizi-arsiv/refs/heads/main/power-yabanci-dizi-1.m3u",
     "https://raw.githubusercontent.com/salihakln04/film-dizi-arsiv/refs/heads/main/rectvYeni_diziler.m3u",
     "https://raw.githubusercontent.com/ramazansancar/UzunMuhalefet_Legal-IPTV/e1720991093a5952656096663500b58d1d8f9d4c/lists/video/sources/www-kanald-com-tr/arsiv-diziler.m3u",
