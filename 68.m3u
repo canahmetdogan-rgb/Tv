@@ -342,6 +342,7 @@ http://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2307/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TR:Show TV HD" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/04fb743d-4a72-4907-8c54-f53b72c3600a.png" group-title="🟨◆ ULUSALᴴᴰ⭕",SHOW TV ⭕
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
 #EXTINF:0 group-title="🟨◆ ULUSALᴴᴰ⭕" tvg-id="9801" tvg-logo="http://epg.one/img2/9801.png" tvg-rec="3",NOW FHD ⭕
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2309/index.m3u8
 #EXTINF:0 group-title="🟨◆ ULUSALᴴᴰ⭕" tvg-id="9801" tvg-logo="http://epg.one/img2/9801.png" tvg-rec="0",NOW HD ⭕
@@ -13293,6 +13294,20 @@ https://ha.vixolity.com/vs/tt29714073/
 https://ha.vixolity.com/vs/tt1684562/
 #EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BMGI0ZGU0M2YtZWRlYS00ODc5LTg2MjMtYjJkNWIwMzBjNWY4XkEyXkFqcGc@._V1_QL75_UX190_CR0,0,190,281_.jpg" group-title="🔲◆ FILM | YeniEklenenler ⭕" tvg-type="movie",A Sad and Beautiful World ⭕
 https://ha.vixolity.com/vs/tt32622406/
+#EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BNmNkNWIzYzgtZmM0Yi00YmMwLWI1NDktNzk4MWI0MTYyNjE2XkEyXkFqcGc@._V1_.jpg" group-title="🔲◆ FILM | YeniEklenenler ⭕" tvg-type="movie",Digger ⭕
+https://ha.vixolity.com/vs/tt31450459/
+#EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_.jpg" group-title="🔲◆ FILM | YeniEklenenler ⭕" tvg-type="movie",The Hunger Games: Sunrise on the Reaping ⭕
+https://ha.vixolity.com/vs/tt32558705/
+#EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BN2FjZmNjYzctNDEzNC00YTNmLWFmOTItMjAyMDUxNWY1NmFkXkEyXkFqcGc@._V1_.jpg" group-title="🔲◆ FILM | YeniEklenenler ⭕" tvg-type="movie",Balina Düşüşü Whalefall ⭕
+https://ha.vixolity.com/vs/tt28535715/
+#EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BNmMyYzk5ZGUtODg2NC00NWM0LTljY2MtN2IzMDRhMDA2YmU0XkEyXkFqcGc@._V1_.jpg" group-title="🔲◆ FILM | YeniEklenenler ⭕" tvg-type="movie",Mission:Cros 2 ⭕
+https://ha.vixolity.com/vs/tt38958590/
+#EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BMjJjYzUzNjgtMmNlMi00ZjhlLTlkOWItYzM2NzZmODMxNTY1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔲◆ FILM | YeniEklenenler ⭕" tvg-type="movie",Buz Kulesi ⭕
+https://ha.vixolity.com/vs/tt28171985/
+#EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BMGY4NTAyMjUtNzZiMi00MGY1LWJmY2MtZDc3ZjNjMzRmZjAwXkEyXkFqcGc@._V1_.jpg" group-title="🔲◆ FILM | YeniEklenenler ⭕" tvg-type="movie",Kalp Bilir ⭕
+https://ha.vixolity.com/vs/tt33244550/
+#EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BZjU3YTE5MjctNzkyMi00MzEwLWExZjItOWZhZWY5ZGZmN2EyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔲◆ FILM | YeniEklenenler ⭕" tvg-type="movie",Düşmanlar ⭕
+https://ha.vixolity.com/vs/tt34190272/
 #EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BZTM2MGFiMGYtMmFhZC00YWU3LThlOTAtZTAyOGNiMzUxODc4XkEyXkFqcGc@._V1_.jpg" group-title="🔲◆ FILM | 2026 ⭕" tvg-type="movie",The Birthday Gift ⭕
 https://ha.vixolity.com/vs/tt38999812/
 #EXTINF:0 tvg-country="TR/Yabancı Dil" tvg-language="TR/EN" type="video" tvg-logo="https://m.media-amazon.com/images/M/MV5BZjEyMTdjZDAtNzQ1MC00ZmQ1LTlhNjgtYjMwNjYzNWIwMThhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="🔲◆ FILM | 2026 ⭕" tvg-type="movie",Un Po' Meglio ⭕
