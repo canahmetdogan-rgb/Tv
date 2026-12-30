@@ -1,61 +1,335 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/03/23/FBADDEF0B5088ACE518113193DB47659_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E01
-https://vmcdn.ciner.com.tr/ht/2023/03/23/FBADDEF0B5088ACE518113193DB47659.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/03/24/4235E560E03D2A87419F484679DC1EF3_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E02
-https://vmcdn.ciner.com.tr/ht/2023/03/24/4235E560E03D2A87419F484679DC1EF3.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/03/29/011028B7277A98FDC3E0DD6BCCE2B547_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E03
-https://vmcdn.ciner.com.tr/ht/2023/03/29/011028B7277A98FDC3E0DD6BCCE2B547.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/04/05/0423F4D0D3B2AA23A450AEC15D83DB9A_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E04
-https://vmcdn.ciner.com.tr/ht/2023/04/05/0423F4D0D3B2AA23A450AEC15D83DB9A.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/04/12/B2DDCF6CE9C49C6C84534B9F191C2C91_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E05
-https://vmcdn.ciner.com.tr/ht/2023/04/12/B2DDCF6CE9C49C6C84534B9F191C2C91.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/04/19/2354BCBBCBE9C37431478E752E715404_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E06
-https://vmcdn.ciner.com.tr/ht/2023/04/19/2354BCBBCBE9C37431478E752E715404.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/04/26/550F8F1AD4C0F4BE89916FC59ACC993C_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E07
-https://vmcdn.ciner.com.tr/ht/2023/04/26/550F8F1AD4C0F4BE89916FC59ACC993C.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/05/10/666F15B3D24B708614C7F495A7FAA6BD_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E08
-https://vmcdn.ciner.com.tr/ht/2023/05/10/666F15B3D24B708614C7F495A7FAA6BD.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/05/30/383A0E09C9BB972832A4FE5C424BBD36_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E09
-https://vmcdn.ciner.com.tr/ht/2023/05/30/383A0E09C9BB972832A4FE5C424BBD36.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/05/09/E9C0014F379130746969D2131D3255C4_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E10
-https://vmcdn.ciner.com.tr/ht/2023/05/09/E9C0014F379130746969D2131D3255C4.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/05/16/7037734F90D45D5E756EFF5FDE7272E0_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E11
-https://vmcdn.ciner.com.tr/ht/2023/05/16/7037734F90D45D5E756EFF5FDE7272E0.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/05/23/37B3D9275A52A8888EF4BD7E503DFA20_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E12
-https://vmcdn.ciner.com.tr/ht/2023/05/23/37B3D9275A52A8888EF4BD7E503DFA20.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/05/31/D9EDBDB760B56F145F36D1CEAE60F3E3_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E13
-https://vmcdn.ciner.com.tr/ht/2023/05/31/D9EDBDB760B56F145F36D1CEAE60F3E3.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/09/24/515E68C33080E31FC9A8ACEE5F68C23C_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E14
-https://vmcdn.ciner.com.tr/ht/2023/09/24/515E68C33080E31FC9A8ACEE5F68C23C.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/10/10/2D788DA32CFE8497B88273E95386B095_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E15
-https://vmcdn.ciner.com.tr/ht/2023/10/10/2D788DA32CFE8497B88273E95386B095.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/10/17/E09B5260E09F861EFF540D5F77304EE1_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E16
-https://vmcdn.ciner.com.tr/ht/2023/10/17/E09B5260E09F861EFF540D5F77304EE1.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/10/24/8A38735B4CA75C72949CA63653FFCF4D_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E17
-https://vmcdn.ciner.com.tr/ht/2023/10/24/8A38735B4CA75C72949CA63653FFCF4D.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/10/31/0845B6C969EAB7FDC79D082D78E71F91_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E18
-https://vmcdn.ciner.com.tr/ht/2023/10/31/0845B6C969EAB7FDC79D082D78E71F91.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/11/08/93C062E4AFF290EFA1D279FE341B725D_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E19
-https://vmcdn.ciner.com.tr/ht/2023/11/08/93C062E4AFF290EFA1D279FE341B725D.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/11/14/15AC66EB6571663503FB5B70CC4DECC7_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E20
-https://vmcdn.ciner.com.tr/ht/2023/11/14/15AC66EB6571663503FB5B70CC4DECC7.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/11/21/AD4206554133B0C050E88052ADA8DF13_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E21
-https://vmcdn.ciner.com.tr/ht/2023/11/21/AD4206554133B0C050E88052ADA8DF13.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/11/28/F0308C6C81A8D4240C9C4CEA55858373_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E22
-https://vmcdn.ciner.com.tr/ht/2023/11/28/F0308C6C81A8D4240C9C4CEA55858373.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/12/05/20CCFEA13F96FFA5BA5FC3BC6B7063B2_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E23
-https://vmcdn.ciner.com.tr/ht/2023/12/05/20CCFEA13F96FFA5BA5FC3BC6B7063B2.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/12/12/0009D74F42B7EC4D669D28CD7A0EC7D9_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E24
-https://vmcdn.ciner.com.tr/ht/2023/12/12/0009D74F42B7EC4D669D28CD7A0EC7D9.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/12/19/1EF23942D9FDDAC55B043C1B8D89A015_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E25
-https://vmcdn.ciner.com.tr/ht/2023/12/19/1EF23942D9FDDAC55B043C1B8D89A015.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2023/12/26/669A0B91A6705760D0D58BC86AF9BE65_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E26
-https://vmcdn.ciner.com.tr/ht/2023/12/26/669A0B91A6705760D0D58BC86AF9BE65.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2024/01/09/8285044DD7463EDBBEA5ED34EA26C104_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E27
-https://vmcdn.ciner.com.tr/ht/2024/01/09/8285044DD7463EDBBEA5ED34EA26C104.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2024/01/16/51B58B187638508905D9B02980022C2B_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E28
-https://vmcdn.ciner.com.tr/ht/2024/01/16/51B58B187638508905D9B02980022C2B.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2024/01/23/DF5BE8B69A125FB8D786E281A51EC0FE_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E29
-https://vmcdn.ciner.com.tr/ht/2024/01/23/DF5BE8B69A125FB8D786E281A51EC0FE.m3u8
-#EXTINF:-1 tvg-logo="https://mo.ciner.com.tr/video/2024/01/31/0EFEA4624DB05ADFCC4E978FA33B5C3B_640x360.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E31
-https://vmcdn.ciner.com.tr/ht/2024/01/31/0EFEA4624DB05ADFCC4E978FA33B5C3B.m3u8
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2025/t/tom-ve-jerry-kayip-pusula-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E01
+https://pixeldrain.com/api/file/2LkxUDu1?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2025/s/sihirli-annem-hepimiz-biriz-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E06
+https://pixeldrain.com/api/file/Q6yPrpq9?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2014/0-9/7-cuceler-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E07
+https://pixeldrain.com/api/file/dRUANfwg?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2026/y/yaz-evi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E10
+https://pixeldrain.com/api/file/j4LnjqFB?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2022/h/hui-buh-und-das-hexenschloss-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E11
+https://pixeldrain.com/api/file/yW8KEGcS?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2024/h/haydi-tut-elimi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E17
+https://pixeldrain.com/api/file/8ga8dLni?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2026/t/the-super-mario-galaxy-movie-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E19
+https://pixeldrain.com/api/file/8YRjZWZQ?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2007/t/terabithia-koprusu-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E23
+https://pixeldrain.com/api/file/4qgGmY7A?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2025/c/canavarciklar-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E24
+https://pixeldrain.com/api/file/PGs5RCr4?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2017/b/barbie-video-oyunu-kahramani-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E26
+https://pixeldrain.com/api/file/SZvCCvfn?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2026/b/bride-of-the-year-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E28
+https://pixeldrain.com/api/file/MXDAEBLa?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1996/m/matilda-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E32
+https://pixeldrain.com/api/file/kiXJLZXm?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1996/m/matilda-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E33
+https://pixeldrain.com/api/file/LsAxkm9i?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2026/h/hoppers-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E38
+https://pixeldrain.com/api/file/pMutxDb5?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2025/g/gelenek-gorenek-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E39
+https://pixeldrain.com/api/file/AUc6CpKV?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2015/i/iyi-bir-dinozor-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E43
+https://pixeldrain.com/api/file/BoSJHtGc?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2009/y/yukari-bak-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E48
+https://pixeldrain.com/api/file/YSRpjWbu?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2016/z/zootropolis-hayvanlar-sehri-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E56
+https://pixeldrain.com/api/file/ZuNPzkjZ?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2016/z/zootropolis-hayvanlar-sehri-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E57
+https://pixeldrain.com/api/file/VAfUvbWB?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2026/y/yerime-gec-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E58
+https://pixeldrain.com/api/file/reg2jjn7?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/posters/kusaklilar-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E93
+https://pixeldrain.com/api/file/UhVwiLn5?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2024/k/kucuk-don-kisotun-maceralari-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E99
+https://pixeldrain.com/api/file/mgb76Miu?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2003/c/cilgin-cuma-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E103
+https://pixeldrain.com/api/file/ujcvq44M?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2025/r/ruyalar-diyarinda-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E106
+https://pixeldrain.com/api/file/yVqXEHbx?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2023/h/harika-kanatlar-maksimum-hiz-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E109
+https://pixeldrain.com/api/file/uJq6ZADi?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2023/h/harika-kanatlar-maksimum-hiz-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E110
+https://pixeldrain.com/api/file/Wzf6kx9c?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2025/k/kostebekgiller-ata-tohumu-muhafizlari-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E112
+https://pixeldrain.com/api/file/JQWNuhuR?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2024/t/the-thundermans-return-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E128
+https://pixeldrain.com/api/file/55cYWNXP?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2024/k/kovboy-cocuklar-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E129
+https://pixeldrain.com/api/file/s7mPZS2S?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2024/k/kovboy-cocuklar-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E131
+https://pixeldrain.com/api/file/ycb1GZPJ?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2024/n/niko-kuzey-isiklarinin-otesinde-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E181
+https://pixeldrain.com/api/file/yeEfDYSz?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2025/b/bir-minecraft-filmi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E189
+https://pixeldrain.com/api/file/a8h1AHnj?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2025/b/bir-minecraft-filmi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E190
+https://pixeldrain.com/api/file/9rptygLf?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2006/a/arthur-minimoylar-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E199
+https://pixeldrain.com/api/file/B3jnQNbs?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2006/a/arthur-minimoylar-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E200
+https://pixeldrain.com/api/file/sCEJuVqo?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1958/t/tonka-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E201
+https://pixeldrain.com/api/file/p7V57FAe?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2011/d/domuzlar-ve-kurt-kadin-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E205
+https://pixeldrain.com/api/file/PSGqoEfn?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2015/r/riley-nin-ilk-bulusmasi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E216
+https://pixeldrain.com/api/file/mAKo2akH?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2024/m/mufasa-aslan-kral-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E222
+https://pixeldrain.com/api/file/z96Xuxo9?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2023/r/ride-on-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E290
+https://pixeldrain.com/api/file/nqkjc2UU?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2023/r/ride-on-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E292
+https://pixeldrain.com/api/file/G7fPcVrg?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2024/h/hayali-arkadaslar-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E304
+https://pixeldrain.com/api/file/7SzjikVy?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2022/c/cilgin-dostum-finnik-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E309
+https://pixeldrain.com/api/file/5TL8w9Zb?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2024/a/agackakan-woody-yaz-kampinda-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E322
+https://pixeldrain.com/api/file/yjpiFM2Q?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2024/k/kardes-takimi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E335
+https://pixeldrain.com/api/file/rpbENkWm?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1960/s/swiss-family-robinson-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E338
+https://pixeldrain.com/api/file/RRumDCsb?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2023/o/ordeklerin-gocu-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E342
+https://pixeldrain.com/api/file/ETYtiV6V?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2023/o/ordeklerin-gocu-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E343
+https://pixeldrain.com/api/file/gAfkexiE?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2023/o/ordeklerin-gocu-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E344
+https://pixeldrain.com/api/file/tsbZZy1m?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2023/s/super-mario-kardesler-filmi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E395
+https://pixeldrain.com/api/file/dazDekeA?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2023/s/sihirbazin-fili-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E400
+https://pixeldrain.com/api/file/DfKVFCdg?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2023/g/gizemli-ada-mencuna-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E405
+https://pixeldrain.com/api/file/UQV3AGTc?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2003/a/ayi-kardes-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E408
+https://pixeldrain.com/api/file/R4dMQxUb?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2022/c/cizmeli-kedi-son-dilek-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E413
+https://pixeldrain.com/api/file/R5J6tZF7?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2022/c/cizmeli-kedi-son-dilek-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E414
+https://pixeldrain.com/api/file/JjBBzA4u?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2004/e/ella-sihirli-yolculuk-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E416
+https://pixeldrain.com/api/file/vXjt3Xeg?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2022/m/muzede-bir-gece-kahmunrah-in-yukselisi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E424
+https://pixeldrain.com/api/file/UYZSfpDa?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2021/a/ailem-robotlara-karsi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E435
+https://pixeldrain.com/api/file/2v9FJUFD?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2019/a/alaaddin-2019-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E447
+https://pixeldrain.com/api/file/2im1tcKt?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2019/a/alaaddin-2019-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E448
+https://pixeldrain.com/api/file/oCoWEKtw?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2017/s/star-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E490
+https://pixeldrain.com/api/file/StJRC9uE?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2017/s/star-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E491
+https://pixeldrain.com/api/file/QuSAPNbn?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2006/t/tom-ve-jerry-korsanlar-arasinda-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E492
+https://pixeldrain.com/api/file/ZY4gLbsi?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1995/g/gufi-ile-oglu-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E495
+https://pixeldrain.com/api/file/gSZyVfeS?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1995/g/gufi-ile-oglu-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E496
+https://pixeldrain.com/api/file/8iQBqxeY?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2018/o/orumcek-adam-orumcek-evreninde-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E497
+https://pixeldrain.com/api/file/cjxy333X?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1960/t/tas-devri-1960-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E507
+https://pixeldrain.com/api/file/PLMGhtAB?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2017/m/mutlu-canavar-ailesi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E520
+https://pixeldrain.com/api/file/BrM4MqUy?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2017/k/karlar-ulkesi-olaf-in-macerasi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E523
+https://pixeldrain.com/api/file/M9TGTrhf?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2017/f/ferdinand-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E527
+https://pixeldrain.com/api/file/DdZiG3oa?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2014/k/kuzu-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E534
+https://pixeldrain.com/api/file/otSdyLYJ?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2015/m/max-2015-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E592
+https://pixeldrain.com/api/file/pkd7MMiv?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2016/a/angry-birds-film-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E594
+https://pixeldrain.com/api/file/Yxr1p3Yc?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1982/e/e-t-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E604
+https://pixeldrain.com/api/file/aciBAN5f?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2013/d/dogal-kahramanlar-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E611
+https://pixeldrain.com/api/file/Kt4ejp2d?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2010/a/asiricilar-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E622
+https://pixeldrain.com/api/file/KBp4B6r5?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2010/a/asiricilar-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E623
+https://pixeldrain.com/api/file/bzVgt22v?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2013/c/crood-lar-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E624
+https://pixeldrain.com/api/file/gEZZw7Sv?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2006/a/akeelah-and-the-bee-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E630
+https://pixeldrain.com/api/file/uMnFSHDW?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2008/s/sercelerin-sarkisi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E632
+https://pixeldrain.com/api/file/WMi1VPgi?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2000/s/saskin-imparator-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E637
+https://pixeldrain.com/api/file/9VM5jrtG?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1998/b/bir-bocegin-yasami-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E639
+https://pixeldrain.com/api/file/LwAHh7oZ?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1998/b/bir-bocegin-yasami-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E640
+https://pixeldrain.com/api/file/CnSRVyca?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2005/c/cesur-civciv-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E683
+https://pixeldrain.com/api/file/AQFbtMxb?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2012/u/uc-kafadarlar-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E684
+https://pixeldrain.com/api/file/jHVxhF3N?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1991/b/beyaz-dis-1991-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E702
+https://pixeldrain.com/api/file/k4bke2kH?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2020/g/gamonya-hayaller-ulkesi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E708
+https://pixeldrain.com/api/file/zVTpfPLC?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2020/g/gamonya-hayaller-ulkesi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E709
+https://pixeldrain.com/api/file/h8T2Mu9x?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2025/k/kiz-babasi-2025-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E712
+https://pixeldrain.com/api/file/2xPGwiv6?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2013/k/kahraman-ikili-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E713
+https://pixeldrain.com/api/file/pQMsfSk1?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2011/d/dusler-bahcesi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E714
+https://pixeldrain.com/api/file/LYaAp4nJ?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2016/e/evcil-hayvanlarin-gizli-yasami-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E722
+https://pixeldrain.com/api/file/Chv5pEjK?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2011/r/rango-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E724
+https://pixeldrain.com/api/file/271vJ4nd?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2008/n/narnia-gunlukleri-prens-kaspiyan-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E727
+https://pixeldrain.com/api/file/G8tiEXy1?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2018/b/bizim-koyun-sarkisi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E734
+https://pixeldrain.com/api/file/8Z4eXVMf?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1999/d/durusma-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E787
+https://pixeldrain.com/api/file/XNjzNvys?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2018/l/luis-ve-uzayli-dostlari-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E802
+https://pixeldrain.com/api/file/9MXbrWg1?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2017/d/doru-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E803
+https://pixeldrain.com/api/file/BRG3vdrT?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2004/y/yuruyen-sato-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E808
+https://pixeldrain.com/api/file/5kM6CYkv?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2013/b/barbie-mariposa-ve-peri-prenses-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E810
+https://pixeldrain.com/api/file/LCBXvPV3?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2001/r/ruhlarin-kacisi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E816
+https://pixeldrain.com/api/file/Z9GtdkkJ?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2023/m/mucize-ugur-bocegi-ile-kara-kedi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E822
+https://pixeldrain.com/api/file/EqD3LogX?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2017/a/anne-with-an-e-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E825
+https://pixeldrain.com/api/file/hU64i9S1?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2007/a/ari-filmi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E826
+https://pixeldrain.com/api/file/FdE9PX1m?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2022/s/super-aile-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E832
+https://pixeldrain.com/api/file/f5EjpFVs?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2000/t/tavuklar-firarda-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E839
+https://pixeldrain.com/api/file/ESxp339u?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2000/c/cakmaktaslar-tas-vegas-ta-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E901
+https://pixeldrain.com/api/file/wcCtbkcE?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2009/k/kofte-yagmuru-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E902
+https://pixeldrain.com/api/file/KkJHVmmh?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2006/e/eragon-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E925
+https://pixeldrain.com/api/file/kYTa9d84?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2013/t/turbo-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E991
+https://pixeldrain.com/api/file/F425F6ke?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2013/t/turbo-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E993
+https://pixeldrain.com/api/file/3fHwWBEd?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2013/u/ucaklar-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E997
+https://pixeldrain.com/api/file/ZJvXVBnU?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2006/p/parti-hayvanlari-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1004
+https://pixeldrain.com/api/file/NdZr3jAJ?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2006/c/canavar-ev-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1006
+https://pixeldrain.com/api/file/hx918PFG?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1997/m/minik-kahramanlar-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1008
+https://pixeldrain.com/api/file/NGUu5Cqo?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2008/k/kucuk-deniz-kizi-ponyo-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1018
+https://pixeldrain.com/api/file/36r9RZmo?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2002/o/ozgur-ruh-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1027
+https://pixeldrain.com/api/file/JrrmjtWP?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2014/m/malefiz-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1036
+https://pixeldrain.com/api/file/HRzhudUU?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2010/a/alice-harikalar-diyarinda-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1082
+https://pixeldrain.com/api/file/6CaWrfBq?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2010/p/percy-jackson-simsek-hirsizi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1087
+https://pixeldrain.com/api/file/CrEVASXt?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2004/i/inanilmaz-aile-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1093
+https://pixeldrain.com/api/file/SzVt6Exf?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2011/d/dostlugun-gucu-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1094
+https://pixeldrain.com/api/file/Xjabw52K?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1950/k/kulkedisi-sinderella-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1097
+https://pixeldrain.com/api/file/QzMTj2zh?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2006/n/neseli-ayaklar-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1100
+https://pixeldrain.com/api/file/WmBEndDL?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2014/m/madagaskar-penguenleri-2014-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1107
+https://pixeldrain.com/api/file/4oLznDN6?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1995/m/mimi-o-sumaseba-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1109
+https://pixeldrain.com/api/file/29huGPpS?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2010/s/scooby-doo-korkunc-kamp-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1115
+https://pixeldrain.com/api/file/J3Ho1zS2?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2007/h/harry-potter-ve-zumruduanka-yoldasligi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1162
+https://pixeldrain.com/api/file/JYnCW2rG?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2001/s/srek-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1168
+https://pixeldrain.com/api/file/XLZ85276?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2014/r/rimolar-ve-zimolar-kasabada-baris-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1172
+https://pixeldrain.com/api/file/bkAouRJb?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2015/l/lego-dc-comics-super-heroes-justice-league-vs-bizarro-league-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1181
+https://pixeldrain.com/api/file/Kb7yBDqe?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2000/d/dinozor-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1182
+https://pixeldrain.com/api/file/n2fVkWV3?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2014/p/paper-planes-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1183
+https://pixeldrain.com/api/file/qtFX9WQ6?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2012/d/die-sechs-schw-ne-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1184
+https://pixeldrain.com/api/file/YKP1oppN?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2014/a/asteriks-roma-sitesi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1185
+https://pixeldrain.com/api/file/HyTR8LK3?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2009/y/yaman-tilki-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1186
+https://pixeldrain.com/api/file/8A3tKm6N?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2015/c/canavarlar-lisesi-boo-york-boo-york-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1188
+https://pixeldrain.com/api/file/cP4HQXxL?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2016/o/orman-cocugu-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1254
+https://pixeldrain.com/api/file/JGBRBENv?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2000/g/grinc-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1262
+https://pixeldrain.com/api/file/P65zYQij?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2000/g/grinc-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1264
+https://pixeldrain.com/api/file/C1q5pNwP?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2016/b/bayan-peregrine-in-tuhaf-cocuklari-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1265
+https://pixeldrain.com/api/file/kT2vJEBE?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2016/b/bayan-peregrine-in-tuhaf-cocuklari-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1266
+https://pixeldrain.com/api/file/SWQtFW2U?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1992/a/alaaddin-1992-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1276
+https://pixeldrain.com/api/file/gTQm22ha?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2005/w/wallace-ve-gromit-yaramaz-tavsana-karsi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1279
+https://pixeldrain.com/api/file/R2pBnh71?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2016/b/balerin-ve-afacan-mucit-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1289
+https://pixeldrain.com/api/file/twjxfs4D?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2019/k/kral-sakir-korsanlar-diyari-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1344
+https://pixeldrain.com/api/file/Cxedsb2K?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2020/d/dolittle-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1356
+https://pixeldrain.com/api/file/D5eYGMNe?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2019/k/kuklali-kosk-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1359
+https://pixeldrain.com/api/file/WFbdh6mH?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2019/k/kuklali-kosk-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1360
+https://pixeldrain.com/api/file/HyRt8dGn?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2017/s/sirinler-kayip-koy-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1366
+https://pixeldrain.com/api/file/v5LyDshy?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2019/y/yeti-efsanesi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1370
+https://pixeldrain.com/api/file/dgGeS4Gm?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2019/v/vikingler-buyuk-macera-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1371
+https://pixeldrain.com/api/file/HA4jynHW?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2021/t/tom-ve-jerry-film-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1376
+https://pixeldrain.com/api/file/BrCV8918?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2020/w/willoughby-ailesi-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1379
+https://pixeldrain.com/api/file/ympsYXRy?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1997/c/cennetin-cocuklari-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1406
+https://pixeldrain.com/api/file/tvrozFyd?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/1997/c/cennetin-cocuklari-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1407
+https://pixeldrain.com/api/file/t1Gzksu6?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2020/h/hadi-gidelim-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1421
+https://pixeldrain.com/api/file/BSbGdvko?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2021/s/sihirli-ejder-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1429
+https://pixeldrain.com/api/file/MpM125e2?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2021/b/bekle-bizi-vahsi-doga-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1446
+https://pixeldrain.com/api/file/n9e1M5H5?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2021/o/otel-transilvanya-canavar-evcil-hayvanlar-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1452
+https://pixeldrain.com/api/file/2uaFWEci?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2021/r/robot-ron-bir-sorun-var-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1457
+https://pixeldrain.com/api/file/gL12niC8?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2019/t/togo-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1462
+https://pixeldrain.com/api/file/V5u8ToYo?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2022/d/deniz-canavari-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1476
+https://pixeldrain.com/api/file/K69ppzkZ?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2022/h/hayaller-diyari-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1505
+https://pixeldrain.com/api/file/dZoGB1wf?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2004/k/kulkedisi-masali-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1507
+https://pixeldrain.com/api/file/1VL8TqZM?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2009/k/koralin-ve-gizli-dunya-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1508
+https://pixeldrain.com/api/file/dvVySGjC?download
+#EXTINF:-1 tvg-logo="https://jetfilmizle.now/uploads/films/2020/o/ooops-sevimli-tayfa-poster-medium.webp" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AİLE (2023)",S01E1530
+https://pixeldrain.com/api/file/kmfsUbfm?download

@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/cf0524524d3ab2a9f6418e49.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AVLU (2018)",S01E01
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_72768&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/91c8c77f4dc58b69b44ddfb6.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AVLU (2018)",S01E02
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_72897&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/3d7710704e8bbe3b35ad27b5.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AVLU (2018)",S01E03
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_73098&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/1ba618964ac999fc3931bf7b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 💥 AVLU (2018)",S01E04

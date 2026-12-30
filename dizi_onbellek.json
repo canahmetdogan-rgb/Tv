@@ -6492,5 +6492,19 @@
   "eslesen": "Tuiskoms",
   "kaynak": "tvmaze"
  },
- "GILDED": null
+ "GILDED": null,
+ "AKSIYON": {
+  "poster": "https://static.tvmaze.com/uploads/images/original_untouched/67/167532.jpg",
+  "tur": "aksiyon",
+  "turler": "Action",
+  "yer": "yerli",
+  "ulke": "TR",
+  "yil": "2014",
+  "puan": "",
+  "ozet": "The enemy of Turkey lives mostly within the borders of Turkey. A group of people who are willing to sacrifice themselves for eliminating Turkey's interior and outer enemies.",
+  "eslesen": "Reaksiyon",
+  "kaynak": "tvmaze"
+ },
+ "ANIMASYON": null,
+ "FLORIDAISTEBUADAMIM": null
 }

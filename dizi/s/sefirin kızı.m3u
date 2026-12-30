@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/79506d75467c8d852d643acf.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 SEFİRİN KIZI (2019)",S01E01
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_81541&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/f3489d0c489caab4da3db6d4.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 SEFİRİN KIZI (2019)",S01E02
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_81677&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/430da52d4c0c981d028d43d2.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 SEFİRİN KIZI (2019)",S01E03
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_81781&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-logo="https://media.startv.com.tr/star-tv/images/07b96ceb43dbb5983ebb551f.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 SEFİRİN KIZI (2019)",S01E04

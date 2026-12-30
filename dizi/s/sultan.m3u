@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f06bcf45af1064b72976.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 SULTAN (2023)",S01E01
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/35aa_262/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f06bcf45af1064b72979.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 SULTAN (2023)",S01E02
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/029a_491/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f06bcf45af1064b7297c.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 SULTAN (2023)",S01E03
@@ -13,6 +15,8 @@ https://kanaldvod.duhnet.tv/S1/HLS_VOD/fd47_283/index.m3u8
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/95ee_280/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f06ccf45af1064b7298b.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 SULTAN (2023)",S01E08
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/ee0f_284/index.m3u8
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f06ccf45af1064b7298e.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 SULTAN (2023)",S01E09
+https://kanaldvod.duhnet.tv/S1/HLS_VOD/ac23_281/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f06dcf45af1064b72991.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 SULTAN (2023)",S01E10
 https://kanaldvod.duhnet.tv/S1/HLS_VOD/f0cf_282/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x148/5465f06dcf45af1064b72994.jpg" group-title="🔳◆ DİZİ 🇹🇷 | 🎭 SULTAN (2023)",S01E11
