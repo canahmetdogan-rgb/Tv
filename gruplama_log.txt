@@ -256,7 +256,7 @@ ATLANDI (adsiz) grup='AILE' isim='14. Bölüm'
 'DÜRÜYE NİN GÜĞÜMLERİ' (48 bolum) <- ["Dürüye'nin Güğümleri"]
 'CÜMBÜR CEMAAT AİLE' (15 bolum) <- ['Cümbür Cemaat Aile']
 'İHANET' (7 bolum) <- ['İhanet']
-'MAKBER' (6 bolum) <- ['Makber']
+'MAKBER' (6 bolum) <- ['Makber', 'STARTV Dizileri']
 'BENİM ANNEM BİR MELEK' (24 bolum) <- ['Benim Annem Bir Melek']
 'AİLE REİSİ' (13 bolum) <- ['Aile Reisi']
 'PAPATYAM' (120 bolum) <- ['Papatyam']
