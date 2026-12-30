@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv>
-<channel id="zeynettinozalkanumitsizsevdayenisarki.youtube"><display-name>Zeynettin Özalkan - Ümitsiz Sevda // Yeni Şarkı.! YouTube</display-name></channel>
-<programme start="20261229191243 +0000" stop="20991231235959 +0000" channel="zeynettinozalkanumitsizsevdayenisarki.youtube"><title>Zeynettin Özalkan - Ümitsiz Sevda // Yeni Şarkı.!</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
-<channel id="ibrahimtiryakimine.youtube"><display-name>İbrahim TİRYAKİ &amp; MİNE YouTube</display-name></channel>
-<programme start="20261229191243 +0000" stop="20991231235959 +0000" channel="ibrahimtiryakimine.youtube"><title>İbrahim TİRYAKİ &amp; MİNE</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
-<channel id="ahmetsavasbahceyeektimcileksekeralmayage.youtube"><display-name>Ahmet Savaş - Bahçeye Ektim Çilek &amp; Şeker Almaya Geldim YouTube</display-name></channel>
-<programme start="20261229191243 +0000" stop="20991231235959 +0000" channel="ahmetsavasbahceyeektimcileksekeralmayage.youtube"><title>Ahmet Savaş - Bahçeye Ektim Çilek &amp; Şeker Almaya Geldim</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<channel id="gudulluergunatasoyatimarapkarpuzkestim20.youtube"><display-name>Güdüllü Ergün Atasoy &amp; Atım Arap— karpuz Kestim 2020 Yeni Sahne Kayıtl YouTube</display-name></channel>
+<programme start="20261230063610 +0000" stop="20991231235959 +0000" channel="gudulluergunatasoyatimarapkarpuzkestim20.youtube"><title>Güdüllü Ergün Atasoy &amp; Atım Arap— karpuz Kestim 2020 Yeni Sahne Kayıtl</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 </tv>
