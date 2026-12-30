@@ -12,6 +12,7 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 KAYNAKLAR = [
+    "https://raw.githubusercontent.com/elaksy/AkayTv/refs/heads/main/lists/Diziler.m3u",
     "https://raw.githubusercontent.com/salihakln04/film-dizi-arsiv/refs/heads/main/filmler_full.m3u.txt",
     "https://raw.githubusercontent.com/salihakln04/film-dizi-arsiv/refs/heads/main/filmmodu_tum.m3u.txt",
     "https://raw.githubusercontent.com/salihakln04/film-dizi-arsiv/refs/heads/main/jetfilm_tum.m3u.txt",
