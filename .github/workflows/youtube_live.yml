@@ -3,7 +3,7 @@ name: DİZİ HABER RADYO
 on:
   workflow_dispatch:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '0 */2 * * *'
   push:
     paths:
       - 'streams.txt'
@@ -15,7 +15,7 @@ permissions:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   generate:
@@ -29,7 +29,7 @@ jobs:
       - name: Python yt-dlp Deno kur
         run: |
           pip install --upgrade pip
-          pip install -U --pre "yt-dlp[default]" requests bgutil-ytdlp-pot-provider
+          pip install -U --pre "yt-dlp[default]" requests bgutil-ytdlp-pot-provider yt-dlp-getpot-wpc
           curl -fsSL https://deno.land/install.sh | sh
           echo "$HOME/.deno/bin" >> $GITHUB_PATH
           export PATH="$HOME/.deno/bin:$PATH"
@@ -53,26 +53,24 @@ jobs:
         run: python generate.py
 
       - name: Commit at
-        if: always()
         run: |
           ls -la *.m3u *.xml || true
+          rm -f cookies.txt
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add 68.m3u dizi_canli.m3u dizi_canli_epg.xml || true
+          if git diff --cached --quiet; then
+            echo "Degisiklik yok (rate-limit olabilir, eski liste korundu)"
+            exit 0
+          fi
+          git commit -m "Dizi Canli guncelle - $(date -u +'%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3; do
-            git add 68.m3u dizi_canli.m3u dizi_canli_epg.xml || true
-            if git diff --cached --quiet; then
-              echo "Degisiklik yok"
-              exit 0
-            fi
-            git commit -m "Dizi Canli guncelle - $(date -u +'%Y-%m-%d %H:%M UTC')"
             if git push; then
               echo "Push OK"
               exit 0
             fi
-            echo "Push olmadi, guncel liste cekilip tekrar uretilecek $i"
-            git fetch origin
-            git reset --hard origin/${{ github.ref_name }}
-            python generate.py
+            echo "Push olmadi, rebase yapiliyor $i"
+            git pull --rebase origin ${{ github.ref_name }} || git rebase --abort
           done
           echo "3 denemede de push olmadi"
           exit 1
