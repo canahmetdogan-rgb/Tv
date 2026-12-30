@@ -1,4 +1,9 @@
-import json, os, re, subprocess, tempfile, time
+import json
+import os
+import re
+import subprocess
+import tempfile
+import time
 from pathlib import Path
 
 HEDEF_DOSYA = "mirti68test.m3u"  # çalışınca "mirti68.m3u" yap
@@ -35,15 +40,20 @@ def kaynak_url(kaynak):
     return kaynak
 
 def ytdlp(cookie, args, url):
+    # Client zorlama yok: web_embedded/android cookie kullanmaz,
+    # varsayilan web client + cookie + Deno calisir
     cmd = ["yt-dlp", "--no-warnings", "--skip-download",
-           "--extractor-args", "youtube:player_client=web_embedded,tv_embedded,android"]
+           "--js-runtimes", "deno",
+           "--remote-components", "ejs:github"]
     if cookie:
         cmd += ["--cookies", str(cookie)]
     try:
-        p = subprocess.run(cmd + args + [url], capture_output=True, text=True, timeout=100)
+        p = subprocess.run(cmd + args + [url],
+                           capture_output=True, text=True, timeout=100)
         if p.returncode == 0 and p.stdout.strip():
             return p.stdout
-        print("  HATA:", (p.stderr or "").strip().splitlines()[-1][:200] if p.stderr.strip() else p.returncode, flush=True)
+        hata = p.stderr.strip().splitlines()[-1][:200] if p.stderr.strip() else p.returncode
+        print("  HATA:", hata, flush=True)
     except Exception as e:
         print("  HATA:", type(e).__name__, flush=True)
     return None
@@ -67,12 +77,13 @@ def tek_video(cookie, url):
     except ValueError:
         return None, None
     if info.get("live_status") != "is_live" and info.get("is_live") is not True:
-        print(f"  canlı değil: {info.get('live_status')}", flush=True)
+        print(f"  canli degil: {info.get('live_status')}", flush=True)
         return None, info.get("id")
     return hls_bul(info), info.get("id")
 
 def canli_bul(cookie, kaynak):
     url = kaynak_url(kaynak)
+
     # 1) Direkt video / /live dene
     if "/watch?" in url or url.endswith("/live"):
         stream, vid = tek_video(cookie, url)
@@ -80,10 +91,11 @@ def canli_bul(cookie, kaynak):
             return stream, vid
         if "/watch?" in url:
             return None, vid
-    # 2) Kanal sayfası / streams: canlıları tara
+
+    # 2) Kanal sayfasi / streams: canlilari tara
     base = re.sub(r"/(live|streams)/?$", "", url)
     for sayfa in (base + "/live", base + "/streams"):
-        if sayfa == url and sayfa.endswith("/live"):
+        if sayfa == url:
             continue
         if sayfa.endswith("/live"):
             stream, vid = tek_video(cookie, sayfa)
@@ -98,7 +110,7 @@ def canli_bul(cookie, kaynak):
             entries = json.loads(raw).get("entries") or []
         except ValueError:
             continue
-        print(f"  streams: {len(entries)} yayın bulundu", flush=True)
+        print(f"  streams: {len(entries)} yayin bulundu", flush=True)
         for e in entries:
             if e.get("live_status") in ("was_live", "not_live", "is_upcoming", "post_live"):
                 continue
@@ -124,6 +136,10 @@ def main():
         lines.insert(0, "#EXTM3U")
 
     cookies = os.environ.get("YT_COOKIES") or os.environ.get("YOUTUBE_COOKIES") or ""
+    print(f"COOKIE: {len(cookies)} karakter, "
+          f"youtube satiri: {cookies.count('youtube.com')}, "
+          f"SID var: {'SID' in cookies}", flush=True)
+
     with tempfile.TemporaryDirectory() as td:
         cookie = None
         if cookies.strip():
@@ -134,7 +150,7 @@ def main():
             tam_isim = isim.upper() + " ⭕▶"
             print(f"--- {tam_isim} [{grup}] ---", flush=True)
 
-            # Mevcut kaydı bul: isim + grup
+            # Mevcut kaydi bul: isim + grup
             idx = None
             for i, line in enumerate(lines):
                 if line.startswith("#EXTINF") and f'group-title="{grup}"' in line \
@@ -142,16 +158,17 @@ def main():
                     idx = i
                     break
 
+            # Link hala tazeyse dokunma
             if idx is not None:
+                taze = False
                 for j in range(idx + 1, len(lines)):
                     if lines[j].startswith("#EXTINF"):
                         break
                     if lines[j].strip() and not lines[j].startswith("#"):
-                        if expire(lines[j]) > time.time() + YENILEME_PAYI:
-                            print("  link hâlâ taze, atlandı", flush=True)
-                            idx = -1  # işaret: dokunma
+                        taze = expire(lines[j]) > time.time() + YENILEME_PAYI
                         break
-                if idx == -1:
+                if taze:
+                    print("  link hala taze, atlandi", flush=True)
                     continue
 
             stream, vid = canli_bul(cookie, kaynak)
@@ -160,12 +177,14 @@ def main():
                 continue
 
             logo = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg" if vid else ""
-            tvg_id = "youtube." + re.sub(r"[^a-z0-9]+", "", isim.lower()
-                                         .translate(str.maketrans("çğışöü", "cgisou")))
-            extinf = f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{logo}" group-title="{grup}",{tam_isim}'
+            tvg_id = "youtube." + re.sub(
+                r"[^a-z0-9]+", "",
+                isim.lower().translate(str.maketrans("çğışöü", "cgisou")))
+            extinf = (f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{logo}" '
+                      f'group-title="{grup}",{tam_isim}')
 
             if idx is not None:
-                # Yerinde güncelle, logo boşsa doldur
+                # Yerinde guncelle, logo bossa doldur
                 if 'tvg-logo=""' in lines[idx] and logo:
                     lines[idx] = lines[idx].replace('tvg-logo=""', f'tvg-logo="{logo}"')
                 for j in range(idx + 1, len(lines)):
@@ -175,9 +194,9 @@ def main():
                     if lines[j].strip() and not lines[j].startswith("#"):
                         lines[j] = stream
                         break
-                print("  güncellendi", flush=True)
+                print("  guncellendi", flush=True)
             else:
-                # Grubun sonuna ekle, grup yoksa dosyanın sonuna
+                # Grubun sonuna ekle, grup yoksa dosyanin sonuna
                 son = None
                 for i, line in enumerate(lines):
                     if line.startswith("#EXTINF") and f'group-title="{grup}"' in line:
@@ -191,12 +210,12 @@ def main():
                     lines[j:j] = [extinf, stream]
                 print("  eklendi", flush=True)
 
-            # Her kanaldan sonra kaydet, yarıda kalırsa liste bozulmasın
+            # Her kanaldan sonra kaydet
             tmp = path.with_suffix(".tmp")
             tmp.write_text("\n".join(lines) + "\n", encoding="utf-8")
             tmp.replace(path)
 
-    print("BİTTİ:", HEDEF_DOSYA)
+    print("BITTI:", HEDEF_DOSYA)
 
 if __name__ == "__main__":
     main()
