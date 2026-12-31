@@ -7,7 +7,7 @@ HEDEF = "68.m3u"
 CIKTI = "muge.m3u"
 SLUG = "muge-anli-ile-tatli-sert"
 LOGO = "https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg"
-LIMIT = 99
+LIMIT = 199
 H = {'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36','Referer':'https://www.atv.com.tr/'}
 
 def fix_fake_url(u):
