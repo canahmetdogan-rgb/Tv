@@ -342,7 +342,6 @@ http://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2307/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TR:Show TV HD" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/04fb743d-4a72-4907-8c54-f53b72c3600a.png" group-title="🟨◆ ULUSALᴴᴰ⭕",SHOW TV ⭕
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
-https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
 #EXTINF:0 group-title="🟨◆ ULUSALᴴᴰ⭕" tvg-id="9801" tvg-logo="http://epg.one/img2/9801.png" tvg-rec="3",NOW FHD ⭕
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2309/index.m3u8
 #EXTINF:0 group-title="🟨◆ ULUSALᴴᴰ⭕" tvg-id="9801" tvg-logo="http://epg.one/img2/9801.png" tvg-rec="0",NOW HD ⭕
@@ -1243,6 +1242,15 @@ https://hammer.94ea5ec4d9701a.click/live/selcuktabiispor3/playlist.m3u8
 #EXTINF:-1 tvg-id="Tabii Spor 4" tvg-name="Tabii Spor 4" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/selcukbein.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",TABII SPOR 4 ⭕▶
 #EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
 https://hammer.94ea5ec4d9701a.click/live/selcuktabiispor4/playlist.m3u8
+#EXTINF:-1 tvg-id="S Sport Plus 6" tvg-name="S Sport Plus 6" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/selcukbein.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT PLUS 6 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukssplus6/playlist.m3u8
+#EXTINF:-1 tvg-id="S Sport Plus 7" tvg-name="S Sport Plus 7" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/selcukbein.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT PLUS 7 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukssplus7/playlist.m3u8
+#EXTINF:-1 tvg-id="S Sport Plus 8" tvg-name="S Sport Plus 8" tvg-logo="https://raw.githubusercontent.com/canahmetdogan-rgb/Tv/refs/heads/main/logo/selcukbein.png" group-title="🟩◆  S | TABii |TİVİBU SPOR ⚽",S SPORT PLUS 8 ⭕▶
+#EXTVLCOPT:http-referrer=https://main.uxsyplayer6859599e6c.click/
+https://hammer.94ea5ec4d9701a.click/live/selcukssplus8/playlist.m3u8
 #EXTINF:-1 tvg-id="1515887" tvg-logo="https://media03.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",21.12.2026 | Trabzonspor 0-1 Kocaelispor | 16. Hafta
 https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_ts_koca_16h_21ara_ip&secure=1
 #EXTINF:-1 tvg-id="1515880" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515880.jpg" group-title="🟩◆ GOLLER ⭕",20.12.2026 | Beşiktaş 3-0 Çaykur Rizespor | 16. Hafta
@@ -22444,32 +22452,6 @@ https://startv-p3.mncdn.com/smil:SS_bolum28_star_1907_smil.smil/playlist.m3u8?st
 https://startv-p3.mncdn.com/smil:sevdigimsensin_blm29_star_smil.smil/playlist.m3u8?st=-pOpT1SUqkrR_dseFSukmA&e=1798811918&r=2
 #EXTINF:-1 tvg-id="sevdigim-sensin.star" tvg-name="SEVDIGIM SENSIN" tvg-logo="https://media.startv.com.tr/star-tv/images/d(6).jpg" group-title="🔳◆ DİZİ | SEVDIGIM SENSIN ⭕",SEVDIGIM SENSIN - 30. Bolum
 https://startv-p3.mncdn.com/smil:sevdigimsensin_blm30_star_smil.smil/playlist.m3u8?st=NDVfHyt4b3hpnp4mjdT0Hw&e=1798811920&r=2
-#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3866. Bölüm
-https://httxxkbiqd.erbvr.com/vms/5/f3/f4/5f3f429b-db97-4442-81f6-827a271e938a/5f3f429b-db97-4442-81f6-827a271e938a_1080p_3000k.mp4
-#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3867. Bölüm
-https://httxxkbiqd.erbvr.com/vms/9/ce/88/9ce88305-cad2-405d-ab01-d820958ce8f9/9ce88305-cad2-405d-ab01-d820958ce8f9_1080p_3000k.mp4
-#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3868. Bölüm
-https://httxxkbiqd.erbvr.com/vms/5/c0/e1/5c0e125e-ec59-42a5-b3e1-31c71c1db765/5c0e125e-ec59-42a5-b3e1-31c71c1db765_1080p_3000k.mp4
-#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3869. Bölüm
-https://httxxkbiqd.erbvr.com/vms/f/b8/cb/fb8cb38d-8ee3-49c7-a2dc-d0e88921f131/fb8cb38d-8ee3-49c7-a2dc-d0e88921f131_1080p_3000k.mp4
-#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3870. Bölüm
-https://httxxkbiqd.erbvr.com/vms/b/cc/5a/bcc5a553-dda9-434c-bfb6-273cebfc8126/bcc5a553-dda9-434c-bfb6-273cebfc8126_1080p_3000k.mp4
-#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3871. Bölüm
-https://httxxkbiqd.erbvr.com/vms/a/fd/41/afd41954-1ee6-4685-83fb-f38c9f1694b6/afd41954-1ee6-4685-83fb-f38c9f1694b6_1080p_3000k.mp4
-#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3872. Bölüm
-https://httxxkbiqd.erbvr.com/vms/7/0c/7e/70c7e866-e02d-452e-aad6-ac8411ce1996/70c7e866-e02d-452e-aad6-ac8411ce1996_1080p_3000k.mp4
-#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3873. Bölüm
-https://httxxkbiqd.erbvr.com/vms/a/d7/35/ad7358f2-9585-43af-bd95-81f0846f895c/ad7358f2-9585-43af-bd95-81f0846f895c_1080p_3000k.mp4
-#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3874. Bölüm
-https://httxxkbiqd.erbvr.com/vms/6/78/09/67809a3c-8fe9-4416-a77c-e6498d2d8e9d/67809a3c-8fe9-4416-a77c-e6498d2d8e9d_1080p_3000k.mp4
-#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3875. Bölüm
-https://httxxkbiqd.erbvr.com/vms/8/81/17/88117dd4-6f1b-4410-8019-b375813196ab/88117dd4-6f1b-4410-8019-b375813196ab_1080p_3000k.mp4
-#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3876. Bölüm
-https://httxxkbiqd.erbvr.com/vms/6/82/10/68210ca6-74f7-4a03-8dbb-58e24696bb4d/68210ca6-74f7-4a03-8dbb-58e24696bb4d_1080p_3000k.mp4
-#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3877. Bölüm
-https://httxxkbiqd.erbvr.com/vms/a/1e/cf/a1ecf755-d96d-446d-bd29-7fb42b59e9b7/a1ecf755-d96d-446d-bd29-7fb42b59e9b7_1080p_3000k.mp4
-#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3878. Bölüm
-https://httxxkbiqd.erbvr.com/vms/4/bb/16/4bb165b9-48f3-48e9-be16-7e00f17ef0af/4bb165b9-48f3-48e9-be16-7e00f17ef0af_1080p_3000k.mp4
 #EXTINF:-1 tvg-name="HZ. YUSUF DİZİSİ BÖLÜM 1 (SD 480p VCD)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSECkp21zlwT6ZSXN5nzN0zH5yfsDriZpyIwQ&s" group-title="🔳◆ DİZİ | HZ YUSUF ⭕",HZ. YUSUF DİZİSİ BÖLÜM 1 (SD 480p VCD)
 https://vod02.cdn.web.tv/qe/an/qean4n2ls2u_,240,360,480,.mp4.urlset/playlist-f3-v1-a1.m3u8
 #EXTINF:-1 tvg-name="HZ. YUSUF DİZİSİ BÖLÜM 2 (SD 480p VCD)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSECkp21zlwT6ZSXN5nzN0zH5yfsDriZpyIwQ&s" group-title="🔳◆ DİZİ | HZ YUSUF ⭕",HZ. YUSUF DİZİSİ BÖLÜM 2 (SD 480p VCD)
@@ -24676,3 +24658,29 @@ https://oktvru.k33n26.workers.dev/17021309028895.mp4
 https://oktvru.k33n26.workers.dev/17021326395935.mp4
 #EXTINF:-1 tvg-name="Perihan.Abla.73.Bolum.(Moteldeki Sohret-22.06.1988)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQquIA8Vvm1V27fM_AyYw0Dgw1qpI5Ggd3SyUhSvLQYeA&s=10" group-title="🔳◆ DİZİ | PERİHAN ABLA ⭕",Perihan.Abla.73.Bolum.(Moteldeki Sohret-22.06.1988)
 https://oktvru.k33n26.workers.dev/17021348022815.mp4
+#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3866. Bölüm
+https://httxxkbiqd.erbvr.com/vms/5/f3/f4/5f3f429b-db97-4442-81f6-827a271e938a/5f3f429b-db97-4442-81f6-827a271e938a_1080p_3000k.mp4
+#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3867. Bölüm
+https://httxxkbiqd.erbvr.com/vms/9/ce/88/9ce88305-cad2-405d-ab01-d820958ce8f9/9ce88305-cad2-405d-ab01-d820958ce8f9_1080p_3000k.mp4
+#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3868. Bölüm
+https://httxxkbiqd.erbvr.com/vms/5/c0/e1/5c0e125e-ec59-42a5-b3e1-31c71c1db765/5c0e125e-ec59-42a5-b3e1-31c71c1db765_1080p_3000k.mp4
+#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3869. Bölüm
+https://httxxkbiqd.erbvr.com/vms/f/b8/cb/fb8cb38d-8ee3-49c7-a2dc-d0e88921f131/fb8cb38d-8ee3-49c7-a2dc-d0e88921f131_1080p_3000k.mp4
+#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3870. Bölüm
+https://httxxkbiqd.erbvr.com/vms/b/cc/5a/bcc5a553-dda9-434c-bfb6-273cebfc8126/bcc5a553-dda9-434c-bfb6-273cebfc8126_1080p_3000k.mp4
+#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3871. Bölüm
+https://httxxkbiqd.erbvr.com/vms/a/fd/41/afd41954-1ee6-4685-83fb-f38c9f1694b6/afd41954-1ee6-4685-83fb-f38c9f1694b6_1080p_3000k.mp4
+#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3872. Bölüm
+https://httxxkbiqd.erbvr.com/vms/7/0c/7e/70c7e866-e02d-452e-aad6-ac8411ce1996/70c7e866-e02d-452e-aad6-ac8411ce1996_1080p_3000k.mp4
+#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3873. Bölüm
+https://httxxkbiqd.erbvr.com/vms/a/d7/35/ad7358f2-9585-43af-bd95-81f0846f895c/ad7358f2-9585-43af-bd95-81f0846f895c_1080p_3000k.mp4
+#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3874. Bölüm
+https://httxxkbiqd.erbvr.com/vms/6/78/09/67809a3c-8fe9-4416-a77c-e6498d2d8e9d/67809a3c-8fe9-4416-a77c-e6498d2d8e9d_1080p_3000k.mp4
+#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3875. Bölüm
+https://httxxkbiqd.erbvr.com/vms/8/81/17/88117dd4-6f1b-4410-8019-b375813196ab/88117dd4-6f1b-4410-8019-b375813196ab_1080p_3000k.mp4
+#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3876. Bölüm
+https://httxxkbiqd.erbvr.com/vms/6/82/10/68210ca6-74f7-4a03-8dbb-58e24696bb4d/68210ca6-74f7-4a03-8dbb-58e24696bb4d_1080p_3000k.mp4
+#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3877. Bölüm
+https://httxxkbiqd.erbvr.com/vms/a/1e/cf/a1ecf755-d96d-446d-bd29-7fb42b59e9b7/a1ecf755-d96d-446d-bd29-7fb42b59e9b7_1080p_3000k.mp4
+#EXTINF:-1 tvg-id="mugeanli" tvg-name="MÜGE ANLI" tvg-logo="https://i.tmgrup.com.tr/atv/vod/muge-anli-ile-tatli-sert.jpg" group-title="🚺◆ REALITY |  MÜGE ANLI",MÜGE ANLI - 3878. Bölüm
+https://httxxkbiqd.erbvr.com/vms/4/bb/16/4bb165b9-48f3-48e9-be16-7e00f17ef0af/4bb165b9-48f3-48e9-be16-7e00f17ef0af_1080p_3000k.mp4
