@@ -10,7 +10,7 @@ EPG = "dizi_canli_epg.xml"
 PROXY = "https://iptv68-production.up.railway.app/?id="
 
 GRUPLAR = {
-    "DIZI": "🔳◆ DİZİ | 7/24 YOUTUBE",
+    "DIZI": "🔳◆ YOUTUBE | 7/24 ⭕",
     "RADYO": "⏹️ RADYO | MUZİK 📻",
     "HABER": "🟦◆ HABER 📰",
 }
