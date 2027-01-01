@@ -11,7 +11,7 @@ PROXY = "https://iptv68-production.up.railway.app/?id="
 
 GRUPLAR = {
     "DIZI": "🔳◆ DİZİ | 7/24 YOUTUBE",
-    "RADYO": "⏹ RADYO | MUZİK 📻",
+    "RADYO": "⏹️ RADYO | MUZİK 📻",
     "HABER": "🟦◆ HABER 📰",
 }
 ANAHTAR = {"DIZI": "DIZI |", "RADYO": "RADYO | MUZIK", "HABER": "HABER"}
