@@ -41,7 +41,7 @@ def bilgi(ad):
     if "cocuk" in k: return (k.upper(),k,k,G_COCUK)
     return (k.upper(),k,k,G_ULUSAL)
 
-def m3u_olustur(kanallar, dosya="aktif.m3u"):
+def m3u_olustur(kanallar, dosya="canli.m3u"):
     sira=[G_ULUSAL,G_BEIN,G_SSPOR,G_SPOR,G_HABER,G_YEREL,G_AVRUPA,G_BELGESEL,G_COCUK,G_DINI]
     rows=[]
     for ad,linkler in kanallar.items():
@@ -100,8 +100,8 @@ def yayin_yakala_ve_kaydet(hedefler,cikti_klasoru="vavoo",maks=15):
             else:
                 print(f"[-] {ad} bulunamadi, eski kayit korundu")
         browser.close()
-    m3u_olustur(tum)   # <-- YENI: channels.json'dan gruplu aktif.m3u
-    print(f"\n[✓] Bitti. {len(tum)} kanal channels.json + aktif.m3u")
+    m3u_olustur(tum)   # <-- YENI: channels.json'dan gruplu canli.m3u
+    print(f"\n[✓] Bitti. {len(tum)} kanal channels.json + canli.m3u")
 
 if __name__=="__main__":
     ADLAR="beingurme beiniz atv atv2 now now2 cnn szc akit discovery id natgeo natgeowild lovenature bbcearth viasathistory specialboxbelgesel tarihtv yabantv koytv ssport1 ssport1y0 ssport1y1 ssport1y2 ssport1y3 ssport1y4 ssport1y5 ssport1y6 ssport2 eurosport1 eurosport2 anigo beinsport1sd bein1feed720p bein1sd360p beinsports1 beinsports1720p beinsports1720pfeed beinsports1liveduringeventsonly beinsports1plus beinsports150fps beinsports1feed beinsports1h265 beinsports1hdturkey beinsports720pfeed beinsports8kfeed beinsportsfeedozelfeedyayin beinsports4kfeedkutu beinsports4kfeeduydu davinci smartcocuk redboxani1".split()
