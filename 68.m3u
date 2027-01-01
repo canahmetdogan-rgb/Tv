@@ -1689,6 +1689,8 @@ https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/U
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/ahaber.m3u8
 #EXTINF:-1 tvg-id="youtube-tv100" tvg-name="TV100" group-title="🟦◆ HABER 📰",TV100 | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/tv100.m3u8
+#EXTINF:-1 tvg-id="cokluhaber.youtube" tvg-name="ÇOKLU HABER YouTube" tvg-logo="https://i.ytimg.com/vi/QXbvmSYFgxg/hqdefault_live.jpg" group-title="🟦◆ HABER 📰",ÇOKLU HABER YouTube ⭕
+https://iptv68-production.up.railway.app/?id=QXbvmSYFgxg
 #EXTINF:-1 tvg-name="kontv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfmx0YJL0grB-TZc5hu0LNaF_qszzKZzhscDqVUk7lOw&s" group-title="🟧◆  YEREL 🏘️",▶️ AKSARAY BELEDİYE
 https://mirti68.alwaysdata.net/yt/stream.php?c=aksaraybelediye
 #EXTINF:-1 tvg-id="tv.5" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8u0gXMTyl4nUy6IN601XY1neTzCHPnMButtVFOqQw1Q&s=10" group-title="🟧◆  YEREL 🏘️",▶️ KANAL 68
@@ -21713,6 +21715,60 @@ http://xbyte.lxi.be/vavo.php?ID=3440401226
 http://xbyte.lxi.be/vavo.php?ID=405072201
 #EXTINF:-1 tvg-logo="https://dummyimage.com/200x200/831843/f9a8d4.png&text=MUZIK" group-title="⏹️ RADYO | MUZİK 📻",ZERRIN OZER (1)
 http://xbyte.lxi.be/vavo.php?ID=2655157451
+#EXTINF:-1 tvg-id="radyo1.youtube" tvg-name="RADYO 1 YouTube" tvg-logo="https://i.ytimg.com/vi/tY8AfjU5ij4/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 1 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=tY8AfjU5ij4
+#EXTINF:-1 tvg-id="radyo2.youtube" tvg-name="RADYO 2 YouTube" tvg-logo="https://i.ytimg.com/vi/Avpya0xMV54/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 2 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=Avpya0xMV54
+#EXTINF:-1 tvg-id="radyo3.youtube" tvg-name="RADYO 3 YouTube" tvg-logo="https://i.ytimg.com/vi/xymGjTR5YWI/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 3 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=xymGjTR5YWI
+#EXTINF:-1 tvg-id="radyo4.youtube" tvg-name="RADYO 4 YouTube" tvg-logo="https://i.ytimg.com/vi/1l5N3JVbPiM/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 4 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=1l5N3JVbPiM
+#EXTINF:-1 tvg-id="radyo5.youtube" tvg-name="RADYO 5 YouTube" tvg-logo="https://i.ytimg.com/vi/hs1lYNWuQEk/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 5 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=hs1lYNWuQEk
+#EXTINF:-1 tvg-id="radyo21.youtube" tvg-name="RADYO 2 1 YouTube" tvg-logo="https://i.ytimg.com/vi/3h2ebuH57PM/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 2 1 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=3h2ebuH57PM
+#EXTINF:-1 tvg-id="radyo22.youtube" tvg-name="RADYO 2 2 YouTube" tvg-logo="https://i.ytimg.com/vi/cN5xH1VQcSg/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 2 2 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=cN5xH1VQcSg
+#EXTINF:-1 tvg-id="radyo23.youtube" tvg-name="RADYO 2 3 YouTube" tvg-logo="https://i.ytimg.com/vi/A6LO8Oag-Co/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 2 3 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=A6LO8Oag-Co
+#EXTINF:-1 tvg-id="jaz1.youtube" tvg-name="JAZ 1 YouTube" tvg-logo="https://i.ytimg.com/vi/pvqNxvu1__E/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",JAZ 1 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=pvqNxvu1__E
+#EXTINF:-1 tvg-id="jaz2.youtube" tvg-name="JAZ 2 YouTube" tvg-logo="https://i.ytimg.com/vi/R6KNX62HrmI/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",JAZ 2 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=R6KNX62HrmI
+#EXTINF:-1 tvg-id="jaz3.youtube" tvg-name="JAZ 3 YouTube" tvg-logo="https://i.ytimg.com/vi/NkoYnoM3iG8/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",JAZ 3 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=NkoYnoM3iG8
+#EXTINF:-1 tvg-id="jaz4.youtube" tvg-name="JAZ 4 YouTube" tvg-logo="https://i.ytimg.com/vi/r8BdBfujseU/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",JAZ 4 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=r8BdBfujseU
+#EXTINF:-1 tvg-id="jaz5.youtube" tvg-name="JAZ 5 YouTube" tvg-logo="https://i.ytimg.com/vi/RcBLY-T2wxs/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",JAZ 5 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=RcBLY-T2wxs
+#EXTINF:-1 tvg-id="jaz6.youtube" tvg-name="JAZ 6 YouTube" tvg-logo="https://i.ytimg.com/vi/P5MoRAsbMao/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",JAZ 6 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=P5MoRAsbMao
+#EXTINF:-1 tvg-id="radyo71.youtube" tvg-name="RADYO 7 1 YouTube" tvg-logo="https://i.ytimg.com/vi/Y-V4RfULjW0/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 7 1 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=Y-V4RfULjW0
+#EXTINF:-1 tvg-id="radyo72.youtube" tvg-name="RADYO 7 2 YouTube" tvg-logo="https://i.ytimg.com/vi/Zc0NuEnCV-k/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 7 2 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=Zc0NuEnCV-k
+#EXTINF:-1 tvg-id="ilahi1.youtube" tvg-name="İLAHİ 1 YouTube" tvg-logo="https://i.ytimg.com/vi/ISu-G0VNBDo/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",İLAHİ 1 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=ISu-G0VNBDo
+#EXTINF:-1 tvg-id="ilahi2.youtube" tvg-name="İLAHİ 2 YouTube" tvg-logo="https://i.ytimg.com/vi/q5l3c8-GnYE/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",İLAHİ 2 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=q5l3c8-GnYE
+#EXTINF:-1 tvg-id="radyo12.youtube" tvg-name="RADYO 1 YouTube" tvg-logo="https://i.ytimg.com/vi/r-me9ykUrCE/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 1 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=r-me9ykUrCE
+#EXTINF:-1 tvg-id="radyo22.youtube" tvg-name="RADYO 2 YouTube" tvg-logo="https://i.ytimg.com/vi/fLE69XoERCA/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 2 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=fLE69XoERCA
+#EXTINF:-1 tvg-id="radyo32.youtube" tvg-name="RADYO 3 YouTube" tvg-logo="https://i.ytimg.com/vi/X0PLlA5Jhf4/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 3 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=X0PLlA5Jhf4
+#EXTINF:-1 tvg-id="radyo42.youtube" tvg-name="RADYO 4 YouTube" tvg-logo="https://i.ytimg.com/vi/x_olpc4-8eI/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 4 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=x_olpc4-8eI
+#EXTINF:-1 tvg-id="radyo52.youtube" tvg-name="RADYO 5 YouTube" tvg-logo="https://i.ytimg.com/vi/-pEB4TTtY9Y/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 5 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=-pEB4TTtY9Y
+#EXTINF:-1 tvg-id="radyo6.youtube" tvg-name="RADYO 6 YouTube" tvg-logo="https://i.ytimg.com/vi/0ry0g5b9Q10/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 6 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=0ry0g5b9Q10
+#EXTINF:-1 tvg-id="radyo7.youtube" tvg-name="RADYO 7 YouTube" tvg-logo="https://i.ytimg.com/vi/1aWgArydbJ0/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 7 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=1aWgArydbJ0
+#EXTINF:-1 tvg-id="radyo8.youtube" tvg-name="RADYO 8 YouTube" tvg-logo="https://i.ytimg.com/vi/0vDvi0WleUU/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 8 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=0vDvi0WleUU
+#EXTINF:-1 tvg-id="radyo9.youtube" tvg-name="RADYO 9 YouTube" tvg-logo="https://i.ytimg.com/vi/_ibR8kTKpE8/hqdefault_live.jpg" group-title="⏹ RADYO | MUZİK 📻",RADYO 9 YouTube ⭕
+https://iptv68-production.up.railway.app/?id=_ibR8kTKpE8
 #EXTINF:-1 tvg-name="Uzak Şehir (Yeni Sezon) 23.11.2026" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/lnpbBuBqKJMGh68sNEWE5tLDl8U.jpg" group-title="🔳◆ DİZİ | GÜNCEL",PAZARTESİ | Uzak Şehir
 http://1066.7382164.xyz:80/movie/turgut.batur/6T36S34wGG/314883.mkv
 #EXTINF:-1 tvg-name="Altı Üstü İstanbul (Yeni Dizi) 23.11.2026" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/qnImGr6hA1GJb0IBxulxoOswF6D.jpg" group-title="🔳◆ DİZİ | GÜNCEL",PAZARTESİ | Altı Üstü İstanbul
@@ -21855,10 +21911,6 @@ https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/y
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/yesil-deniz.m3u8
 #EXTINF:-1 tvg-id="youtube-zengin-kiz" tvg-name="ZENGİN KİZ" tvg-logo="" group-title="🔳◆ YOUTUBE | 7/24 ⭕",ZENGİN KİZ | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/zengin-kiz.m3u8
-#EXTINF:-1 tvg-id="gercekyuzunugoremedimkirmizimotorsarimel.youtube" tvg-name="Gercek Yüzünü Göremedim Kırmızı Motor Sarı Melek Karaca YouTube" tvg-logo="https://i.ytimg.com/vi/CsfounFNlp4/sddefault.jpg" group-title="⏹️ MÜZİK | ANKARA HAVALARI",Gercek Yüzünü Göremedim Kırmızı Motor Sarı Melek Karaca YouTube ⭕
-https://rr3---sn-vgqsrnds.googlevideo.com/videoplayback?expire=1798785257&ei=ifQ2a-jmCMTSlu8PoKyAsAM&ip=20.40.238.199&id=o-AMmR_avhSz7TeCIWEgMquNwg7BXO8k5wv8_H8aCBrf4f&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=370&met=1798763657%2C&mh=aC&mm=31%2C26&mn=sn-vgqsrnds%2Csn-q4fzener&ms=au%2Conr&mv=u&mvi=3&pl=18&rms=au%2Cau&pcm2=no&bui=AZIlyCgSsrKdpF2FcAqBURbH0KIOCPn8QhodQCBs-eS7bgQoBsOG2kWhoFkSuO9wprke7S9Jmm7SEscD&vprv=1&svpuc=1&mime=video%2Fmp4&rqh=1&gir=yes&clen=31555634&ratebypass=yes&dur=432.262&lmt=1798061951963407&mt=1798763333&fvip=1&epbp=1&fexp=51565116%2C52227521&c=ANDROID_VR&txp=6319224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&sig=AE0s2JYwRQIhAN5L5l-rNqam7Ek89V3DFtVJGjur-Jz94MssU8sV_9bjAiAtMyxMYRig_Qe5QR41RE19taF6xKlf02Wtm1x3feBLug%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms&lsig=APaTxxMwRgIhAIqJupcV_u6CkG_ZO32I5o39OiMikF-0oAUHGGGwsYoIAiEA3k1xWv-ZWMCYkIL3nDvLTDbL-hQbnxrVgjDShvK0l3I%3D
-#EXTINF:-1 tvg-id="docdrmetinbarliknarin.youtube" tvg-name="Doç Dr Metin Barlık Narin YouTube" tvg-logo="https://i.ytimg.com/vi/4bWsmQUSmj4/maxresdefault.jpg" group-title="⏹️ MÜZİK | ANKARA HAVALARI",Doç Dr Metin Barlık Narin YouTube ⭕
-https://rr1---sn-vgqsrnds.googlevideo.com/videoplayback?expire=1798785576&ei=yPU2a7CEJNXRir4P5d7QsQU&ip=20.40.238.199&id=o-ABNTsYlGteIOUtALNWZRmiDclywD-B8_NF8LMj6cLK9Q&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=318&met=1798763976%2C&mh=ca&mm=31%2C26&mn=sn-vgqsrnds%2Csn-ojq4f5-1t&ms=au%2Conr&mv=u&mvi=1&pl=18&rms=au%2Cau&pcm2=no&bui=AZIlyCjmIOyFqHJBF9U80NVWm8G1Eky4I8TfRfAMNYz9npMPYnZ_9UVcXoKXyNStWr4uvWrv0qrTBLOF&spc=nfZ8ZpzK9hKg5QG-UP3tlMXO4LJLIEeoO5tTRmAFNoQE-fJfzmmupJ8oABMqZeORGsJ2e1B2RZzd2J35g2r2TaqNmD0W&vprv=1&svpuc=1&mime=video%2Fmp4&ns=lrmNVESYGDpTmiygnfivHjEb&rqh=1&gir=yes&clen=4210478&ratebypass=yes&dur=257.602&lmt=1793011954185051&mt=1798763333&fvip=1&epbp=1&fexp=51565116%2C52227521&c=MWEB&sefc=1&txp=6209224&n=ZXYiCiI6t0egQw&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms&lsig=APaTxxMwRAIgWhlYwGr6CSPUHJ9UNV0fSBH8aUYyYrG1Jwi0rYd2FkECIGMkyly9lNNr1kUBO2koN9UwfO42gfxOmlIJFLnumXaG&sig=AE0s2JYwRAIgQ6RkABAovlEbBe75jhPe7XX0rPpUGbKqcT3SWjxvNIkCIGkNudrRzjZv0gzl6psIggHgfKmcfQwjqwZpyhdge66M
 #EXTINF:-1 tvg-id="uzak-sehir.kanald" tvg-name="UZAK SEHIR 1. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a904307b91dc8a83ebb63fc.jpg" group-title="🔳◆ DİZİ | UZAK SEHIR ⭕",UZAK SEHIR - 1. Bolum
 https://kanaldvod.duhnet.tv/hls/f/sn/us_1_blms/us_1_blms.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="uzak-sehir.kanald" tvg-name="UZAK SEHIR 2. Bolum" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a904307b91dc8a83ebb63fc.jpg" group-title="🔳◆ DİZİ | UZAK SEHIR ⭕",UZAK SEHIR - 2. Bolum
