@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv>
-<channel id="gudulluergunatasoyatimarapkarpuzkestim20.youtube"><display-name>Güdüllü Ergün Atasoy &amp; Atım Arap— karpuz Kestim 2020 Yeni Sahne Kayıtl YouTube</display-name></channel>
-<programme start="20261230063610 +0000" stop="20991231235959 +0000" channel="gudulluergunatasoyatimarapkarpuzkestim20.youtube"><title>Güdüllü Ergün Atasoy &amp; Atım Arap— karpuz Kestim 2020 Yeni Sahne Kayıtl</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<channel id="gercekyuzunugoremedimkirmizimotorsarimel.youtube"><display-name>Gercek Yüzünü Göremedim Kırmızı Motor Sarı Melek Karaca YouTube</display-name></channel>
+<programme start="20270101004920 +0000" stop="20991231235959 +0000" channel="gercekyuzunugoremedimkirmizimotorsarimel.youtube"><title>Gercek Yüzünü Göremedim Kırmızı Motor Sarı Melek Karaca</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
+<channel id="docdrmetinbarliknarin.youtube"><display-name>Doç Dr Metin Barlık Narin YouTube</display-name></channel>
+<programme start="20270101004920 +0000" stop="20991231235959 +0000" channel="docdrmetinbarliknarin.youtube"><title>Doç Dr Metin Barlık Narin</title><desc>Yayin YouTube uzerinden gelmektedir, kanalin acilmasi gecikebilir.</desc></programme>
 </tv>
