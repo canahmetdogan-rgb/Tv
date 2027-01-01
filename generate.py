@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-import subprocess, re, os, sys
+import subprocess, re, os, sys, json, urllib.request
 from datetime import datetime, timezone
 
 GIRIS = "streams.txt"
@@ -41,37 +41,64 @@ def video_id_al(url):
     m = re.search(r'(?:v=|youtu\.be/|/live/|/shorts/)([A-Za-z0-9_-]{11})', url)
     return m.group(1) if m else None
 
-def canli_idleri(url):
-    """@kanal adresinden canli yayin ID'lerini bulur"""
+def dizi_adi(baslik, yedek):
+    """'Cicek Taksi - Tum Bolumler Canli Yayin @Kanal' -> 'CICEK TAKSI'"""
+    if not baslik or baslik == "NA":
+        return yedek
+    ad = baslik
+    ad = re.sub(r'@\S+', '', ad)
+    ad = re.split(r'\s*[-|–—]\s*', ad)[0]
+    ad = re.sub(r'(?i)\b(tüm bölümler|tum bolumler|canlı yayın|canli yayin|7/24|canlı|canli)\b', '', ad)
+    ad = re.sub(r'\s+', ' ', ad).strip(" -|")
+    if len(ad) < 2:
+        return yedek
+    return ad.upper()
+
+def baslik_al(vid):
+    try:
+        u = f"https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v={vid}&format=json"
+        req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            return json.loads(r.read().decode("utf-8")).get("title", "")
+    except Exception as e:
+        print(f"  baslik alinamadi {vid}: {e}")
+        return ""
+
+def canli_idleri(url, yedek_ad):
+    """@kanal adresinden [(id, dizi_adi), ...] doner"""
     base = url.rstrip("/").replace("/live","").replace("/streams","")
     cmd = ["yt-dlp","--flat-playlist","--no-warnings",
-           "--print","%(id)s|%(is_live)s|%(live_status)s",
+           "--print","%(id)s\t%(is_live)s\t%(live_status)s\t%(title)s",
            base + "/streams"]
     liste = []
     try:
         r = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
         for s in r.stdout.strip().splitlines():
-            p = s.strip().split("|")
+            p = s.strip().split("\t")
             if len(p) >= 3 and (p[1] == "True" or p[2] == "is_live"):
-                liste.append(p[0])
+                baslik = p[3] if len(p) > 3 else ""
+                liste.append((p[0], dizi_adi(baslik, yedek_ad)))
         if not liste:
             print(r.stderr[-300:])
     except Exception as e:
         print(e)
 
     if liste:
-        print(f"  {len(liste)} canli bulundu")
+        print(f"  {len(liste)} canli bulundu: " + ", ".join(a for _, a in liste))
         return liste
 
-    # /streams bos donerse /live adresinin ID'sini cozmeyi dene
     try:
         r = subprocess.run(
-            ["yt-dlp","--no-warnings","--no-playlist","--print","%(id)s", base + "/live"],
+            ["yt-dlp","--no-warnings","--no-playlist",
+             "--print","%(id)s\t%(title)s", base + "/live"],
             capture_output=True, text=True, timeout=90)
-        vid = r.stdout.strip().splitlines()
-        if vid and re.fullmatch(r'[A-Za-z0-9_-]{11}', vid[0].strip()):
-            print("  /live ID bulundu")
-            return [vid[0].strip()]
+        satir = r.stdout.strip().splitlines()
+        if satir:
+            p = satir[0].strip().split("\t")
+            if re.fullmatch(r'[A-Za-z0-9_-]{11}', p[0]):
+                baslik = p[1] if len(p) > 1 else ""
+                print("  /live bulundu: " + dizi_adi(baslik, yedek_ad))
+                return [(p[0], dizi_adi(baslik, yedek_ad))]
         print(r.stderr[-300:])
     except Exception as e:
         print(e)
@@ -88,14 +115,16 @@ for satir in open(GIRIS, encoding="utf-8"):
     print(f"[{ad}] ({tip}) aranıyor...")
 
     vid = video_id_al(url)
-    idler = [vid] if vid else canli_idleri(url)
+    if vid:
+        kayitlar = [(vid, dizi_adi(baslik_al(vid), ad))]
+    else:
+        kayitlar = canli_idleri(url, ad)
 
-    if not idler:
+    if not kayitlar:
         print(f"[{ad}] canlı bulunamadı, atlandı")
         continue
 
-    for i, v in enumerate(idler, 1):
-        isim = ad if len(idler) == 1 else f"{ad} {i}"
+    for v, isim in kayitlar:
         link = PROXY + v
         logo = f"https://i.ytimg.com/vi/{v}/hqdefault_live.jpg"
         print(f"[{isim}] OK id={v}")
