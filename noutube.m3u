@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="youtube-ahaber" tvg-name="AHABER" tvg-logo="https://i.ytimg.com/vi/labRtH58JFI/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",AHABER | YOUTUBE
+#EXTINF:-1 tvg-id="youtube-ahaber" tvg-name="AHABER" tvg-logo="https://i.ytimg.com/vi/O4z1q16t3gA/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",AHABER | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/ahaber.m3u8
 #EXTINF:-1 tvg-id="youtube-akit" tvg-name="AKİT" tvg-logo="https://i.ytimg.com/vi/N3b7VDAp5dc/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",AKİT | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Akit.m3u8
@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/c
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Cghb.m3u8
 #EXTINF:-1 tvg-id="youtube-cicek-taksi" tvg-name="CİCEK TAKSİ" tvg-logo="https://i.ytimg.com/vi/6SkIsrCIPfQ/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",CİCEK TAKSİ | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/cicek-taksi.m3u8
-#EXTINF:-1 tvg-id="youtube-cnn" tvg-name="CNN" tvg-logo="https://i.ytimg.com/vi/DZcbeKhQSFA/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",CNN | YOUTUBE
+#EXTINF:-1 tvg-id="youtube-cnn" tvg-name="CNN" tvg-logo="https://i.ytimg.com/vi/ssXlER75Npk/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",CNN | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Cnn.m3u8
 #EXTINF:-1 tvg-id="youtube-dirilis-ertugrul" tvg-name="DİRİLİS ERTUGRUL" tvg-logo="https://i.ytimg.com/vi/GOCHAfe2ZQ8/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",DİRİLİS ERTUGRUL | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/dirilis-ertugrul.m3u8
@@ -51,7 +51,7 @@ https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/g
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/guller-gunahlar.m3u8
 #EXTINF:-1 tvg-id="youtube-gulsah-film" tvg-name="GULSAH FİLM" tvg-logo="https://i.ytimg.com/vi/CrB2M8gKWo0/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",GULSAH FİLM | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Gulsah-film.m3u8
-#EXTINF:-1 tvg-id="youtube-hglobal" tvg-name="HGLOBAL" tvg-logo="https://i.ytimg.com/vi/k0w8ueb12BE/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",HGLOBAL | YOUTUBE
+#EXTINF:-1 tvg-id="youtube-hglobal" tvg-name="HGLOBAL" tvg-logo="https://i.ytimg.com/vi/vq3XdEl21Sc/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",HGLOBAL | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Hglobal.m3u8
 #EXTINF:-1 tvg-id="youtube-hzyusuf" tvg-name="HZYUSUF" tvg-logo="https://i.ytimg.com/vi/oj6iMsRtAPs/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",HZYUSUF | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/hzyusuf.m3u8
@@ -69,9 +69,9 @@ https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/k
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/kizilcik-serbeti.m3u8
 #EXTINF:-1 tvg-id="youtube-kral-sakir" tvg-name="KRAL SAKİR" tvg-logo="https://i.ytimg.com/vi/6dDMGQLtSwA/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",KRAL SAKİR | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Kral-sakir.m3u8
-#EXTINF:-1 tvg-id="youtube-krt" tvg-name="KRT" tvg-logo="https://i.ytimg.com/vi/m6-pC7bWmdg/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",KRT | YOUTUBE
+#EXTINF:-1 tvg-id="youtube-krt" tvg-name="KRT" tvg-logo="https://i.ytimg.com/vi/frXJiacWlbw/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",KRT | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Krt.m3u8
-#EXTINF:-1 tvg-id="youtube-kukuli" tvg-name="KUKULİ" tvg-logo="https://i.ytimg.com/vi/oDzn5Jl6VeI/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",KUKULİ | YOUTUBE
+#EXTINF:-1 tvg-id="youtube-kukuli" tvg-name="KUKULİ" tvg-logo="https://i.ytimg.com/vi/tF0ppNwJjfc/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",KUKULİ | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Kukuli.m3u8
 #EXTINF:-1 tvg-id="youtube-kurtlar-vadisi-pusu" tvg-name="KURTLAR VADİSİ PUSU" tvg-logo="https://i.ytimg.com/vi/pyCY_0CGtQY/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",KURTLAR VADİSİ PUSU | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/kurtlar-vadisi-pusu.m3u8
@@ -119,9 +119,9 @@ https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/T
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Transformers.m3u8
 #EXTINF:-1 tvg-id="youtube-trfilmler" tvg-name="TRFİLMLER" tvg-logo="https://i.ytimg.com/vi/ipG8LTPdR0Y/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",TRFİLMLER | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Trfilmler.m3u8
-#EXTINF:-1 tvg-id="youtube-tv100" tvg-name="TV100" tvg-logo="https://i.ytimg.com/vi/Rdys304a4Dc/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",TV100 | YOUTUBE
+#EXTINF:-1 tvg-id="youtube-tv100" tvg-name="TV100" tvg-logo="https://i.ytimg.com/vi/-zgogtUuPbA/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",TV100 | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/tv100.m3u8
-#EXTINF:-1 tvg-id="youtube-ulustv" tvg-name="ULUSTV" tvg-logo="https://i.ytimg.com/vi/Gcxkjxhbhk8/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",ULUSTV | YOUTUBE
+#EXTINF:-1 tvg-id="youtube-ulustv" tvg-name="ULUSTV" tvg-logo="https://i.ytimg.com/vi/AO8GnfIUOfc/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",ULUSTV | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Ulustv.m3u8
 #EXTINF:-1 tvg-id="youtube-vavtv" tvg-name="VAVTV" tvg-logo="https://i.ytimg.com/vi/9JdmmsGpSCQ/hqdefault.jpg" group-title="🔳◆ YOUTUBE | 7/24 ⭕",VAVTV | YOUTUBE
 https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Vavtv.m3u8
