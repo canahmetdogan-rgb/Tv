@@ -30,11 +30,11 @@ jobs:
       - name: 1) vavo.py
         run: python vavo.py
       - name: 2) cevir.py
-        run: python cevir.py
+        run: python json.py
       - name: Kontrol
         run: |
           ls -lh *.m3u channels.json
-          wc -l aktif.m3u kadir.m3u
+          wc -l canli.m3u mirti.m3u
       - name: Commit ve push
         run: |
           git config user.name "github-actions[bot]"
