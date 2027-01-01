@@ -30,7 +30,7 @@ jobs:
       - name: 1) vavo.py
         run: python vavo.py
       - name: 2) cevir.py
-        run: python json.py
+        run: python cevir.py
       - name: Kontrol
         run: |
           ls -lh *.m3u channels.json
@@ -39,9 +39,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A channels.json aktif.m3u kadir.m3u vavoo/
+          git add -A channels.json canli.m3u mirti.m3u vavoo/
           git add -u json.py || true
           if git diff --cached --quiet; then echo "Degisiklik yok"; exit 0; fi
-          git commit -m "Otomatik Guncelleme: aktif.m3u + kadir.m3u [skip ci]"
+          git commit -m "Otomatik Guncelleme: canli.m3u + mirti.m3u [skip ci]"
           git pull --rebase origin main
           git push origin main
