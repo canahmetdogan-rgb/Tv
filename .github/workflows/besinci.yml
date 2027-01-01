@@ -1,0 +1,36 @@
+name: BESINCI BOYUT
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 5 * * *'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -U yt-dlp
+      - name: Commit ve push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 besinci.py
+            git add besinci.m3u
+            if git diff --cached --quiet; then
+              echo "Degisiklik yok"
+              exit 0
+            fi
+            git commit -m "Besinci Boyut guncelle - $(date -u '+%Y-%m-%d %H:%M UTC')"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1
