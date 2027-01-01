@@ -39,7 +39,7 @@ for ad,linkler in data.items():
     isim,tvg,logo,grup=bilgi(ad)
     rows.append((grup,isim,tvg,logo,linkler[0]))
 rows.sort()
-with open("kadir.m3u","w",encoding="utf-8") as f:
+with open("mirti.m3u","w",encoding="utf-8") as f:
     f.write(f'#EXTM3U url-tvg="{EPG}" x-tvg-url="{EPG}"\n')
     for grup,isim,tvg,logo,url in rows:
         f.write(f'#EXTINF:-1 tvg-id="{tvg}" tvg-name="{isim}" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/{logo}-tr.png" group-title="{grup}",{isim}\n{url}\n')
