@@ -1,28 +1,20 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-import subprocess, re, os, time, random, sys
+import subprocess, re, os, sys
 from datetime import datetime, timezone
 
 GIRIS = "streams.txt"
 HEDEF = "68.m3u"
 CIKTI = "dizi_canli.m3u"
 EPG = "dizi_canli_epg.xml"
+PROXY = "https://iptv68-production.up.railway.app/?id="
+
 GRUPLAR = {
     "DIZI": "🔳◆ DİZİ | 7/24 YOUTUBE",
     "RADYO": "⏹ RADYO | MUZİK 📻",
     "HABER": "🟦◆ HABER 📰",
 }
 ANAHTAR = {"DIZI": "DIZI |", "RADYO": "RADYO | MUZIK", "HABER": "HABER"}
-RATE_LIMIT = False
-
-ORTAK = [
-    "--no-warnings",
-    "--cookies", "cookies.txt",
-    "--sleep-requests", "2",
-    "--retries", "1",
-    "--extractor-retries", "1",
-    "--extractor-args", "youtube:player_client=tv,ios,android_vr,web_safari",
-]
 
 def temiz_id(ad):
     ad = ad.lower().replace("ı","i").replace("ş","s").replace("ğ","g").replace("ü","u").replace("ö","o").replace("ç","c")
@@ -45,98 +37,72 @@ def grup_tipi(icerik):
             return t
     return None
 
-def ban_kontrol(stderr):
-    global RATE_LIMIT
-    if "rate-limited" in stderr or "isn't available, try again later" in stderr:
-        if not RATE_LIMIT:
-            print("  !! RATE-LIMIT! Kalanlar atlanacak, eski dosyalar KORUNACAK")
-        RATE_LIMIT = True
-        return True
-    return False
+def video_id_al(url):
+    m = re.search(r'(?:v=|youtu\.be/|/live/|/shorts/)([A-Za-z0-9_-]{11})', url)
+    return m.group(1) if m else None
 
-def bekle():
-    time.sleep(random.uniform(4, 8))
-
-def link_logo_al(url):
-    if RATE_LIMIT:
-        return None, ""
-    bekle()
-    cmd = ["yt-dlp","-g","-f","best[protocol^=m3u8]/best",
-           "--print","%(thumbnail)s",
-           "--no-playlist",
-           "--match-filter","is_live",
-           ] + ORTAK + [url]
-    link = None
-    logo = ""
-    try:
-        r = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
-        for s in r.stdout.strip().splitlines():
-            s = s.strip()
-            if not s.startswith("http"):
-                continue
-            if "googlevideo" in s:
-                link = link or s
-            elif not logo:
-                logo = s
-        if not link and not ban_kontrol(r.stderr):
-            print(r.stderr[-400:])
-    except Exception as e:
-        print(e)
-    return link, logo
-
-def canlilari(url):
-    if RATE_LIMIT:
-        return []
-    bekle()
+def canli_idleri(url):
+    """@kanal adresinden canli yayin ID'lerini bulur"""
     base = url.rstrip("/").replace("/live","").replace("/streams","")
-    cmd = ["yt-dlp","--flat-playlist",
+    cmd = ["yt-dlp","--flat-playlist","--no-warnings",
            "--print","%(id)s|%(is_live)s|%(live_status)s",
-           ] + ORTAK + [base + "/streams"]
+           base + "/streams"]
     liste = []
     try:
         r = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
         for s in r.stdout.strip().splitlines():
             p = s.strip().split("|")
             if len(p) >= 3 and (p[1] == "True" or p[2] == "is_live"):
-                liste.append(f"https://www.youtube.com/watch?v={p[0]}")
-        if not liste and not ban_kontrol(r.stderr):
-            print(r.stderr[-400:])
+                liste.append(p[0])
+        if not liste:
+            print(r.stderr[-300:])
     except Exception as e:
         print(e)
-    print(f"  {len(liste)} canli bulundu, hepsi alinacak")
-    if RATE_LIMIT:
-        return []
-    return liste if liste else [base + "/live"]
+
+    if liste:
+        print(f"  {len(liste)} canli bulundu")
+        return liste
+
+    # /streams bos donerse /live adresinin ID'sini cozmeyi dene
+    try:
+        r = subprocess.run(
+            ["yt-dlp","--no-warnings","--no-playlist","--print","%(id)s", base + "/live"],
+            capture_output=True, text=True, timeout=90)
+        vid = r.stdout.strip().splitlines()
+        if vid and re.fullmatch(r'[A-Za-z0-9_-]{11}', vid[0].strip()):
+            print("  /live ID bulundu")
+            return [vid[0].strip()]
+        print(r.stderr[-300:])
+    except Exception as e:
+        print(e)
+    return []
 
 kanallar = []
 for satir in open(GIRIS, encoding="utf-8"):
-    if RATE_LIMIT:
-        print("Rate-limit yuzunden kalan satirlar atlandi")
-        break
     satir = satir.strip()
-    if not satir or satir.startswith("#"): continue
+    if not satir or satir.startswith("#"):
+        continue
     p = [x.strip() for x in satir.split("|")]
     ad, url = p[0], p[1]
     tip = p[2].upper() if len(p) > 2 and p[2].upper() in GRUPLAR else "DIZI"
     print(f"[{ad}] ({tip}) aranıyor...")
 
-    urller = canlilari(url) if "/@" in url else [url]
+    vid = video_id_al(url)
+    idler = [vid] if vid else canli_idleri(url)
 
-    for i, u in enumerate(urller, 1):
-        if RATE_LIMIT:
-            break
-        isim = ad if len(urller) == 1 else f"{ad} {i}"
-        link, logo = link_logo_al(u)
-        if link:
-            print(f"[{isim}] OK logo={'var' if logo else 'yok'}")
-            kanallar.append((isim, logo, link, tip))
-        else:
-            print(f"[{isim}] canlı bulunamadı")
+    if not idler:
+        print(f"[{ad}] canlı bulunamadı, atlandı")
+        continue
 
-# --- KRITIK: ban yediysek veya 0 kanalsa HICBIR SEY YAZMA ---
-if RATE_LIMIT or not kanallar:
-    print(f"!! Yazilmadi: rate_limit={RATE_LIMIT} kanal={len(kanallar)}")
-    print("!! Eski dizi_canli.m3u + 68.m3u + EPG aynen korundu")
+    for i, v in enumerate(idler, 1):
+        isim = ad if len(idler) == 1 else f"{ad} {i}"
+        link = PROXY + v
+        logo = f"https://i.ytimg.com/vi/{v}/hqdefault_live.jpg"
+        print(f"[{isim}] OK id={v}")
+        kanallar.append((isim, logo, link, tip))
+
+if not kanallar:
+    print("!! 0 kanal, hicbir sey yazilmadi, eski dosyalar korundu")
     sys.exit(0)
 
 gorulen = {}
