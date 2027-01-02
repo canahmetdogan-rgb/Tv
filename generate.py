@@ -42,7 +42,6 @@ def video_id_al(url):
     return m.group(1) if m else None
 
 def dizi_adi(baslik, yedek):
-    """'Cicek Taksi - Tum Bolumler Canli Yayin @Kanal' -> 'CICEK TAKSI'"""
     if not baslik or baslik == "NA":
         return yedek
     ad = baslik
@@ -65,7 +64,6 @@ def baslik_al(vid):
         return ""
 
 def canli_idleri(url, yedek_ad):
-    """@kanal adresinden [(id, dizi_adi), ...] doner"""
     base = url.rstrip("/").replace("/live","").replace("/streams","")
     cmd = ["yt-dlp","--flat-playlist","--no-warnings",
            "--print","%(id)s\t%(is_live)s\t%(live_status)s\t%(title)s",
@@ -175,21 +173,23 @@ yer = {t: -1 for t in GRUPLAR}
 for b in bloklar:
     icerik = "".join(b)
     tip = grup_tipi(icerik)
+
+    # grubun ILK yerini kaydet, ustune eklemek icin
+    if tip and yer[tip] == -1:
+        yer[tip] = len(cikti)
+
     if '.youtube"' in icerik:
-        if tip:
-            yer[tip] = len(cikti)
         continue
     cikti.append(icerik)
-    if tip:
-        yer[tip] = len(cikti)
 
 print("Benzer grup bulundu: " + " ".join(f"{t}={'var' if yer[t] >= 0 else 'yok'}" for t in GRUPLAR))
 
+# sondan basa dogru ekle ki onceki yerler kaymasin
 for tip in sorted(GRUPLAR, key=lambda t: yer[t], reverse=True):
     if not yeni_gruplar[tip]:
         continue
     nokta = yer[tip] if yer[tip] >= 0 else len(cikti)
-    print(f"{GRUPLAR[tip]} benzerinden sonra yazildi: {len(yeni_gruplar[tip])} kanal")
+    print(f"{GRUPLAR[tip]} grubunun USTUNE yazildi: {len(yeni_gruplar[tip])} kanal")
     cikti[nokta:nokta] = yeni_gruplar[tip]
 
 with open(HEDEF,"w",encoding="utf-8") as out:
